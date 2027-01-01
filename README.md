@@ -43,6 +43,7 @@ Core is comfortable, Hard knocks one person down in most fights, Brutal loses so
     python3 test/cdp.py test/crowd.py                     # parties of six must not jam
     python3 test/cdp.py test/tactics.py                   # tactics, orders, pausing, difficulty
     python3 test/cdp.py test/road.py                      # the journey: travel, leaving halfway, gear, saving
+    python3 test/cdp.py test/solid.py                     # nobody walks through a building, and every door works
     python3 test/cdp.py test/rise.py 5 4                  # does a level 1 place stay worth fighting in at level 5
     python3 test/cdp.py test/phone.py                     # the opening of an adventure, with taps alone
     python3 test/cdp.py test/loot.py                      # searching bodies, and what enemies are worth

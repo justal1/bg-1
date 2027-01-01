@@ -20,6 +20,7 @@ An adventure is one JSON file, so it can also be written by hand, by a script or
 | door | `n`, `w`, `h`, `lock`, `key`, `do`, `secret` (difficulty to notice: it looks like wall until then), `known` (a condition: found at once if true) |
 | exit | `n`, `w`, `h`, `to: [area, x, y]`, `say` if closed |
 | trap | `n`, `w`, `h`, `dc`, `save`, `dmg`, `dt` |
+| (a building) | prop `house` with `w` and `h`. It is solid. To let people in, put an `exit` on its front wall, leading to an indoor area: a click anywhere on the building then uses it |
 | zone | `w`, `h`, `once`, `say`, `talk`, `do` |
 | prop | `p` scenery, `r` turn in degrees, `look`, `talk`, `do` |
 

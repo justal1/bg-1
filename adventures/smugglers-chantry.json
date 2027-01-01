@@ -17,6 +17,434 @@
   "y": 23
  },
  "areas": {
+  "dibbles": {
+   "name": "Dibble and Daughter",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "quay",
+      10,
+      13
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 2,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 2,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 3,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 3,
+     "p": "table",
+     "look": "Sheddra's desk. Three names, and the days they stopped coming to work. Then a line, and *ask at the Chantry*, and today's date, four days ago."
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 4,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 1,
+     "p": "bookshelf",
+     "look": "Six ships, forty years, and not one blot. The last four days have not been filled in."
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "chest",
+     "x": 1,
+     "y": 6,
+     "n": "Crate marked TAKE WHAT YOU NEED",
+     "items": [
+      "potion",
+      "antitoxin"
+     ]
+    }
+   ]
+  },
+  "tavern": {
+   "name": "The Slack Tide",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "quay",
+      42,
+      13
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 2,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 2,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 2,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 5,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 5,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 5,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 6,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 6,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 6,
+     "p": "stool",
+     "look": "A cap has been left on this stool. Nobody has liked to move it."
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 4,
+     "p": "rug"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "npc",
+     "x": 9,
+     "y": 1,
+     "id": "grebe"
+    }
+   ]
+  },
+  "bunks": {
+   "name": "Deckhands' lodging",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "quay",
+      10,
+      23
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 1,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 1,
+     "p": "bed",
+     "look": "The blanket has been stripped. There is a pair of sea boots under the bed. Nobody goes to sea without his boots."
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 1,
+     "p": "bed",
+     "look": "A letter home, which begins *They are very kind here* and has not been finished."
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 1,
+     "p": "bed",
+     "look": "This bed is made so neatly that it can only be somebody hoping."
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 5,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 5,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 5,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 7,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 7,
+     "p": "crate"
+    }
+   ]
+  },
+  "customs": {
+   "name": "The customs house",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "quay",
+      38,
+      23
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 3,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 3,
+     "p": "table",
+     "look": "Corwen's coal figures. The Chantry's column is a row of very small, very angry noughts."
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 4,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "bookshelf"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 1,
+     "p": "bookshelf",
+     "look": "Forty years of brandy that nobody found. Each report is signed, and each is a little shorter than the last."
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 2,
+     "p": "barrel",
+     "look": "Brandy. It has an official seal on it, and a straw."
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "chest",
+     "x": 11,
+     "y": 6,
+     "n": "Seized goods",
+     "items": [
+      "scrollshatter"
+     ],
+     "gold": 15,
+     "lock": 12
+    }
+   ]
+  },
   "quay": {
    "name": "Tarrow Quay",
    "mood": "night",
@@ -94,9 +522,61 @@
     },
     {
      "k": "prop",
-     "x": 41,
+     "x": 36,
      "y": 18,
      "p": "house"
+    },
+    {
+     "k": "exit",
+     "x": 10,
+     "y": 11,
+     "w": 2,
+     "h": 1,
+     "n": "Dibble and Daughter",
+     "to": [
+      "dibbles",
+      6,
+      7
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 42,
+     "y": 11,
+     "w": 2,
+     "h": 1,
+     "n": "The Slack Tide",
+     "to": [
+      "tavern",
+      6,
+      7
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 10,
+     "y": 21,
+     "w": 2,
+     "h": 1,
+     "n": "Deckhands' lodging",
+     "to": [
+      "bunks",
+      6,
+      7
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 38,
+     "y": 21,
+     "w": 2,
+     "h": 1,
+     "n": "The customs house",
+     "to": [
+      "customs",
+      6,
+      7
+     ]
     },
     {
      "k": "prop",
@@ -1411,6 +1891,19 @@
   }
  },
  "people": {
+  "grebe": {
+   "name": "Wat Grebe",
+   "talk": "grebe",
+   "shop": [
+    "potion",
+    "antitoxin"
+   ],
+   "look": {
+    "stout": 1,
+    "hair": "#6b4023",
+    "cloth": "#4a5a66"
+   }
+  },
   "dibble": {
    "name": "Osric Dibble",
    "talk": "dibble",
@@ -1629,6 +2122,37 @@
   }
  },
  "talks": {
+  "grebe": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Sit anywhere,\" says the landlord. \"That is not a figure of speech.\" There are eleven empty stools. \"They went for the soup. You cannot undercut *free*.\"",
+     "say": [
+      {
+       "text": "\"Did any of them come back?\"",
+       "to": "back"
+      },
+      {
+       "text": "\"What have you got?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Another time.\""
+      }
+     ],
+     "who": "grebe"
+    },
+    "back": {
+     "text": "\"Pell did, once. For his cap. Said he could not stop, they had a place for him downstairs, and it was lovely and *warm*.\" He wipes a clean glass. \"Then he forgot his cap.\"",
+     "say": [
+      {
+       "text": "\"Leave it where it is.\""
+      }
+     ],
+     "who": "grebe"
+    }
+   }
+  },
   "dibble": {
    "open": [
     {

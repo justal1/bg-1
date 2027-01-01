@@ -1,6 +1,13 @@
 """python3 tools/modules.py : writes the three adventures adapted from the One Page Dungeon Contest 2011 (CC BY-SA 3.0)."""
 import json, os
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'adventures')
+def room(out, outer, hx, hy, key, n, *things, size=(14, 11)): # the inside of a 6 by 4 house at hx, hy on the map `out`. things: (prop or kind, x, y, fields)
+    w, h = size; m = Map(w, h, ' '); m.rect(0, 0, w - 1, h - 2, 'W'); m.rect(1, 1, w - 2, h - 3, '='); d = w // 2 - 1; m.rect(d - 1, h - 2, d + 2, h - 1, 'W'); m.rect(d, h - 2, d + 1, h - 1, '=')
+    out.add('exit', hx + 2, hy + 3, w=2, h=1, n=n, to=[key, d, h - 4]); m.add('exit', d, h - 1, w=2, h=1, n='Outside', to=[outer, hx + 2, hy + 5])
+    for k, x, y, *f in things:
+        if k in ('npc', 'chest'): m.add(k, x, y, **(f[0] if f else {}))
+        else: m.add('prop', x, y, p=k, **(f[0] if f else {}))
+    return m.area(n, 'indoors')
 class Map:
     def __init__(s, w, h, c): s.g = [[c] * w for _ in range(h)]; s.w, s.h, s.t = w, h, []
     def rect(s, x0, y0, x1, y1, c='.'):

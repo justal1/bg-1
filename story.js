@@ -55,7 +55,7 @@ Story.check = adv => {
     for (const r of a.rows) for (const c of r) if (!Story.TILES[c]) { bad(a.name || id, `Unknown map symbol "${c}".`); break; }
     for (const t of a.things || []) {
       const w = `${a.name || id}, ${t.n || t.id || t.m || t.p || t.k} at ${t.x},${t.y}`; if (t.x < 0 || t.y < 0 || t.y >= a.rows.length || t.x >= a.rows[0].length) bad(w, 'It is off the map.');
-      else if (['npc', 'mon', 'chest'].includes(t.k) && Story.tile(a, t.x, t.y).solid) bad(w, 'It is inside something solid.');
+      else if (['npc', 'mon', 'chest'].includes(t.k) && Story.tile(a, t.x, t.y).solid) bad(w, 'It is inside something solid.'); else if (['npc', 'mon', 'chest'].includes(t.k) && a.things.some(q => q.p == 'house' && t.x >= q.x && t.y >= q.y && t.x < q.x + (q.w || 6) && t.y < q.y + (q.h || 4))) warn(w, 'It is inside a building, where nobody can reach it. Give the building an exit to an indoor map instead.');
       if (t.k == 'npc' && !people[t.id]) bad(w, `There is no person called "${t.id}".`); if (t.k == 'mon' && !mons(t.m)) bad(w, `There is no monster called "${t.m}".`); if (t.k == 'prop' && !Story.PROPS[t.p]) bad(w, `There is no scenery called "${t.p}".`);
       if (t.k == 'exit') { if (!t.to) bad(w, 'This exit leads nowhere.'); else spot(w, t.to[0], t.to[1], t.to[2]); } if (t.talk && !talks[t.talk]) bad(w, `There is no conversation called "${t.talk}".`); if (t.key && !items(t.key)) bad(w, `There is no item called "${t.key}".`);
       for (const it of t.items || []) if (!items(String(it).split('*')[0])) bad(w, `There is no item called "${it}".`); cond(w, t.if); eff(w, t.do); if (t.secret) cond(w, t.known);

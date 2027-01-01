@@ -29,14 +29,14 @@ G.fresh = () => ({ items: {}, visits: {}, done: {}, rest: [], day: 1, here: 'hom
 G.setOut = heroes => { G.camp = G.fresh(); R.carry = G.camp.items; R.now = 0; R.seed = Date.now() & 0xffffff; Object.assign(G, { party: heroes, bag: { potion: 2 }, gold: 50, log: [], rise: 0 }); for (const u of heroes) u.side = 'party'; G.atMap(); G.save('auto'); };
 G.atMap = () => { Object.assign(G, { on: false, over: false, combat: false, areaId: null, units: [], sel: [], zones: [], flags: {}, quests: {}, likes: {}, world: {}, adv: { title: '', areas: {}, people: {}, talks: {}, quests: {}, items: {}, monsters: {}, endings: {} } }); R.custom = G.adv; R.carry = G.camp.items; UI.pick = null; UI.map(); };
 G.arrive = key => {
-  const C = G.camp, P = G.places(), p = P[key], mark = markOf(key, P), v = C.visits[mark], adv = JSON.parse(JSON.stringify(p.adv)); C.here = key; C.mark = mark; R.bumpUid(everyone());
+  const C = G.camp, P = G.places(), p = P[key], mark = markOf(key, P), v = C.visits[mark], adv = v?.adv || JSON.parse(JSON.stringify(p.adv)); /* finish the version you started, even if the adventure has changed since */ C.here = key; C.mark = mark; R.bumpUid(everyone());
   Object.assign(G, { adv, units: [], zones: [], log: [], areaId: null, rests: 0, over: false, flags: v?.flags || {}, quests: v?.quests || {}, likes: v?.likes || {}, world: v?.world || {}, rise: v ? v.rise : clamp(G.mean() - (adv.level || 1), 0, 4) }); R.custom = adv;
   for (const u of G.party) { delete u.person; if (u.home?.mark == mark) u.person = u.home.person; } repack(id => carryIn(id, mark)); for (const [id, n] of Object.entries(v?.bag || {})) G.put(id, n); delete C.visits[mark];
   G.setDiff(G.opt.diff); G.sel = G.party.filter(alive).map(u => u.id); document.body.dataset.s = 'play'; UI.pause(false); $('#panel').hidden = true; UI.open = null; V.frame(); G.on = true; G.enter(adv.start.area, adv.start.x, adv.start.y, true); G.save('auto'); if (!v && adv.intro?.length) UI.pages(adv.title, adv.intro);
 };
 G.canLeave = () => G.camp && !G.combat && !G.over && G.areaId == G.adv.start.area;
 G.depart = ending => {
-  const C = G.camp, mark = C.mark; if (!ending) G.st().units = G.units.filter(u => !G.party.includes(u)); const keep = { flags: G.flags, quests: G.quests, likes: G.likes, world: G.world, rise: G.rise };
+  const C = G.camp, mark = C.mark; if (!ending) G.st().units = G.units.filter(u => !G.party.includes(u)); const keep = { adv: G.adv, flags: G.flags, quests: G.quests, likes: G.likes, world: G.world, rise: G.rise };
   for (const u of G.party) { if (u.person) u.home = { mark, person: u.person }; for (const k of ['person', 'thing', 'group']) delete u[k]; u.order = u.path = null; u.conds = []; u.conc = null; u.auto = false; if (!u.dead && u.hp <= 0) u.hp = 1; }
   keep.bag = repack(id => carryOut(id, mark)); if (ending) C.done[mark] = ending; else C.visits[mark] = keep; G.rise = 0; G.atMap(); G.save('auto');
 };

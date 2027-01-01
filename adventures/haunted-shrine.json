@@ -17,6 +17,418 @@
   "y": 21
  },
  "areas": {
+  "inn": {
+   "name": "The Quill, beds and beer",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWWWWWWWWWW",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "WWWWWWWWWW==WWWWWWWWWW",
+    "         W==W         "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 10,
+     "y": 11,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "town",
+      11,
+      20
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 2,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 2,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 1,
+     "p": "barrel",
+     "look": "Small beer. It is very small."
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 5,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 5,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 5,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 5,
+     "p": "rug"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 1,
+     "p": "bed",
+     "look": "A tinker's pack is still at the foot of this bed, with the pans tied up in rags so they would not clank and wake people."
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 1,
+     "p": "bed",
+     "look": "The midwife's bed. Her bag is gone. Her boots are not."
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 1,
+     "p": "bed",
+     "look": "A boy slept here. He has practised his signature on the wall: three times, and better each time."
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 6,
+     "p": "bed",
+     "look": "This one smells of mule."
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 6,
+     "p": "bed",
+     "look": "The pedlar's bed. He has paid for two weeks. The blanket still has Hester's folds in it. Nobody has ever slept here."
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 6,
+     "p": "candles"
+    }
+   ]
+  },
+  "locks": {
+   "name": "Pia's workshop",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "town",
+      34,
+      20
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 2,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 2,
+     "p": "table",
+     "look": "Nine locks in a row, smallest to largest, all open. She does it to relax."
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 1,
+     "p": "bookshelf",
+     "look": "A drawing of the shrine latch. She has written *turns from the inside only*, and then *so WHO*, and gone over the last word until the paper tore."
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 3,
+     "p": "stool"
+    },
+    {
+     "k": "chest",
+     "x": 11,
+     "y": 6,
+     "n": "Box marked HELP YOURSELF. BRING THEM BACK",
+     "items": [
+      "tools"
+     ]
+    }
+   ]
+  },
+  "joiner": {
+   "name": "Marl's joinery",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "town",
+      11,
+      29
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 3,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 3,
+     "p": "table",
+     "look": "A cradle, half made. Under it, a coffin lid, half made. He works on whichever he can face."
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 2,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "bookshelf",
+     "look": "The account book. *For Fr. Ludo, one box, oak. No charge.* And under it, in the same hand but smaller: *Went down light.*"
+    },
+    {
+     "k": "npc",
+     "x": 6,
+     "y": 4,
+     "id": "marl"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 7,
+     "p": "candles"
+    }
+   ]
+  },
+  "school": {
+   "name": "The schoolroom",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "town",
+      34,
+      29
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 6,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 6,
+     "p": "table",
+     "look": "Somebody has carved ANSELM into this desk, and somebody else has carved *is a good boy really* after it, in a much neater hand."
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 5,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 5,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 1,
+     "p": "bookshelf",
+     "look": "Father Ludo's reading books. The easy ones are worn nearly through."
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 1,
+     "p": "bookshelf"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "chest",
+     "x": 11,
+     "y": 2,
+     "n": "Father Ludo's desk",
+     "items": [
+      "scrollbless"
+     ],
+     "gold": 6
+    }
+   ]
+  },
   "town": {
    "name": "Alder Cross",
    "mood": "dusk",
@@ -119,6 +531,58 @@
      "p": "house"
     },
     {
+     "k": "exit",
+     "x": 11,
+     "y": 18,
+     "w": 2,
+     "h": 1,
+     "n": "The Quill, beds and beer",
+     "to": [
+      "inn",
+      10,
+      8
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 34,
+     "y": 18,
+     "w": 2,
+     "h": 1,
+     "n": "Pia's workshop",
+     "to": [
+      "locks",
+      6,
+      7
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 11,
+     "y": 27,
+     "w": 2,
+     "h": 1,
+     "n": "Marl's joinery",
+     "to": [
+      "joiner",
+      6,
+      7
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 34,
+     "y": 27,
+     "w": 2,
+     "h": 1,
+     "n": "The schoolroom",
+     "to": [
+      "school",
+      6,
+      7
+     ]
+    },
+    {
      "k": "prop",
      "x": 26,
      "y": 22,
@@ -146,7 +610,7 @@
     {
      "k": "prop",
      "x": 13,
-     "y": 18,
+     "y": 19,
      "p": "barrel"
     },
     {
@@ -1009,6 +1473,16 @@
   }
  },
  "people": {
+  "marl": {
+   "name": "Old Marl",
+   "talk": "marl",
+   "look": {
+    "hair": "#d9d3c8",
+    "beard": 1,
+    "hairstyle": "bald",
+    "cloth": "#7a5a38"
+   }
+  },
   "hester": {
    "name": "Hester Quill",
    "talk": "hester",
@@ -1110,6 +1584,33 @@
   }
  },
  "talks": {
+  "marl": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"I made him a good box,\" says the joiner. \"Oak. I would not take money for it.\" He planes the same inch of wood again. \"It went down light. I told them so. They told me that grief does that to a man's arms.\"",
+     "say": [
+      {
+       "text": "\"You think it was empty?\"",
+       "to": "empty"
+      },
+      {
+       "text": "\"We will let you work.\""
+      }
+     ],
+     "who": "marl"
+    },
+    "empty": {
+     "text": "\"I think I have carried a great many boxes.\" He blows the shavings off. \"If you find him, tell me. It will want measuring again.\"",
+     "say": [
+      {
+       "text": "\"We will.\""
+      }
+     ],
+     "who": "marl"
+    }
+   }
+  },
   "hester": {
    "open": [
     {
