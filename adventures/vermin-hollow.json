@@ -1,0 +1,1340 @@
+{
+ "format": 1,
+ "id": "vermin-hollow",
+ "title": "Vermin Hollow",
+ "author": "Adapted for BG Minus 1",
+ "licence": "CC-BY-SA-3.0",
+ "credit": "From \"Vermin Hollow\" by Rob, One Page Dungeon Contest 2011, CC BY-SA 3.0. Changed for this game, and shared under the same licence: creativecommons.org/licenses/by-sa/3.0",
+ "level": 1,
+ "blurb": "People are missing, and a cow. The trail goes into the backwoods, on to Burfoot land, and down a hole in a tree that smells of rot. A first adventure, for new characters.",
+ "intro": [
+  "Three people have gone missing from the farms under Cold Hanger, and so has a cow.",
+  "The trail is easy to follow. Something has been dragged along it. It leads into the backwoods, on to land belonging to the Burfoots, whom nobody has seen since spring."
+ ],
+ "start": {
+  "area": "wood",
+  "x": 14,
+  "y": 13
+ },
+ "areas": {
+  "wood": {
+   "name": "The backwoods",
+   "mood": "dusk",
+   "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,T,,,,,T,,,,,,,D,,,,,,,,,,,TT",
+    "TT,,,T,,,,,,,,,,,,,D::,,,T,,,,,,,,TT",
+    "TT,,,,,,,,,,T,,,,,,,::,,,,,,,,T,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,D,,::,,T,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,T,,,,,TT",
+    "TT,,T,,,,,,,,,,,,,,,::,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,D,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,T,,TT",
+    "TT,,,,::::::::::::::::,,,,,,,,,,,,TT",
+    "TT,,,,::::::::::::::::,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,T,,TT",
+    "TT,,,,T,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,T,,,,,,TT",
+    "TT,,,,,,,,T,,,,,,,,,T,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+   ],
+   "things": [
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 12,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 11,
+     "p": "cart"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 15,
+     "p": "sign",
+     "look": "BURFOOT LAND. Somebody has scratched a whorl under the words, over and over."
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 13,
+     "p": "bones",
+     "look": "Ribs, too big for a person. Somebody has taken the rest of the cow away in pieces."
+    },
+    {
+     "k": "npc",
+     "x": 11,
+     "y": 11,
+     "id": "marla"
+    },
+    {
+     "k": "npc",
+     "x": 8,
+     "y": 10,
+     "id": "tobin"
+    },
+    {
+     "k": "npc",
+     "x": 12,
+     "y": 15,
+     "id": "wilmot"
+    },
+    {
+     "k": "npc",
+     "x": 7,
+     "y": 15,
+     "id": "isa"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 6,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 20,
+     "y": 5,
+     "w": 2,
+     "h": 2,
+     "n": "Hole in the twisted tree",
+     "to": [
+      "hollow",
+      20,
+      5
+     ],
+     "if": "quest:missing",
+     "say": "The smell coming out of the tree would stop anyone. Find out what is down there first."
+    }
+   ]
+  },
+  "hollow": {
+   "name": "Vermin Hollow",
+   "mood": "crypt",
+   "rows": [
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRR--RRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRR--RRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRR--RRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRR-RRRRRRRRRRRRRR--RRRRRRRRRRRRRRRRRRRRRR",
+    "RRR-----RRRRRRRRRRRR--RRRRRRRRRRRRRRRRRRRRRR",
+    "RR-------RRRRRRRRRRR--RRRRRRRRRRRRRRRRRRRRRR",
+    "RR-------RRRRRRRRRRR--RRRRRRRRRRR-RRRRRRRRRR",
+    "RR-------------RRRRR--RRRRRRRR-------RRRRRRR",
+    "RRR------------RRRRR-------------------RRRRR",
+    "RRRRR-RRRRRR-----RRR-------------------RRRRR",
+    "RRRRRRRRRRR-------RRRRRRRRR-------------RRRR",
+    "RRRRRRRRRRR-------RRRRRRRRRR-----------RRRRR",
+    "RRRRRRRRRR---------RRRRRRRRR-----------RRRRR",
+    "RRRRRRRRRRR-------RRRRRRRRRRRR--------RRRRRR",
+    "RRRRRRRRRR--------RRRRRRRRRRRRRRR-RR--RRRRRR",
+    "RRRRRRRRRR----------RRR-RRRRRRRRRRRR--RRRRRR",
+    "RRRRRRRRRR--RR-R----------------------RRRRRR",
+    "RRRR--------RRRR-----\"----------------RRRRRR",
+    "RRR---------RRRRRR-----------RRRRRRRRRRRRRRR",
+    "RRR-------RRRRRRRRR-----\"-----------RRRRRRRR",
+    "RR---------RRRRRRRRR--\"-------------R-RRRRRR",
+    "RRR-------RRRRRRRRRRRRR--RRRRRRRRR------RRRR",
+    "RRR-------RRRRRRRRRRRRR--RRRRRRRRR-------RRR",
+    "RRRR-----RRRRRRRRRRRRRR--RRRRRRRR---------RR",
+    "RRRRRR--RRRRRRRRRRRRRRR--RRRRRRRRR-------RRR",
+    "RRRRRR--RRRRRRRRRRRRRRR--RRRRRRRRRR-----RRRR",
+    "RRRRRR--R-RRRRRRRRRRRRR--RRRRRRRRRRRR--RRRRR",
+    "RRRRR-----------------R--RRRRRRRRRRRR--RRRRR",
+    "RRRR------------------R--RRRRRRRRRRRR--RRRRR",
+    "RRR----------------------RRRRRRRRRRRR--RRRRR",
+    "RRR----------------------RRRRRRRRR-RR--RRRRR",
+    "RR--------------------RRRRRRRR---------RRRRR",
+    "RRR-------------------RRRRRR-------------RRR",
+    "RRR-------------------RRRRRR--\"-------\"--RRR",
+    "RRRR-----------R--RR---------\"----~~~-----RR",
+    "RRRRR---------RR--RR-------------~~~~~-\"-RRR",
+    "RRRRRRRRR-RRRRRR------RRRRRR---\"--~~~----RRR",
+    "RRRRRRRRRRRRRRR-------RRRRRRRR---------RRRRR",
+    "RRRRRRRRRRRRRR---------RRRRRRRRRRR-RRRRRRRRR",
+    "RRRRRRRRRRRRRRR-------RRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRR-----RRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 20,
+     "y": 3,
+     "w": 2,
+     "h": 1,
+     "n": "Up to the wood",
+     "to": [
+      "wood",
+      20,
+      9
+     ]
+    },
+    {
+     "k": "zone",
+     "x": 24,
+     "y": 11,
+     "w": 2,
+     "h": 2,
+     "once": true,
+     "do": "xp:75",
+     "say": "The arch ahead is moving. It is made of beetles, thousands of them, holding on to one another."
+    },
+    {
+     "k": "mon",
+     "x": 31,
+     "y": 11,
+     "m": "halfepede",
+     "group": "post"
+    },
+    {
+     "k": "mon",
+     "x": 32,
+     "y": 15,
+     "m": "halfepede",
+     "group": "post"
+    },
+    {
+     "k": "mon",
+     "x": 36,
+     "y": 13,
+     "m": "slug",
+     "group": "post"
+    },
+    {
+     "k": "trap",
+     "x": 23,
+     "y": 20,
+     "w": 2,
+     "h": 2,
+     "n": "Rust-coloured mushrooms",
+     "dc": 12,
+     "save": "con",
+     "dmg": "1d6",
+     "dt": "poison"
+    },
+    {
+     "k": "chest",
+     "x": 26,
+     "y": 22,
+     "n": "Something in the fungus",
+     "items": [
+      "amber"
+     ],
+     "gold": 20
+    },
+    {
+     "k": "mon",
+     "x": 36,
+     "y": 25,
+     "m": "halfepede",
+     "group": "home"
+    },
+    {
+     "k": "mon",
+     "x": 38,
+     "y": 26,
+     "m": "halfepede",
+     "group": "home"
+    },
+    {
+     "k": "mon",
+     "x": 36,
+     "y": 27,
+     "m": "halfepede",
+     "group": "home"
+    },
+    {
+     "k": "prop",
+     "x": 39,
+     "y": 25,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 27,
+     "p": "bones"
+    },
+    {
+     "k": "chest",
+     "x": 39,
+     "y": 27,
+     "n": "Nest of rotting leaves",
+     "items": [
+      "potion"
+     ],
+     "gold": 14
+    },
+    {
+     "k": "mon",
+     "x": 38,
+     "y": 39,
+     "m": "shadowpede",
+     "group": "pede"
+    },
+    {
+     "k": "zone",
+     "x": 36,
+     "y": 33,
+     "w": 4,
+     "h": 2,
+     "once": true,
+     "do": "xp:75",
+     "say": "The cave is icy cold. Every mushroom cap has a small face on it, and every face turns to look at you."
+    },
+    {
+     "k": "chest",
+     "x": 33,
+     "y": 39,
+     "n": "Skeleton at the edge of the pool",
+     "items": [
+      "bowl",
+      "potion"
+     ],
+     "gold": 0
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 42,
+     "p": "bones",
+     "look": "Sheep, mostly. Mostly."
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 42,
+     "p": "bones",
+     "look": "Sheep, mostly. Mostly."
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 41,
+     "p": "bones",
+     "look": "Sheep, mostly. Mostly."
+    },
+    {
+     "k": "door",
+     "x": 22,
+     "y": 32,
+     "h": 2,
+     "n": "Corpse door",
+     "do": "set:touched"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 31,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 38,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 31,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 34,
+     "p": "altar",
+     "n": "Shrine of Grothmog",
+     "look": "Grothmog, Lord of Vermin, on the backs of three stone beetles with halfling faces. Mist runs out of his mouth and across the floor.",
+     "talk": "shrine"
+    },
+    {
+     "k": "zone",
+     "x": 15,
+     "y": 30,
+     "w": 7,
+     "h": 7,
+     "once": true,
+     "talk": "esme",
+     "if": "!esmesaved"
+    },
+    {
+     "k": "trap",
+     "x": 16,
+     "y": 32,
+     "w": 3,
+     "h": 3,
+     "n": "Trench hidden under the mist",
+     "dc": 12,
+     "save": "dex",
+     "dmg": "1d8",
+     "dt": "piercing"
+    },
+    {
+     "k": "npc",
+     "x": 8,
+     "y": 33,
+     "id": "esme",
+     "group": "shrine"
+    },
+    {
+     "k": "mon",
+     "x": 5,
+     "y": 36,
+     "m": "centipede",
+     "group": "sack",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 6,
+     "y": 32,
+     "m": "centipede",
+     "group": "sack",
+     "hidden": true
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 12,
+     "p": "throne",
+     "n": "Spider throne",
+     "look": "A giant spider, long dead, its legs folded into the arms and back of a chair.",
+     "talk": "throne"
+    },
+    {
+     "k": "door",
+     "x": 9,
+     "y": 10,
+     "h": 2,
+     "n": "Rusted grille",
+     "lock": 13,
+     "key": "grillekey"
+    },
+    {
+     "k": "npc",
+     "x": 4,
+     "y": 8,
+     "id": "dob"
+    },
+    {
+     "k": "npc",
+     "x": 6,
+     "y": 8,
+     "id": "pim"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 9,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 11,
+     "p": "reeds"
+    },
+    {
+     "k": "door",
+     "x": 10,
+     "y": 19,
+     "w": 2,
+     "n": "Curtain of crawling things",
+     "do": "set:curtain"
+    },
+    {
+     "k": "npc",
+     "x": 5,
+     "y": 23,
+     "id": "toby",
+     "group": "toby"
+    },
+    {
+     "k": "mon",
+     "x": 3,
+     "y": 22,
+     "m": "centipede",
+     "group": "toby",
+     "hidden": true
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 21,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 24,
+     "p": "table",
+     "look": "Mildewed books about fungi, and a very good collection of pipes."
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 21,
+     "p": "candles"
+    },
+    {
+     "k": "chest",
+     "x": 3,
+     "y": 25,
+     "n": "Toby's box",
+     "items": [
+      "scrollweb",
+      "potion"
+     ],
+     "gold": 75
+    }
+   ]
+  }
+ },
+ "people": {
+  "marla": {
+   "name": "Marla Fennick",
+   "talk": "marla",
+   "shop": [
+    "potion",
+    "antitoxin",
+    "tools",
+    "shield",
+    "shortbow",
+    "studded",
+    "dagger"
+   ],
+   "look": {
+    "female": 1,
+    "hair": "#9a9088",
+    "hairstyle": "bun",
+    "cloth": "#7a3f35"
+   }
+  },
+  "dob": {
+   "name": "Dob Ash",
+   "talk": "dob",
+   "look": {
+    "hair": "#5a3b22",
+    "cloth": "#7a6a4a"
+   }
+  },
+  "pim": {
+   "name": "Pim Burfoot",
+   "talk": "pim",
+   "look": {
+    "hair": "#3a2a20",
+    "hairstyle": "curly",
+    "cloth": "#6b5a3a",
+    "small": true
+   }
+  },
+  "esme": {
+   "name": "Esmerelda Burfoot",
+   "talk": "esme",
+   "mon": "esme",
+   "look": {
+    "hair": "#2f2420",
+    "hairstyle": "long",
+    "cloth": "#5e4a6b",
+    "small": true,
+    "female": 1
+   }
+  },
+  "toby": {
+   "name": "Old Toby Burfoot",
+   "talk": "toby",
+   "mon": "toby",
+   "look": {
+    "hair": "#b9b3a6",
+    "hairstyle": "curly",
+    "cloth": "#3f4a2c",
+    "small": true,
+    "beard": 1
+   },
+   "dies": "set:tobydead,give:grillekey"
+  },
+  "tobin": {
+   "name": "Tobin Ash",
+   "companion": true,
+   "cls": "fighter",
+   "race": "human",
+   "talk": "tobin",
+   "bio": "A farmhand with his father's sword.",
+   "look": {
+    "hair": "#5a3b22",
+    "cloth": "#39566b"
+   },
+   "skills": [
+    "athletics",
+    "perception"
+   ]
+  },
+  "wilmot": {
+   "name": "Wilmot Reed",
+   "companion": true,
+   "cls": "rogue",
+   "race": "halfling",
+   "talk": "wilmot",
+   "bio": "Trapper. Knows the wood.",
+   "look": {
+    "hair": "#8a5a2c",
+    "hairstyle": "curly",
+    "cloth": "#5d6b35",
+    "cloak": "#3f4a2c"
+   },
+   "skills": [
+    "stealth",
+    "perception",
+    "sleight of hand",
+    "investigation"
+   ]
+  },
+  "isa": {
+   "name": "Sister Isa",
+   "companion": true,
+   "cls": "cleric",
+   "race": "hilldwarf",
+   "talk": "isa",
+   "bio": "Came for the cow. Stayed for the rest.",
+   "look": {
+    "female": 1,
+    "hair": "#b5713a",
+    "hairstyle": "braids",
+    "cloth": "#c9bd97",
+    "cloth2": "#8a6a2c"
+   },
+   "skills": [
+    "medicine",
+    "religion"
+   ]
+  }
+ },
+ "talks": {
+  "marla": {
+   "open": [
+    {
+     "if": "freed",
+     "to": "home"
+    },
+    {
+     "if": "quest:missing",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"You are not Burfoots. Good.\" The carter has a cudgel across her knees. \"Three people gone. Dob Ash, and two of the Burfoots' own young ones. And Sister Isa's cow.\"",
+     "say": [
+      {
+       "text": "\"What do you think happened?\"",
+       "to": "think"
+      },
+      {
+       "text": "\"We will find them.\"",
+       "to": "go",
+       "do": "quest:missing=look"
+      }
+     ],
+     "who": "marla"
+    },
+    "think": {
+     "text": "\"Some say the fae, with all those mushrooms. I say nobody has seen a Burfoot since spring but Old Toby, and he was talking to his sleeve.\" She points up the path. \"There is a hole in a tree. I have got as far as the smell.\"",
+     "say": [
+      {
+       "text": "\"We will go down.\"",
+       "to": "go",
+       "do": "quest:missing=look"
+      },
+      {
+       "text": "\"Toby talks to his sleeve?\"",
+       "to": "sleeve"
+      }
+     ],
+     "who": "marla"
+    },
+    "sleeve": {
+     "text": "\"Something in it was listening.\"",
+     "say": [
+      {
+       "text": "\"We will go down.\"",
+       "to": "go",
+       "do": "quest:missing=look"
+      }
+     ],
+     "who": "marla"
+    },
+    "go": {
+     "text": "\"I will keep the fire in. I have a few things in the cart, if you have coin.\"",
+     "say": [
+      {
+       "text": "\"Show me.\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Keep the fire in.\""
+      }
+     ],
+     "who": "marla"
+    },
+    "home": {
+     "text": "She counts them as they come up out of the tree. One, two, three. Then she sits down on the step of the cart. \"And the thing in there?\"",
+     "say": [
+      {
+       "text": "\"Burned out, shrine and all.\"",
+       "do": "end:clean",
+       "if": "toppled"
+      },
+      {
+       "text": "\"Still there, without its priest.\"",
+       "do": "end:freed",
+       "if": "!toppled"
+      }
+     ],
+     "who": "marla"
+    },
+    "again": {
+     "text": "\"Any sign?\"",
+     "say": [
+      {
+       "text": "\"Not yet. What are you selling?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Not yet.\""
+      }
+     ],
+     "who": "marla"
+    }
+   }
+  },
+  "dob": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "A man hangs in the roots, wound in to the chest. \"Is that Tobin? Tell me that is not Tobin. He will want to fight something.\"",
+     "say": [
+      {
+       "text": "Cut them all down.",
+       "to": "down",
+       "do": "set:freed,quest:missing=found,xp:150"
+      }
+     ],
+     "who": "dob"
+    },
+    "down": {
+     "text": "The roots let go slowly, like fingers. \"Two Burfoots and me. The old man said we were a present for somebody. Can we go up now?\"",
+     "say": [
+      {
+       "text": "\"Go up. The way is clear.\"",
+       "do": "remove:pim,remove:dob"
+      }
+     ],
+     "who": "dob"
+    }
+   }
+  },
+  "pim": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Grandad did this,\" says the boy in the roots, quite calmly. \"He said it would not hurt. Esme is not bad. She just does what he says.\"",
+     "say": [
+      {
+       "text": "\"We will get you down.\""
+      }
+     ],
+     "who": "pim"
+    }
+   }
+  },
+  "esme": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "A halfling woman stands across the mist with her hands held out. \"Oh, thank heaven. Quickly, come to me, straight across. There is a sack on the altar and somebody is alive in it!\"",
+     "say": [
+      {
+       "text": "\"Straight across that mist?\" (Insight)",
+       "skill": "insight",
+       "dc": 11,
+       "fail": "please",
+       "to": "pit"
+      },
+      {
+       "text": "\"Pim says you are not bad.\"",
+       "to": "pim",
+       "if": "freed"
+      },
+      {
+       "text": "\"You are a Burfoot. Where is Toby?\"",
+       "to": "angry"
+      },
+      {
+       "text": "\"Step away from the altar.\"",
+       "to": "angry"
+      }
+     ],
+     "who": "esme"
+    },
+    "please": {
+     "text": "\"Please. It is moving less than it was.\"",
+     "say": [
+      {
+       "text": "Go round by the edge, not across.",
+       "to": "angry"
+      },
+      {
+       "text": "\"No.\"",
+       "to": "angry"
+      }
+     ],
+     "who": "esme"
+    },
+    "pit": {
+     "text": "Her eyes go to the floor, and back, and she knows you saw. \"He said nobody would look down.\"",
+     "say": [
+      {
+       "text": "\"It is over. Put it down and go home.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 12,
+       "fail": "angry",
+       "to": "yield"
+      },
+      {
+       "text": "Draw your weapon.",
+       "to": "angry"
+      }
+     ],
+     "who": "esme"
+    },
+    "pim": {
+     "text": "Her face comes apart. \"He is alive? He told me Pim had gone to Grothmog. He told me he was happy.\" She pulls a key from her sleeve as if it were hot. \"I will break the old man's pipes. I will break all of them.\"",
+     "say": [
+      {
+       "text": "\"Go up and wait with him.\"",
+       "do": "give:grillekey,set:esmesaved,xp:100,remove:esme"
+      }
+     ],
+     "who": "esme"
+    },
+    "yield": {
+     "text": "She sits down all at once. \"There is a key. It opens the grille by the big spider. They are still breathing. I checked. I checked every night.\"",
+     "say": [
+      {
+       "text": "\"Go up. Somebody will want to shout at you.\"",
+       "do": "give:grillekey,set:esmesaved,xp:100,remove:esme"
+      }
+     ],
+     "who": "esme"
+    },
+    "angry": {
+     "text": "\"Grothmog!\" she screams, and the sack splits open.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "fight:esme,spawn:sack"
+      }
+     ],
+     "who": "esme"
+    }
+   }
+  },
+  "toby": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "An old halfling sits smoking among his books. Something looks out of his collar, and goes back in. \"You came through my curtain. They let you. Now that is interesting.\"",
+     "say": [
+      {
+       "text": "\"Where are the people you took?\"",
+       "to": "people"
+      },
+      {
+       "text": "\"Why vermin, Toby?\"",
+       "to": "why"
+      },
+      {
+       "text": "\"Put the pipe down and stand up.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "toby"
+    },
+    "why": {
+     "text": "\"Because they were kind. My Nell died in the winter, and the first thing that came to see how I was, was a beetle.\" He strokes his sleeve. \"He only wants to be fed. Everybody wants to be fed.\"",
+     "say": [
+      {
+       "text": "\"Nell would not know you.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 14,
+       "fail": "fight",
+       "to": "sorry"
+      },
+      {
+       "text": "\"Not on your grandchildren.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "toby"
+    },
+    "people": {
+     "text": "\"In the larder, past the big spider. Quite fresh.\"",
+     "say": [
+      {
+       "text": "\"Give me the key.\"",
+       "to": "fight"
+      },
+      {
+       "text": "\"Why vermin, Toby?\"",
+       "to": "why"
+      }
+     ],
+     "who": "toby"
+    },
+    "sorry": {
+     "text": "The pipe goes out. He looks at his hands for a long time. Then he tips his sleeve over the table and shakes it until nothing else falls out. \"Take the key. Tell Pim... No. I will tell him.\"",
+     "say": [
+      {
+       "text": "Take the key.",
+       "do": "give:grillekey,set:tobysaved,xp:150,remove:toby"
+      }
+     ],
+     "who": "toby"
+    },
+    "fight": {
+     "text": "\"Then you can feed him,\" says Old Toby, and everything in the walls begins to move.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "fight:toby,spawn:toby"
+      }
+     ],
+     "who": "toby"
+    }
+   }
+  },
+  "shrine": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "The statue's eyes are garnets. The mist coming out of its mouth is as warm as breath.",
+     "say": [
+      {
+       "text": "Put your shoulders to it and push it over. (Athletics)",
+       "skill": "athletics",
+       "dc": 12,
+       "fail": "stuck",
+       "to": "down",
+       "if": "!toppled"
+      },
+      {
+       "text": "Speak the rite of closing.",
+       "to": "down",
+       "if": "class:cleric,!toppled"
+      },
+      {
+       "text": "Prise out the eyes.",
+       "to": "eyes",
+       "do": "give:garnet*2,set:eyes",
+       "if": "!eyes"
+      },
+      {
+       "text": "Leave it."
+      }
+     ]
+    },
+    "stuck": {
+     "text": "It rocks, and settles. Something under it clicks its jaws.",
+     "say": [
+      {
+       "text": "Push again. (Athletics)",
+       "skill": "athletics",
+       "dc": 10,
+       "fail": "stuck",
+       "to": "down"
+      },
+      {
+       "text": "Leave it."
+      }
+     ]
+    },
+    "eyes": {
+     "text": "They come out with a small wet sound.",
+     "say": [
+      {
+       "text": "Step back."
+      }
+     ]
+    },
+    "down": {
+     "text": "It goes over slowly and breaks into more pieces than it should. All through the hollow, things stop listening.",
+     "say": [
+      {
+       "text": "Good.",
+       "do": "set:toppled,xp:100"
+      }
+     ]
+    }
+   }
+  },
+  "throne": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "The seat is the right size for a person. That seems wrong.",
+     "say": [
+      {
+       "text": "Sit down.",
+       "to": "sit",
+       "if": "!sat"
+      },
+      {
+       "text": "Leave it alone."
+      }
+     ]
+    },
+    "sit": {
+     "text": "You are small. You are under a door made of dead men, and you can feel it wants to be touched. You are in a beard, and it is warm. You are in the roots, beside three slow hearts. Then you are yourself, on the floor.",
+     "say": [
+      {
+       "text": "Get up.",
+       "do": "set:sat,xp:50"
+      }
+     ]
+    }
+   }
+  },
+  "tobin": {
+   "open": [
+    {
+     "if": "with:tobin",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"My brother Dob is one of the three.\" The farmhand holds his sword as if it belongs to somebody else. \"I was going to go down there by myself. I have been going to for about an hour.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:tobin"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "tobin"
+    },
+    "join": {
+     "text": "\"Thank you. I will go first. I would rather not have time to think.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "tobin"
+    },
+    "along": {
+     "text": "\"If he is dead I want to be the one who finds him.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "tobin"
+    }
+   }
+  },
+  "wilmot": {
+   "open": [
+    {
+     "if": "with:wilmot",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Those mushrooms were not here a month ago.\" The trapper does not look up from the ground. \"And these tracks have too many feet. I have counted twice.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:wilmot"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "wilmot"
+    },
+    "join": {
+     "text": "\"Walk where I walk.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "wilmot"
+    },
+    "along": {
+     "text": "\"Too many feet. I keep saying it.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "wilmot"
+    }
+   }
+  },
+  "isa": {
+   "open": [
+    {
+     "if": "with:isa",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"It was my cow,\" says the priest. \"I know how that sounds, with three people gone. But she was a good cow, and whoever took her knew whose she was.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:isa"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "isa"
+    },
+    "join": {
+     "text": "\"Good. I have brought bandages, and a mace.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "isa"
+    },
+    "along": {
+     "text": "\"I will forgive them afterwards.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "isa"
+    }
+   }
+  }
+ },
+ "quests": {
+  "missing": {
+   "name": "The missing of Cold Hanger",
+   "stages": {
+    "look": "Three people have been taken to Burfoot land, down the hole in the twisted tree.",
+    "found": "All three are alive. Go back up to Marla Fennick."
+   }
+  }
+ },
+ "items": {
+  "grillekey": {
+   "name": "Rusted key",
+   "type": "misc",
+   "value": 0,
+   "desc": "Warm, for no good reason."
+  },
+  "amber": {
+   "name": "Lump of amber",
+   "type": "misc",
+   "value": 20,
+   "desc": "There is something in it, and it is smiling."
+  },
+  "bowl": {
+   "name": "Ceremonial bowl",
+   "type": "misc",
+   "value": 200,
+   "desc": "Silver, with a whorl beaten into the bottom."
+  },
+  "garnet": {
+   "name": "Garnet eye",
+   "type": "misc",
+   "value": 250,
+   "desc": "It does not seem to be looking at you now."
+  }
+ },
+ "monsters": {
+  "centipede": {
+   "base": "rat",
+   "name": "Giant centipede",
+   "look": "centipede",
+   "pack": 0,
+   "ac": 13,
+   "hp": "1d6+1",
+   "cr": "1/4",
+   "xp": 50,
+   "atks": [
+    {
+     "n": "Bite",
+     "hit": 4,
+     "dmg": "1d4+2",
+     "dt": "piercing",
+     "extra": "1d6",
+     "edt": "poison",
+     "save": [
+      "con",
+      11
+     ]
+    }
+   ]
+  },
+  "halfepede": {
+   "base": "rat",
+   "name": "Halfepede",
+   "look": "centipede",
+   "tint": {
+    "cloth": "#a9785c",
+    "scale": 0.9
+   },
+   "pack": 0,
+   "ac": 11,
+   "hp": "2d6",
+   "cr": "1/8",
+   "xp": 40,
+   "atks": [
+    {
+     "n": "Small hands",
+     "hit": 3,
+     "dmg": "1d4+1",
+     "dt": "bludgeoning"
+    }
+   ]
+  },
+  "slug": {
+   "base": "zombie",
+   "kind": "beast",
+   "name": "Giant slug in bone armour",
+   "look": "slug",
+   "tint": {
+    "bones": 1
+   },
+   "fortitude": 0,
+   "immune": [],
+   "noc": [],
+   "ac": 9,
+   "hp": "3d8+3",
+   "cr": "1/2",
+   "xp": 100,
+   "atks": [
+    {
+     "n": "Acid spittle",
+     "hit": 3,
+     "dmg": "1d6",
+     "dt": "acid",
+     "range": 30
+    },
+    {
+     "n": "Rasp",
+     "hit": 3,
+     "dmg": "1d6+1",
+     "dt": "slashing"
+    }
+   ]
+  },
+  "shadowpede": {
+   "base": "rat",
+   "name": "Shadowpede",
+   "look": "centipede",
+   "tint": {
+    "cloth": "#1a2228",
+    "scale": 1.5
+   },
+   "pack": 0,
+   "ac": 12,
+   "hp": "4d8+4",
+   "cr": 1,
+   "xp": 200,
+   "resist": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+   ],
+   "atks": [
+    {
+     "n": "Cold mandibles",
+     "hit": 4,
+     "dmg": "1d6+1",
+     "dt": "cold",
+     "save": [
+      "con",
+      10
+     ],
+     "cond": "poisoned",
+     "dur": 12
+    }
+   ]
+  },
+  "esme": {
+   "base": "cultist",
+   "name": "Esmerelda Burfoot",
+   "hp": "3d8",
+   "xp": 50
+  },
+  "toby": {
+   "base": "cultist",
+   "name": "Old Toby Burfoot",
+   "hp": "4d8+4",
+   "ac": 12,
+   "cr": 1,
+   "xp": 200,
+   "atks": [
+    {
+     "n": "Crawling touch",
+     "hit": 4,
+     "dmg": "1d6+1",
+     "dt": "poison",
+     "range": 30
+    },
+    {
+     "n": "Sickle",
+     "hit": 3,
+     "dmg": "1d6+1",
+     "dt": "slashing"
+    }
+   ]
+  }
+ },
+ "endings": {
+  "clean": {
+   "title": "The hollow closes",
+   "text": "By morning the hole in the tree has healed to a scar. The three of them eat until they are ill. In the autumn there is a Burfoot stall at the market again, selling honey, and nobody asks what happened to the beetles. Sister Isa gets a new cow. She names it after you, which you are told is an honour."
+  },
+  "freed": {
+   "title": "Three came home",
+   "text": "They came home, and they are well, and they do not go into the wood. Most nights that is enough. But the statue is still down there with its mouth open, and in the spring the mushrooms come up in the churchyard, each with a small, familiar face."
+  }
+ }
+}

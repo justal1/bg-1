@@ -1,0 +1,1465 @@
+{
+ "format": 1,
+ "id": "lost-catacombs",
+ "title": "The Lost Catacombs",
+ "author": "Adapted for BG Minus 1",
+ "licence": "CC-BY-SA-3.0",
+ "credit": "From \"The Lost Catacombs / Lair of the Red Bandanna Bandits\" by Simon Forster, One Page Dungeon Contest 2011, CC BY-SA 3.0. Changed for this game, and shared under the same licence: creativecommons.org/licenses/by-sa/3.0",
+ "level": 2,
+ "blurb": "Bandits moved in under the ruined temple. Then they opened one door too many. Now there are two sets of people down there, and only one of them is alive.",
+ "intro": [
+  "The temple at Hallow Cross fell down before your grandmother was born. Nobody minded the dead underneath it, and the dead did not mind anybody.",
+  "This winter a gang in red bandannas dug out the stair. They have robbed the valley road for months. But for the last nine nights nobody has been robbed, and there has been a sound of singing."
+ ],
+ "start": {
+  "area": "ruin",
+  "x": 18,
+  "y": 21
+ },
+ "areas": {
+  "ruin": {
+   "name": "The ruins at Hallow Cross",
+   "mood": "day",
+   "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,T,,,,,,,######,,#####,,,,,,,TT",
+    "TT,,,,,,,,,,#...........#,,,,T,,TT",
+    "TT,,,,,,,,,,#...........#,,,,,,,TT",
+    "TT,,,,,,,,,,#...........#,,,,,,,TT",
+    "TT,,,,,,,,,,#............,,,,,,,TT",
+    "TT,,,T,,,,,,#............,,,,,,,TT",
+    "TT,,,,,,,,,,.............,,,,,,,TT",
+    "TT,,,,,,,,,,.............,,,,,,,TT",
+    "TT,,,,,,,,,,...###.......,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,::,,,,,,,,,T,,,TT",
+    "TT,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,T,,,,,,,,::,,,,,,,T,,,,,TT",
+    "TT,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,::,,,T,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+   ],
+   "things": [
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 7,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 7,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 10,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 10,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 7,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 18,
+     "y": 6,
+     "w": 2,
+     "h": 1,
+     "n": "Cleared stairway",
+     "to": [
+      "cat",
+      38,
+      41
+     ],
+     "if": "quest:dead",
+     "say": "Somebody has cleared this stair, and not long ago. Mother Ansel, by the fire, seems to know something about it."
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 17,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 14,
+     "p": "gravestone",
+     "look": "The name has been worn away. Somebody has left fresh flowers anyway."
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 14,
+     "p": "gravestone",
+     "look": "The name has been worn away. Somebody has left fresh flowers anyway."
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 17,
+     "p": "gravestone",
+     "look": "The name has been worn away. Somebody has left fresh flowers anyway."
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 17,
+     "p": "gravestone",
+     "look": "The name has been worn away. Somebody has left fresh flowers anyway."
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 18,
+     "p": "cart"
+    },
+    {
+     "k": "npc",
+     "x": 22,
+     "y": 16,
+     "id": "ansel"
+    },
+    {
+     "k": "npc",
+     "x": 15,
+     "y": 17,
+     "id": "garrick"
+    },
+    {
+     "k": "npc",
+     "x": 23,
+     "y": 20,
+     "id": "lys"
+    },
+    {
+     "k": "npc",
+     "x": 13,
+     "y": 19,
+     "id": "oswin"
+    }
+   ]
+  },
+  "cat": {
+   "name": "The lost catacombs",
+   "mood": "crypt",
+   "rows": [
+    "##############################################",
+    "##############################################",
+    "##################..........##################",
+    "##################..........##################",
+    "##################......##..##################",
+    "##################......##..##################",
+    "##################......##..##################",
+    "##################......##..##################",
+    "##################......##..##################",
+    "##################......##..##################",
+    "##......##########......##..##......##########",
+    "##......##########......##..##......##########",
+    "##......##########......##..##......##########",
+    "##......##########......##..##......##########",
+    "##......##########......##..##......##########",
+    "##......##########......##..##......##########",
+    "##......##################..##..##############",
+    "##......##################..##..##############",
+    "##......##......######......##..............##",
+    "##......##......######......##..............##",
+    "##......##......######..##################..##",
+    "##......##......######..##################..##",
+    "##......##......##..........................##",
+    "##......##......##..........................##",
+    "##......##......##..............##########..##",
+    "##......##......##..............##########..##",
+    "##......##......##..............##########..##",
+    "##......##......##..............##########..##",
+    "##......##......##..............##########..##",
+    "##......##......##..............##########..##",
+    "##..............##......................##..##",
+    "##..............##......................##..##",
+    "##..######..##..##..............######..##..##",
+    "##..######..##..##..............######..##..##",
+    "##..######..##..................######..##..##",
+    "##..######..##..................######..##..##",
+    "##..######..##########..##..##########..##..##",
+    "##..######..##########..##..##########..##..##",
+    "##..######..............##..##########..##..##",
+    "##..######..............##..##########..##..##",
+    "##..######################..##########..##..##",
+    "##..######################..##########..##..##",
+    "##..##..................##..........##..##..##",
+    "##..##..................##..........##..##..##",
+    "##..##..................##########..######..##",
+    "##..##..................##########..######..##",
+    "##..##..................##########..######..##",
+    "##..##..................##########..######..##",
+    "##..##..######..##################..######..##",
+    "##..##..######..##################..######..##",
+    "##......######......##############..........##",
+    "##......######......##############..........##",
+    "##############################################",
+    "##############################################"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 38,
+     "y": 43,
+     "w": 2,
+     "h": 1,
+     "n": "Up to the ruins",
+     "to": [
+      "ruin",
+      18,
+      9
+     ]
+    },
+    {
+     "k": "door",
+     "x": 32,
+     "y": 30,
+     "h": 2,
+     "n": "Door"
+    },
+    {
+     "k": "door",
+     "x": 22,
+     "y": 20,
+     "w": 2,
+     "n": "Secret door",
+     "secret": 13,
+     "known": "vaultknown"
+    },
+    {
+     "k": "door",
+     "x": 16,
+     "y": 34,
+     "h": 2,
+     "n": "Trapped door"
+    },
+    {
+     "k": "trap",
+     "x": 17,
+     "y": 34,
+     "w": 1,
+     "h": 2,
+     "n": "Poisoned needle",
+     "dc": 12,
+     "save": "con",
+     "dmg": "1d8",
+     "dt": "poison"
+    },
+    {
+     "k": "door",
+     "x": 14,
+     "y": 32,
+     "w": 2,
+     "n": "Portcullis"
+    },
+    {
+     "k": "door",
+     "x": 22,
+     "y": 36,
+     "w": 2,
+     "n": "Door"
+    },
+    {
+     "k": "door",
+     "x": 2,
+     "y": 32,
+     "w": 2,
+     "n": "Door"
+    },
+    {
+     "k": "door",
+     "x": 6,
+     "y": 48,
+     "w": 2,
+     "n": "Trapped door"
+    },
+    {
+     "k": "trap",
+     "x": 6,
+     "y": 49,
+     "w": 2,
+     "h": 1,
+     "n": "Poisoned needle",
+     "dc": 12,
+     "save": "con",
+     "dmg": "1d8",
+     "dt": "poison"
+    },
+    {
+     "k": "door",
+     "x": 14,
+     "y": 48,
+     "w": 2,
+     "n": "Old portcullis",
+     "lock": 14
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 29,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 22,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 22,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 29,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 30,
+     "y": 10,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 50,
+     "p": "stairs",
+     "look": "The stair to the second level is choked with rubble, floor to roof. Whatever is down there is staying there."
+    },
+    {
+     "k": "npc",
+     "x": 29,
+     "y": 30,
+     "id": "pell",
+     "group": "gang"
+    },
+    {
+     "k": "npc",
+     "x": 22,
+     "y": 26,
+     "id": "b1",
+     "group": "gang"
+    },
+    {
+     "k": "npc",
+     "x": 27,
+     "y": 25,
+     "id": "b2",
+     "group": "gang"
+    },
+    {
+     "k": "npc",
+     "x": 21,
+     "y": 31,
+     "id": "b3",
+     "group": "gang"
+    },
+    {
+     "k": "zone",
+     "x": 30,
+     "y": 29,
+     "w": 2,
+     "h": 3,
+     "once": true,
+     "talk": "pell"
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 28,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 28,
+     "y": 33,
+     "p": "rug"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 24,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 27,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 30,
+     "y": 34,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 33,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 31,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 34,
+     "p": "crate"
+    },
+    {
+     "k": "chest",
+     "x": 23,
+     "y": 23,
+     "n": "Stolen trunk",
+     "items": [
+      "potion",
+      "studded"
+     ],
+     "gold": 35
+    },
+    {
+     "k": "npc",
+     "x": 33,
+     "y": 12,
+     "id": "oconnor",
+     "group": "captain"
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 10,
+     "p": "tomb",
+     "look": "A sarcophagus with a feather bed in it."
+    },
+    {
+     "k": "prop",
+     "x": 34,
+     "y": 14,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 14,
+     "p": "crate"
+    },
+    {
+     "k": "zone",
+     "x": 30,
+     "y": 13,
+     "w": 2,
+     "h": 3,
+     "once": true,
+     "talk": "oconnor"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 4,
+     "p": "tomb",
+     "look": "A priest, undisturbed. The bandits have been using the lid as a shelf."
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 8,
+     "p": "tomb",
+     "look": "A priest, undisturbed. The bandits have been using the lid as a shelf."
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 12,
+     "p": "tomb",
+     "look": "A priest, undisturbed. The bandits have been using the lid as a shelf."
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 4,
+     "p": "tomb",
+     "look": "A priest, undisturbed. The bandits have been using the lid as a shelf."
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 8,
+     "p": "tomb",
+     "look": "A priest, undisturbed. The bandits have been using the lid as a shelf."
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 12,
+     "p": "tomb",
+     "look": "A priest, undisturbed. The bandits have been using the lid as a shelf."
+    },
+    {
+     "k": "chest",
+     "x": 20,
+     "y": 2,
+     "n": "Locked chest",
+     "lock": 12,
+     "key": "vaultkey",
+     "items": [
+      "chalice",
+      "potion2"
+     ],
+     "gold": 160
+    },
+    {
+     "k": "chest",
+     "x": 21,
+     "y": 2,
+     "n": "Locked chest",
+     "lock": 12,
+     "key": "vaultkey",
+     "items": [
+      "battleaxe",
+      "scrollshatter"
+     ],
+     "gold": 90,
+     "trap": {
+      "dc": 12,
+      "save": "con",
+      "dmg": "1d8",
+      "dt": "poison"
+     }
+    },
+    {
+     "k": "mon",
+     "x": 34,
+     "y": 48,
+     "m": "zombie",
+     "group": "cold"
+    },
+    {
+     "k": "mon",
+     "x": 35,
+     "y": 50,
+     "m": "zombie",
+     "group": "cold"
+    },
+    {
+     "k": "mon",
+     "x": 4,
+     "y": 14,
+     "m": "skeleton",
+     "group": "choir"
+    },
+    {
+     "k": "mon",
+     "x": 6,
+     "y": 18,
+     "m": "skeleton",
+     "group": "choir"
+    },
+    {
+     "k": "mon",
+     "x": 3,
+     "y": 22,
+     "m": "skeleton",
+     "group": "choir"
+    },
+    {
+     "k": "mon",
+     "x": 6,
+     "y": 25,
+     "m": "skeleton",
+     "group": "choir"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 12,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 15,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 20,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 28,
+     "p": "bones"
+    },
+    {
+     "k": "chest",
+     "x": 5,
+     "y": 10,
+     "n": "Cracked niche",
+     "items": [
+      "antitoxin",
+      "potion"
+     ],
+     "gold": 12
+    },
+    {
+     "k": "mon",
+     "x": 12,
+     "y": 19,
+     "m": "websp",
+     "group": "webs"
+    },
+    {
+     "k": "mon",
+     "x": 11,
+     "y": 23,
+     "m": "rat",
+     "group": "webs"
+    },
+    {
+     "k": "mon",
+     "x": 14,
+     "y": 24,
+     "m": "rat",
+     "group": "webs"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 21,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 27,
+     "p": "bones"
+    },
+    {
+     "k": "chest",
+     "x": 14,
+     "y": 18,
+     "n": "Rotten coffin",
+     "items": [
+      "prayerbook"
+     ],
+     "gold": 8
+    },
+    {
+     "k": "npc",
+     "x": 12,
+     "y": 44,
+     "id": "prior",
+     "group": "prior"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 42,
+     "p": "tomb",
+     "look": "Trees and mountains, lakes, and a cloudy sky. Whoever carved this missed being outdoors."
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 43,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 43,
+     "p": "candles"
+    },
+    {
+     "k": "mon",
+     "x": 18,
+     "y": 44,
+     "m": "skeleton",
+     "group": "prior",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 18,
+     "y": 46,
+     "m": "skeleton",
+     "group": "prior",
+     "hidden": true
+    },
+    {
+     "k": "zone",
+     "x": 6,
+     "y": 46,
+     "w": 18,
+     "h": 2,
+     "once": true,
+     "talk": "prior",
+     "if": "!priordone"
+    }
+   ]
+  }
+ },
+ "people": {
+  "ansel": {
+   "name": "Mother Ansel",
+   "talk": "ansel",
+   "shop": [
+    "potion",
+    "antitoxin",
+    "tools",
+    "shield",
+    "chainshirt",
+    "mace",
+    "warhammer",
+    "longbow"
+   ],
+   "look": {
+    "female": 1,
+    "hair": "#d9d3c8",
+    "hairstyle": "bun",
+    "cloth": "#c9bd97",
+    "cloak": "#5d6869"
+   }
+  },
+  "pell": {
+   "name": "Pell",
+   "mon": "bandit",
+   "look": {
+    "hair": "#4a3424",
+    "cloth": "#5d4a35",
+    "hood": 1,
+    "cloak": "#a3262a",
+    "female": 1
+   },
+   "talk": "pell"
+  },
+  "b1": {
+   "name": "Bandit",
+   "mon": "bandit",
+   "look": {
+    "hair": "#4a3424",
+    "cloth": "#4a4338",
+    "hood": 1,
+    "cloak": "#a3262a"
+   }
+  },
+  "b2": {
+   "name": "Bandit",
+   "mon": "bandit",
+   "look": {
+    "hair": "#4a3424",
+    "cloth": "#5a4632",
+    "hood": 1,
+    "cloak": "#a3262a"
+   }
+  },
+  "b3": {
+   "name": "Bandit",
+   "mon": "bandit",
+   "look": {
+    "hair": "#4a3424",
+    "cloth": "#3f4a2c",
+    "hood": 1,
+    "cloak": "#a3262a"
+   }
+  },
+  "oconnor": {
+   "name": "O'Connor",
+   "talk": "oconnor",
+   "mon": "captain",
+   "look": {
+    "hair": "#a5522a",
+    "beard": 1,
+    "cloth": "#7b2530",
+    "cloak": "#a3262a"
+   },
+   "dies": "set:vaultknown,give:vaultkey"
+  },
+  "prior": {
+   "name": "Prior Halvard",
+   "talk": "prior",
+   "mon": "prior",
+   "look": {
+    "cloth": "#8a7a4a",
+    "cloak": "#5a2530"
+   },
+   "dies": "set:priordone,set:broken,quest:dead=back"
+  },
+  "garrick": {
+   "name": "Garrick Stone",
+   "companion": true,
+   "cls": "fighter",
+   "race": "halforc",
+   "talk": "garrick",
+   "bio": "Used to guard the valley road.",
+   "look": {
+    "hair": "#1f1a17",
+    "cloth": "#4a5a6a",
+    "skin": "#8fa07a"
+   },
+   "skills": [
+    "athletics",
+    "intimidation"
+   ]
+  },
+  "lys": {
+   "name": "Lys Amberlane",
+   "companion": true,
+   "cls": "wizard",
+   "race": "highelf",
+   "talk": "lys",
+   "bio": "Writing a book about tombs.",
+   "look": {
+    "female": 1,
+    "hair": "#c9a25a",
+    "hairstyle": "long",
+    "cloth": "#35566b"
+   },
+   "skills": [
+    "history",
+    "arcana"
+   ]
+  },
+  "oswin": {
+   "name": "Brother Oswin",
+   "companion": true,
+   "cls": "cleric",
+   "race": "human",
+   "talk": "oswin",
+   "bio": "Ansel's curate. Frightened, and going anyway.",
+   "look": {
+    "hair": "#7a4b2a",
+    "hairstyle": "bald",
+    "cloth": "#c9bd97",
+    "cloth2": "#6b5a3a"
+   },
+   "skills": [
+    "religion",
+    "insight"
+   ]
+  }
+ },
+ "talks": {
+  "ansel": {
+   "open": [
+    {
+     "if": "priordone",
+     "to": "done"
+    },
+    {
+     "if": "quest:dead",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Do you hear that?\" The old priest holds up one finger. Under your feet, very faintly, men are singing. \"That is the evening office. The last people who knew it have been in those tombs three hundred years.\"",
+     "say": [
+      {
+       "text": "\"What woke them?\"",
+       "to": "woke"
+      },
+      {
+       "text": "\"And the bandits?\"",
+       "to": "band"
+      }
+     ],
+     "who": "ansel"
+    },
+    "woke": {
+     "text": "\"Theft, I should think. It usually is. Priests are buried with their cups, you know. Take the cup, and a man lies there thirsty.\" She folds her hands. \"Put it right if you can. Put them down if you must. I will pay the same for both, and think differently of you.\"",
+     "say": [
+      {
+       "text": "\"We will go down.\"",
+       "to": "go",
+       "do": "quest:dead=down"
+      },
+      {
+       "text": "\"And the bandits?\"",
+       "to": "band"
+      }
+     ],
+     "who": "ansel"
+    },
+    "band": {
+     "text": "\"Red cloths on their heads, and a man called O'Connor who sleeps in a bishop. They robbed the valley. Some of them are hardly more than children.\" She sighs. \"Use your judgement. I have run out of mine.\"",
+     "say": [
+      {
+       "text": "\"We will go down.\"",
+       "to": "go",
+       "do": "quest:dead=down"
+      },
+      {
+       "text": "\"What woke the dead?\"",
+       "to": "woke"
+      }
+     ],
+     "who": "ansel"
+    },
+    "go": {
+     "text": "\"Bless you. I have a few useful things in the cart, and the prices are wicked. The roof wants mending.\"",
+     "say": [
+      {
+       "text": "\"Show me.\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Until later, then.\""
+      }
+     ],
+     "who": "ansel"
+    },
+    "again": {
+     "text": "\"Still singing,\" says Mother Ansel.",
+     "say": [
+      {
+       "text": "\"What have you got in the cart?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Not for long.\""
+      }
+     ],
+     "who": "ansel"
+    },
+    "done": {
+     "text": "You both listen. There is wind, and a crow.",
+     "say": [
+      {
+       "text": "\"He has his cup back. He said thank you.\"",
+       "do": "gold:150,end:quiet",
+       "if": "!broken"
+      },
+      {
+       "text": "\"I had to put him down.\"",
+       "do": "gold:150,end:broken",
+       "if": "broken"
+      },
+      {
+       "text": "\"It is quiet.\" Say nothing about the vault.",
+       "do": "end:share",
+       "if": "share"
+      }
+     ],
+     "who": "ansel"
+    }
+   }
+  },
+  "pell": {
+   "open": [
+    {
+     "if": "truce",
+     "to": "after"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "A young woman in a red bandanna has a sword pointed at you, and is standing so that she can also see the door behind her. \"Living or dead? *Quick.*\"",
+     "say": [
+      {
+       "text": "\"Living. We are here about your dead.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 11,
+       "fail": "no",
+       "to": "truce"
+      },
+      {
+       "text": "\"The captain sent for a priest.\"",
+       "to": "truce",
+       "if": "class:cleric"
+      },
+      {
+       "text": "\"You robbed the valley road.\"",
+       "to": "no"
+      }
+     ],
+     "who": "pell"
+    },
+    "truce": {
+     "text": "The sword comes down about a foot. \"Nine nights. Nobody has slept. We only opened the one door.\" She jerks her head north. \"Captain is up the passage, in the bed with the lid. West door is the one. I would not touch the handle.\"",
+     "say": [
+      {
+       "text": "\"Then nobody touches anybody.\"",
+       "do": "set:truce,xp:75"
+      }
+     ],
+     "who": "pell"
+    },
+    "no": {
+     "text": "\"Then you picked a bad week,\" says Pell, and whistles.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "set:enemies,fight:pell,fight:b1,fight:b2,fight:b3"
+      }
+     ],
+     "who": "pell"
+    },
+    "after": {
+     "text": "\"Is it done? It is still singing, so it is not done.\"",
+     "say": [
+      {
+       "text": "\"Soon.\""
+      }
+     ],
+     "who": "pell"
+    }
+   }
+  },
+  "oconnor": {
+   "open": [
+    {
+     "if": "vaultknown",
+     "to": "after"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The man in the sarcophagus has a feather quilt up to his chin and a cutlass on top of it. \"If you are dead, I have already said sorry.\"",
+     "say": [
+      {
+       "text": "\"We can settle your dead. What did you take?\"",
+       "to": "took"
+      },
+      {
+       "text": "\"You are finished, O'Connor.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "oconnor"
+    },
+    "took": {
+     "text": "\"A cup. One cup! Gold, with a stag on it. It is in the vault, with everything else, and I am not going past that door to put it back.\" He looks at you with sudden hope. \"The vault is behind the north wall of the hall. It looks like wall. That is the idea of it.\"",
+     "say": [
+      {
+       "text": "\"We will return it. You leave the valley tonight.\" (Intimidation)",
+       "skill": "intimidation",
+       "dc": 12,
+       "fail": "grumble",
+       "to": "leave"
+      },
+      {
+       "text": "\"We return the cup, and split the rest with you.\"",
+       "to": "split"
+      },
+      {
+       "text": "\"Thank you. And now you are finished.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "oconnor"
+    },
+    "leave": {
+     "text": "\"Tonight. Yes. I hear the coast is nice.\" He is already looking for his other boot.",
+     "say": [
+      {
+       "text": "\"Good.\"",
+       "do": "set:vaultknown,give:vaultkey,set:leaving,xp:100"
+      }
+     ],
+     "who": "oconnor"
+    },
+    "grumble": {
+     "text": "\"You are very tall for somebody asking a favour. Put the cup back first. Then we will see who leaves.\"",
+     "say": [
+      {
+       "text": "\"We will.\"",
+       "do": "set:vaultknown,give:vaultkey"
+      }
+     ],
+     "who": "oconnor"
+    },
+    "split": {
+     "text": "\"Now *that*,\" says O'Connor, sitting up, \"is the first sensible thing anybody has said to me since Michaelmas.\"",
+     "say": [
+      {
+       "text": "Shake on it.",
+       "do": "set:vaultknown,give:vaultkey,set:share"
+      }
+     ],
+     "who": "oconnor"
+    },
+    "fight": {
+     "text": "\"Everybody says that,\" says O'Connor, and throws the quilt at you.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "set:vaultknown,give:vaultkey,fight:oconnor"
+      }
+     ],
+     "who": "oconnor"
+    },
+    "after": {
+     "text": "\"The wall. North side of the hall. Go on.\"",
+     "say": [
+      {
+       "text": "\"Going.\""
+      }
+     ],
+     "who": "oconnor"
+    }
+   }
+  },
+  "prior": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "A dead man in a priest's robe stands at the head of his own tomb, conducting. He does not turn round. \"You are late. And you have brought weapons to the evening office.\"",
+     "say": [
+      {
+       "text": "Hold out the stag cup.",
+       "to": "cup",
+       "if": "item:chalice"
+      },
+      {
+       "text": "\"Father, why do you sing?\"",
+       "to": "why"
+      },
+      {
+       "text": "Read him the response from his own prayer book.",
+       "to": "book",
+       "if": "item:prayerbook"
+      },
+      {
+       "text": "\"It is time you lay down.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "prior"
+    },
+    "why": {
+     "text": "\"Because I am thirsty. I was buried with a cup, and the cup is gone, and I cannot end the office without it. So we go round again.\" The skull turns. \"Do you have my cup?\"",
+     "say": [
+      {
+       "text": "\"Yes. Here.\"",
+       "to": "cup",
+       "if": "item:chalice"
+      },
+      {
+       "text": "\"I will bring it.\"",
+       "do": "quest:dead=cup"
+      },
+      {
+       "text": "\"No. Lie down, old man.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "prior"
+    },
+    "book": {
+     "text": "He stops. The whole dark stops. \"...And let the earth be light upon us,\" he finishes. \"Nobody has given me the response in such a long time. I will wait for the cup a little more kindly.\"",
+     "say": [
+      {
+       "text": "\"I will bring it.\"",
+       "do": "quest:dead=cup,set:kind,xp:50"
+      }
+     ],
+     "who": "prior"
+    },
+    "cup": {
+     "text": "He takes it in both hands. There is nothing in it. He drinks anyway, for a long while, and sets it down. \"There,\" says Prior Halvard. \"*There.* Amen.\" All along the passages, a hundred quiet voices say it after him.",
+     "say": [
+      {
+       "text": "\"Amen.\"",
+       "do": "take:chalice,set:priordone,quest:dead=back,xp:200,remove:prior"
+      }
+     ],
+     "who": "prior"
+    },
+    "fight": {
+     "text": "\"Then you may join the choir,\" says the Prior.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "fight:prior,spawn:prior"
+      }
+     ],
+     "who": "prior"
+    }
+   }
+  },
+  "garrick": {
+   "open": [
+    {
+     "if": "with:garrick",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"I was on the last wagon they took.\" The guard is sharpening something that is already sharp. \"They let me walk home. In my socks.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:garrick"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "garrick"
+    },
+    "join": {
+     "text": "\"I want my boots back. Everything else is a bonus.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "garrick"
+    },
+    "along": {
+     "text": "\"Look at their feet, when we find them.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "garrick"
+    }
+   }
+  },
+  "lys": {
+   "open": [
+    {
+     "if": "with:lys",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Nine nights of plainsong, in a mode nobody has used for three centuries.\" The elf has ink on her nose. \"They are not haunting anyone. They are *rehearsing*.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:lys"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "lys"
+    },
+    "join": {
+     "text": "\"I shall need somebody to stand in front of me.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "lys"
+    },
+    "along": {
+     "text": "\"Do try not to break the tombs. The people are more replaceable.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "lys"
+    }
+   }
+  },
+  "oswin": {
+   "open": [
+    {
+     "if": "with:oswin",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Mother Ansel says the dead only want something put right.\" The curate's hands are shaking, and he looks at them as if they were somebody else's. \"I would like to be the sort of person who goes and asks.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:oswin"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "oswin"
+    },
+    "join": {
+     "text": "\"Right. Yes. Oh dear.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "oswin"
+    },
+    "along": {
+     "text": "\"I am still frightened. It turns out you can do both.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "oswin"
+    }
+   }
+  }
+ },
+ "quests": {
+  "dead": {
+   "name": "The singing under Hallow Cross",
+   "stages": {
+    "down": "The dead priests under the ruined temple are singing. Find out what was taken from them, or put them down.",
+    "cup": "The Prior cannot end the service without his cup. The bandits have it, in a vault behind the north wall of their hall.",
+    "back": "The singing has stopped. Go up and tell Mother Ansel."
+   }
+  }
+ },
+ "items": {
+  "vaultkey": {
+   "name": "Vault key",
+   "type": "misc",
+   "value": 0,
+   "desc": "O'Connor kept it in his boot."
+  },
+  "chalice": {
+   "name": "Stag cup",
+   "type": "misc",
+   "value": 0,
+   "desc": "Gold, and very plain except for the stag."
+  },
+  "prayerbook": {
+   "name": "Mouldy prayer book",
+   "type": "misc",
+   "value": 0,
+   "desc": "The evening office, with the responses marked in red."
+  }
+ },
+ "monsters": {
+  "captain": {
+   "base": "bandit",
+   "name": "O'Connor",
+   "hp": "5d8+10",
+   "ac": 14,
+   "cr": 1,
+   "xp": 200,
+   "multi": 2,
+   "atks": [
+    {
+     "n": "Cutlass",
+     "hit": 4,
+     "dmg": "1d6+2",
+     "dt": "slashing"
+    }
+   ]
+  },
+  "websp": {
+   "base": "spider",
+   "name": "Web spider",
+   "hp": "2d10+4",
+   "cr": "1/2",
+   "xp": 100,
+   "tint": {
+    "scale": 0.85
+   },
+   "atks": [
+    {
+     "n": "Bite",
+     "hit": 4,
+     "dmg": "1d6+1",
+     "dt": "piercing",
+     "extra": "1d6",
+     "edt": "poison",
+     "save": [
+      "con",
+      11
+     ],
+     "half": 1
+    },
+    {
+     "n": "Web",
+     "hit": 4,
+     "dmg": "",
+     "dt": "",
+     "range": 30,
+     "cond": "restrained",
+     "dur": 60,
+     "breakdc": 11,
+     "recharge": 6
+    }
+   ]
+  },
+  "prior": {
+   "base": "wight",
+   "name": "Prior Halvard",
+   "hp": "6d8+6",
+   "ac": 13,
+   "cr": 2,
+   "xp": 450,
+   "multi": 1,
+   "gear": "mace",
+   "wear": "",
+   "resist": [
+    "necrotic"
+   ],
+   "atks": [
+    {
+     "n": "Censer",
+     "hit": 4,
+     "dmg": "1d8+2",
+     "dt": "bludgeoning",
+     "extra": "1d4",
+     "edt": "necrotic"
+    }
+   ]
+  }
+ },
+ "endings": {
+  "quiet": {
+   "title": "Amen",
+   "text": "Mother Ansel has the stair filled in, and then, after thinking about it, has a small door put in it instead. Once a year somebody goes down with a cup of wine. The valley road is open. It is said that if you lie down in the grass at Hallow Cross on a still evening you can hear, very faintly, nothing at all."
+  },
+  "broken": {
+   "title": "The last of the choir",
+   "text": "The singing has stopped. Mother Ansel pays you to the penny, and does not ask how. Her curate learns the evening office out of a mouldy book that somebody brought up, and sings it over the filled-in stair, by himself, rather badly. Nobody gives him the response."
+  },
+  "share": {
+   "title": "Honest shares",
+   "text": "The vault divides very neatly. O'Connor buys an inn on the coast, and hangs a red bandanna over the bar, and never once mentions where the money came from. The valley goes without its silver. You have the decency, for a while, to take another road."
+  }
+ }
+}

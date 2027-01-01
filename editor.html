@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>BG Minus 1 adventure editor</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:ital,wght@0,400;0,600;1,400&family=Grenze+Gotisch:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="editor.css"></head>
+<body>
+<header><a class="btn" href="index.html">Title</a><h1 id="name"></h1><button data-e="undo" id="undo">Undo</button><button data-e="redo" id="redo">Redo</button><button data-e="check" id="check">Check</button><button data-e="file">File</button><button class="go" data-e="play">Play it</button></header>
+<nav id="tabs"></nav><main id="main"></main><div id="panel" hidden><div class="sheet"><button class="x" data-e="shut">Close</button><div id="body"></div></div></div>
+<script src="srd.js"></script><script src="rules.js"></script><script src="story.js"></script><script src="editor.js"></script>
+</body></html>

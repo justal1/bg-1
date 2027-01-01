@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>BG Minus 1</title>
+<meta name="claude:search" content="A party role-playing game in the style of the classic isometric computer RPGs, using fifth edition D&D rules from the System Reference Document. Lead up to six adventurers through a moonlit fen, a tavern and a barrow, with real-time combat you can pause, companions, conversations and several endings. Includes an adventure editor, so you can make and share your own modules.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:ital,wght@0,400;0,600;1,400&family=Grenze+Gotisch:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body data-s="load">
+<canvas id="c" aria-label="Game view"></canvas><div id="shade"></div><div id="floats" aria-hidden="true"></div><div id="boxsel" hidden></div>
+<p id="loading">Lighting the candles...</p>
+<main id="menu"><h1>BG Minus 1</h1><p class="tag">Six adventurers, one pause button, and the rules you already know.</p><div id="mods"></div>
+  <nav><button id="m_cont" class="go" hidden>Continue</button><a class="btn" href="editor.html">Make an adventure</a><label class="btn" for="m_file">Open an adventure file</label><input type="file" id="m_file" accept=".json,application/json" hidden><button id="m_help">How to play</button></nav>
+  <p class="small">Uses the System Reference Document 5.1 by Wizards of the Coast LLC, under CC-BY-4.0. Not affiliated with or endorsed by Wizards of the Coast.</p></main>
+<section id="hud">
+  <div id="place"></div><div id="paused" aria-live="polite"><b>Paused</b><span></span></div>
+  <div id="side"></div>
+  <div id="tools"><button data-open="bag">Inventory</button><button data-open="sheet">Character</button><button data-open="tactics">Tactics</button><button data-open="journal">Journal</button><button data-open="rest">Rest</button><button data-open="menu2">Menu</button></div>
+  <div id="bar"><div id="log" role="log"></div><div id="acts"></div><button id="pause">Pause</button></div>
+  <div id="tip" hidden></div>
+</section>
+<section id="talk" hidden><img alt=""><div><h2></h2><p></p><ol></ol></div></section>
+<div id="panel" hidden><div class="sheet"><button class="x" aria-label="Close">Close</button><div id="body"></div></div></div>
+<div id="fade"><span></span></div>
+<script src="vendor/three.min.js"></script><script src="srd.js"></script><script src="rules.js"></script><script src="story.js"></script><script src="audio.js"></script><script src="world.js"></script><script src="game.js"></script><script src="tactics.js"></script><script src="ui.js"></script><script src="loot.js"></script><script src="main.js"></script>
+</body></html>

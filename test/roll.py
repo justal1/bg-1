@@ -1,0 +1,19 @@
+"""python3 test/cdp.py test/roll.py : rolling, rerolling, storing and swapping ability scores."""
+import asyncio, os
+OUT=os.environ.get('OUT','/tmp')
+async def run(p):
+    js=p.js; ok=lambda c,m: print(('ok   ' if c else 'FAIL ')+m)
+    async def press(s):
+        r=await js(f"(()=>{{const e=document.querySelector({s!r});e.scrollIntoView({{block:'center'}});const r=e.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2]}})()"); await p.mouse('mousePressed',*r,1); await p.mouse('mouseReleased',*r); await asyncio.sleep(.06)
+    do=lambda d: press(f'[data-do="{d}"]'); ab=lambda: js("({...UI.d.abil})")
+    await js("UI.create(JSON.parse(JSON.stringify(UI.first)));0"); a=await ab(); await do('n_reroll'); b=await ab(); ok(a!=b and await js("UI.d.rolls")==2,'reroll changes the scores')
+    await p.shot(OUT+'/r1.jpg'); await do('n_store'); await do('n_reroll'); await p.cmd('Input.dispatchKeyEvent',type='keyDown',key='Enter',code='Enter',text='\r',windowsVirtualKeyCode=13); await p.cmd('Input.dispatchKeyEvent',type='keyUp',key='Enter',code='Enter',windowsVirtualKeyCode=13); ok(await js("UI.d.rolls")==4,'Enter keeps rerolling'); await do('n_recall'); ok(await ab()==b,'recall brings back the stored roll')
+    await do('n_swap:str'); await do('n_swap:cha'); c=await ab(); ok(c['str']==b['cha'] and c['cha']==b['str'],'swap two abilities'); await do('n_cls:wizard'); d=await ab(); ok(sorted(d.values())==sorted(c.values()) and d['int']==max(d.values()),'changing class keeps the roll, best score in Intelligence')
+    lo=min(d,key=lambda k:d[k] if d[k]>3 else 99); hi=min((k for k in d if k!=lo and d[k]<18),key=lambda k:d[k]); T=await js("document.querySelector('#n_total').textContent")
+    ok(await js("[...document.querySelectorAll('[data-do^=\"n_ab\"][data-do$=\":1\"]')].every(b=>b.disabled)"),'nothing can be raised without spare points'); await do(f'n_ab:{lo}:-1'); ok(await js("UI.d.spare")==1 and await js("document.querySelector('[data-do=n_go]').disabled"),'lowering gives a spare point, which must be spent'); await p.shot(OUT+'/r3.jpg'); await do('n_store'); await do(f'n_ab:{hi}:1'); g=await ab(); ok(g[lo]==d[lo]-1 and g[hi]==d[hi]+1 and await js("UI.d.spare")==0 and not await js("document.querySelector('[data-do=n_go]').disabled"),'the point goes where you put it'); ok(await js("document.querySelector('#n_total').textContent")==T,'the total never changes'); await do('n_recall'); ok(await js("UI.d.spare")==1,'recall remembers spare points'); await do(f'n_ab:{hi}:1'); d=await ab()
+    for _ in range(20): await js(f"UI.do('n_ab:{lo}:-1');0")
+    ok((await ab())[lo]==3,'no ability goes below 3'); [await js(f"UI.do('n_ab:{lo}:1');0") for _ in range(20)]; ok(await ab()==d and await js("UI.d.spare")==0,'and the points all come back')
+    await do('n_mode:buy'); ok(await js("UI.left()")==0 and await js("!UI.d.roll"),'point buy still there'); await do('n_mode:roll'); ok(sorted((await ab()).values())==sorted(d.values()),'switching back keeps the roll')
+    m=await js("(()=>{let s=0,lo=99,hi=0;const d=UI.fresh('fighter');for(let i=0;i<20000;i++){UI.reroll(d);for(const v of Object.values(d.abil)){s+=v;lo=Math.min(lo,v);hi=Math.max(hi,v)}}return [s/120000,lo,hi]})()"); ok(abs(m[0]-12.245)<.04 and m[1]==3 and m[2]==18,f'average {m[0]:.2f} (4d6 drop lowest is 12.24), range {m[1]} to {m[2]}')
+    await p.size(400,800,True); await asyncio.sleep(.2); ok(await js("document.querySelector('.sheet').scrollWidth<=document.querySelector('.sheet').clientWidth"),'fits a phone'); await js("document.querySelector('.total').scrollIntoView();0"); await p.shot(OUT+'/r2.jpg'); await p.size(1280,760)
+    e=await ab(); await do('n_more'); ok(await js("!!UI.d.roll&&UI.made.length==1"),'the next adventurer gets a fresh roll'); await js("UI.do('n_go');0"); ok(await js("G.party[0].abil.int")==e['int']+1,'rolled scores reach the game')

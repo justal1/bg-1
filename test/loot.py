@@ -1,0 +1,30 @@
+"""python3 test/cdp.py test/loot.py : searching bodies with a real mouse, key and finger, saving, and what each adventure's enemies are worth."""
+import asyncio, os
+OUT=os.environ.get('OUT','/tmp')
+async def run(p):
+    ok=lambda c,m: print(('ok   ' if c else 'FAIL ')+m); js=p.js
+    async def click(x,y): await p.mouse('mouseMoved',x,y); await asyncio.sleep(.05); await p.mouse('mousePressed',x,y,1); await p.mouse('mouseReleased',x,y); await asyncio.sleep(.1)
+    async def el(e): r=await js(f"(()=>{{const r=({e}).getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2]}})()"); await click(*r)
+    async def wait(c,n=60):
+        for _ in range(n):
+            if await js(c): return True
+            await asyncio.sleep(.1)
+        return False
+    btn=lambda t:f"[...document.querySelectorAll('button')].find(b=>b.textContent.trim().startsWith({t!r})&&b.offsetParent)"
+    await js("UI.create(JSON.parse(JSON.stringify(UI.shelf.find(a=>a.id=='lost-catacombs'))));UI.do('n_go');UI.close();R.seed=5;G.opt.start=G.opt.down=false;window.mk=(m,x,y)=>{const u=R.makeMonster(m);Object.assign(u,{x,y,awake:true});G.units.push(u);return u};const L=G.lead();window.b1=mk('bandit',L.x+2,L.y);window.b2=mk('bandit',L.x+3,L.y+1);window.w1=mk('wolf',L.x-2,L.y);for(const u of [b1,b2,w1])R.die(u);b1.loot.items.potion=1;b1.loot.gold=7;G.tick(.1);G.follow=true;0")
+    await wait("!G.combat"); await asyncio.sleep(.8)
+    ok(await js("!!b1.loot.items.worn_scimitar&&!!b2.loot.items.worn_scimitar"),'bandits leave the scimitars they were using'); ok(await js("!G.rich(w1)"),'a wolf carries nothing'); ok(await js("V.figs.get(b1.id).ring.visible&&!V.figs.get(w1.id).ring.visible"),'a ring marks only bodies worth searching')
+    xy=await js("V.screen(b1.x,b1.y,.2)"); await p.mouse('mouseMoved',*xy); await asyncio.sleep(.1); ok('Search' in await js("document.querySelector('#tip').textContent"),'the pointer says what a click will do'); await p.shot(OUT+'/l1.jpg')
+    g=await js("G.gold"); await click(*xy); ok(await wait("UI.open=='loot'"),'click a body, walk to it, see what is there'); await p.shot(OUT+'/l2.jpg'); ok(await js("UI.pile.length")==2,'bodies lying together are searched together')
+    await el(btn('Potion of healing').replace('button','#body button')); ok(await js("G.bag.potion")==3 and await js("UI.open")=='loot','take one thing and leave the rest'); await el(btn('Take everything')); ok(await js("UI.open==null&&!G.rich(b1)&&!G.rich(b2)&&G.bag.worn_scimitar==2") and await js("G.gold")>=g+7,'take everything, and the panel closes')
+    ok(await js("(()=>{const w=R.item('worn_scimitar'),f=R.item('fine_longsword');return w.dmg=='1d6'&&w.value==5&&f.bonus==1&&f.n=='Longsword +1'&&R.canUse(G.lead(),f)})()"),'worn and +1 items have the right numbers'); await js("UI.equip(G.lead(),'worn_scimitar');0"); ok(await js("G.lead().eq.main=='worn_scimitar'&&UI.face(G.lead()).length>100"),'worn gear can be used, and is drawn')
+    await js("window.o1=mk('orc',G.lead().x+4,G.lead().y);R.die(o1);G.tick(.1);0"); await wait("!G.combat"); await js("UI.do('save');UI.close();window.L0=JSON.stringify(o1.loot);UI.do('load');0"); await asyncio.sleep(.5); ok(await js("G.units.some(u=>u.mon=='orc'&&JSON.stringify(u.loot)==L0)"),'saving keeps what is on a body')
+    await p.cmd('Input.dispatchKeyEvent',type='keyDown',key='l',code='KeyL'); await p.cmd('Input.dispatchKeyEvent',type='keyUp',key='l',code='KeyL'); ok(await wait("UI.open=='loot'"),'L searches the nearest body'); await js("UI.close();0")
+    await p.size(400,800,True); await p.cmd('Emulation.setTouchEmulationEnabled',enabled=True); await js("V.resize();G.sel=[G.lead().id];UI.refresh();0"); await asyncio.sleep(.5); await p.shot(OUT+'/l3.jpg'); await el(btn('Search bodies')); ok(await wait("UI.open=='loot'"),'the button works on a phone-sized screen'); await p.shot(OUT+'/l4.jpg'); ok(await js("document.documentElement.scrollWidth<=innerWidth"),'nothing spills off the side'); await p.size(1280,760)
+    await js("UI.close();G.bag={worn_scimitar:3,worn_leather:2,potion:1};G.gold=0;UI.shop(G.units.find(u=>u.person=='ansel')||{person:'ansel',name:'x'});0"); await asyncio.sleep(.1); await p.shot(OUT+'/l5.jpg'); await el(btn('Sell all worn')); ok(await js("G.gold==8&&!G.bag.worn_scimitar&&G.bag.potion==1"),'worn gear sells together, for very little'); await js("UI.close();0")
+    ok(await js("""(()=>{const a=JSON.parse(JSON.stringify(G.adv));a.monsters={...a.monsters,x:{base:'rat',name:'X',loot:['garnet*2','fine_mace'],purse:30},y:{base:'rat',name:'Y',loot:['nonsense']}};const c=Story.check(a);G.adv=R.custom=a;const u=mk('x',5,5);R.die(u);return c.filter(q=>q.bad).length==1&&u.loot.items.garnet==2&&u.loot.items.fine_mace==1&&u.loot.gold==30})()"""),"an adventure's own loot is always there, and mistakes are reported")
+    print('enemies in each adventure, averaged over 40 goes: gold carried | sale value of everything else | +1 gear and charms | potions | gold in chests')
+    print(await js("""(()=>{const out=[];for(const a of UI.shelf){let g=0,v=0,f=0,p=0;const N=40;let ch=0;for(const ar of Object.values(a.areas))for(const t of ar.things)if(t.k=='chest')ch+=t.gold||0;
+      for(let n=0;n<N;n++){G.adv=R.custom=a;G.bag={};G.units=[];G.party=['fighter','rogue','cleric','wizard'].map(c=>R.makeChar({cls:c,level:a.level}));const talkers=new Set(JSON.stringify(a.talks).match(/fight:[\\w-]+/g)?.map(s=>s.slice(6)));const foes=[];for(const ar of Object.values(a.areas))for(const t of ar.things){if(t.k=='mon')foes.push(R.makeMonster(t.m));if(t.k=='npc'&&talkers.has(t.id)&&!foes.some(u=>u.person==t.id))foes.push(G.person(t.id));}G.units=foes;
+      for(const u of foes){const L=G.leave(u);g+=L.gold;for(const [i,k] of Object.entries(L.items)){G.bag[i]=(G.bag[i]||0)+k;const it=R.item(i);if(/^fine_/.test(i)||/protection/.test(i))f+=k;else if(/^potion/.test(i))p+=k;else v+=k*Math.floor(it.value/2);}}}
+      out.push(a.title.padEnd(28)+'level '+a.level+'  '+[g,v,f,p].map(x=>(x/N).toFixed(x/N<10?1:0).padStart(5)).join(' | ')+' | '+ch);}return out.join('\\n')})()"""))

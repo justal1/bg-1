@@ -1,0 +1,1712 @@
+{
+ "format": 1,
+ "id": "haunted-shrine",
+ "title": "The Haunted Shrine",
+ "author": "Adapted for BG Minus 1",
+ "licence": "CC-BY-SA-3.0",
+ "credit": "From \"The Haunted Shrine\" by Todd Hughes, One Page Dungeon Contest 2010, CC BY-SA 3.0. Changed for this game, and shared under the same licence: creativecommons.org/licenses/by-sa/3.0",
+ "level": 1,
+ "blurb": "Father Ludo was murdered in his own shrine, and now he walks. Travellers have started to vanish. Everybody in Alder Cross is sure it is the ghost, and somebody is very glad of that.",
+ "intro": [
+  "Father Ludo kept the shrine at Alder Cross for thirty-one years. In the autumn somebody killed him in it.",
+  "He has been seen in the halls since then, always at a distance, always walking away. Nobody has gone in. And this month four travellers have stopped at the Cross for the night, and not one of them has left."
+ ],
+ "start": {
+  "area": "town",
+  "x": 22,
+  "y": 21
+ },
+ "areas": {
+  "town": {
+   "name": "Alder Cross",
+   "mood": "dusk",
+   "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TT,,,,,,,,,,,,,############,,,,,,,,,,,,,,,TT",
+    "TT,,,,,T,,,,,,,############,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,T,,############,,,,,,T,,,,,,,,TT",
+    "TT,,T,,,,,,,,,,############,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,############,,,,,,,,,,,T,,,TT",
+    "TT,,,,,,,,,,,,,#####::#####,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,T,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,T,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,::::::::::::::::::::::::::::::::,,,,TT",
+    "TT,,,,::::::::::::::::::::::::::::::::,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,T,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,T,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,T,,,,,,,,,,,::,,,,,,,,,,,,,,T,,,,,TT",
+    "TT,,,,,,,,,,,,T,,,,,::,,,,,,,,T,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,TT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 20,
+     "y": 7,
+     "w": 2,
+     "h": 1,
+     "n": "Shrine door",
+     "to": [
+      "shrine",
+      12,
+      21
+     ],
+     "if": "quest:ghost",
+     "say": "The door is not locked. Nobody in Alder Cross would dream of trying it. Ask somebody why."
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 9,
+     "p": "gravestone"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 11,
+     "p": "gravestone"
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 9,
+     "p": "gravestone"
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 11,
+     "p": "gravestone"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 15,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 32,
+     "y": 15,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 24,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 32,
+     "y": 24,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 22,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 22,
+     "p": "well"
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 18,
+     "p": "sign",
+     "look": "ALDER CROSS. Beds, beer, blessings. Somebody has crossed out blessings."
+    },
+    {
+     "k": "prop",
+     "x": 29,
+     "y": 21,
+     "p": "cart"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 18,
+     "p": "barrel"
+    },
+    {
+     "k": "npc",
+     "x": 15,
+     "y": 18,
+     "id": "hester"
+    },
+    {
+     "k": "npc",
+     "x": 26,
+     "y": 20,
+     "id": "corin"
+    },
+    {
+     "k": "npc",
+     "x": 27,
+     "y": 23,
+     "id": "corin",
+     "if": "corinclue,!ludoseen"
+    },
+    {
+     "k": "npc",
+     "x": 23,
+     "y": 24,
+     "id": "jem"
+    },
+    {
+     "k": "npc",
+     "x": 18,
+     "y": 17,
+     "id": "pia"
+    },
+    {
+     "k": "npc",
+     "x": 24,
+     "y": 13,
+     "id": "anselm"
+    },
+    {
+     "k": "zone",
+     "x": 18,
+     "y": 8,
+     "w": 6,
+     "h": 3,
+     "once": true,
+     "if": "quest:ghost",
+     "do": "remove:corin,set:corinwent",
+     "say": "When you look back at the fire, the pedlar has gone. You did not hear him get up."
+    }
+   ]
+  },
+  "shrine": {
+   "name": "The shrine",
+   "mood": "indoors",
+   "rows": [
+    "############################",
+    "############################",
+    "############################",
+    "##=======#................##",
+    "##=======#................##",
+    "##==######................##",
+    "##==#====#................##",
+    "##==#====#................##",
+    "##=======#................##",
+    "##=======#................##",
+    "##==#====#................##",
+    "##==######................##",
+    "##==#====#................##",
+    "##==#====#................##",
+    "##=======#................##",
+    "##=======#................##",
+    "##==#====#................##",
+    "##==#====#................##",
+    "##==#############..#########",
+    "##========================##",
+    "##========================##",
+    "##========================##",
+    "##========================##",
+    "##========================##",
+    "############==##############",
+    "############################",
+    "############################"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 12,
+     "y": 24,
+     "w": 2,
+     "h": 1,
+     "n": "Out to the square",
+     "to": [
+      "town",
+      20,
+      11
+     ]
+    },
+    {
+     "k": "door",
+     "x": 17,
+     "y": 18,
+     "w": 2,
+     "n": "Temple doors"
+    },
+    {
+     "k": "door",
+     "x": 2,
+     "y": 18,
+     "w": 2,
+     "n": "Side door"
+    },
+    {
+     "k": "door",
+     "x": 4,
+     "y": 14,
+     "h": 2,
+     "n": "Clerk's office"
+    },
+    {
+     "k": "door",
+     "x": 4,
+     "y": 8,
+     "h": 2,
+     "n": "Priest's office"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 3,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 7,
+     "y": 3,
+     "w": 2,
+     "h": 2,
+     "n": "Cellar stairs",
+     "to": [
+      "under",
+      6,
+      6
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 21,
+     "p": "fence",
+     "look": "A bench. There is a clean patch on it, the size of one person."
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 21,
+     "p": "fence",
+     "look": "A bench. There is a clean patch on it, the size of one person."
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 21,
+     "p": "fence",
+     "look": "A bench. There is a clean patch on it, the size of one person."
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 21,
+     "p": "fence",
+     "look": "A bench. There is a clean patch on it, the size of one person."
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 9,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 9,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 9,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 9,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 12,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 12,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 12,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 12,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 15,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 15,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 15,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 15,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 4,
+     "p": "altar",
+     "look": "The altar cloth has been folded. Ghosts do not fold."
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 4,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 4,
+     "p": "candles"
+    },
+    {
+     "k": "chest",
+     "x": 20,
+     "y": 6,
+     "n": "Podium",
+     "items": [
+      "symbol"
+     ],
+     "gold": 0
+    },
+    {
+     "k": "zone",
+     "x": 11,
+     "y": 13,
+     "w": 14,
+     "h": 3,
+     "once": true,
+     "do": "set:sawghost,xp:25",
+     "say": "An old priest stands by the altar with his back to you. He walks behind a pillar. He does not walk out again."
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 6,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 6,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 12,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 12,
+     "p": "pillar"
+    },
+    {
+     "k": "mon",
+     "x": 23,
+     "y": 4,
+     "m": "rat",
+     "group": "temple"
+    },
+    {
+     "k": "mon",
+     "x": 12,
+     "y": 5,
+     "m": "rat",
+     "group": "temple"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 17,
+     "p": "bookshelf"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 17,
+     "p": "bookshelf"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 13,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 12,
+     "p": "sign",
+     "n": "Portrait",
+     "look": "Father Ludo, blessing a cow. He has three fingers on his right hand. A little brass plate says THE BELL ROPE WON.",
+     "do": "set:portrait,xp:25"
+    },
+    {
+     "k": "mon",
+     "x": 7,
+     "y": 9,
+     "m": "centipede",
+     "group": "office"
+    },
+    {
+     "k": "mon",
+     "x": 6,
+     "y": 7,
+     "m": "centipede",
+     "group": "office"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 8,
+     "p": "table",
+     "n": "Desk",
+     "look": "\"They brought nine more hanged men to my cellar this year and paid me by the head. I have asked for prayers. I was sent a receipt.\" And under it: \"The offerings are safe. The wall behind my bed is thinner than it looks.\"",
+     "do": "set:vaultknown,xp:25"
+    },
+    {
+     "k": "chest",
+     "x": 8,
+     "y": 6,
+     "n": "Desk drawer",
+     "items": [
+      "potion"
+     ],
+     "gold": 12
+    }
+   ]
+  },
+  "under": {
+   "name": "Under the shrine",
+   "mood": "crypt",
+   "rows": [
+    "##############################################",
+    "##############################################",
+    "##..............#......#######################",
+    "##..............#......#######################",
+    "##..............#......#######################",
+    "##..............#......#######################",
+    "##..............#......#######-###############",
+    "##.....................####-------############",
+    "##.....................###---------###########",
+    "##..............#......------------###########",
+    "##..............#......------------------#####",
+    "##..............#......###---------------#####",
+    "##..............#......###---------##-----####",
+    "##..............#......####-------##-------###",
+    "##..............#......#####---#####-------###",
+    "####..######==###......#####--######-------###",
+    "##.......#======#......#####--#####---------##",
+    "##.......#======#......#####--######-------###",
+    "##.......#======#......#####--######-------###",
+    "##.......#======#......##-------####-------###",
+    "##.......#======########---------####-----####",
+    "############..##########---------######-######",
+    "############..#########-----------############",
+    "############..##########---------#############",
+    "############..##########---------#############",
+    "############..###########-------##############",
+    "############..##############-#################",
+    "##############################################",
+    "##############################################",
+    "##############################################",
+    "##############################################",
+    "##############################################"
+   ],
+   "things": [
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 2,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 2,
+     "y": 2,
+     "w": 2,
+     "h": 2,
+     "n": "Up to the shrine",
+     "to": [
+      "shrine",
+      3,
+      7
+     ]
+    },
+    {
+     "k": "door",
+     "x": 16,
+     "y": 7,
+     "h": 2,
+     "n": "Casket store"
+    },
+    {
+     "k": "door",
+     "x": 4,
+     "y": 15,
+     "w": 2,
+     "n": "Pantry"
+    },
+    {
+     "k": "door",
+     "x": 12,
+     "y": 15,
+     "w": 2,
+     "n": "Priest's quarters"
+    },
+    {
+     "k": "door",
+     "x": 12,
+     "y": 21,
+     "w": 2,
+     "n": "Thin wall",
+     "secret": 12,
+     "known": "vaultknown"
+    },
+    {
+     "k": "exit",
+     "x": 12,
+     "y": 26,
+     "w": 2,
+     "h": 1,
+     "n": "Down to the vault",
+     "to": [
+      "vault",
+      11,
+      6
+     ]
+    },
+    {
+     "k": "mon",
+     "x": 9,
+     "y": 11,
+     "m": "rat",
+     "group": "cellar"
+    },
+    {
+     "k": "mon",
+     "x": 12,
+     "y": 10,
+     "m": "rat",
+     "group": "cellar"
+    },
+    {
+     "k": "mon",
+     "x": 13,
+     "y": 5,
+     "m": "rat",
+     "group": "cellar"
+    },
+    {
+     "k": "mon",
+     "x": 8,
+     "y": 13,
+     "m": "rat",
+     "group": "cellar"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 9,
+     "p": "crate",
+     "look": "Furniture, under sheets. One of the sheets is breathing. It is only rats."
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 4,
+     "p": "crate",
+     "look": "Furniture, under sheets. One of the sheets is breathing. It is only rats."
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 12,
+     "p": "crate",
+     "look": "Furniture, under sheets. One of the sheets is breathing. It is only rats."
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 7,
+     "p": "table"
+    },
+    {
+     "k": "mon",
+     "x": 3,
+     "y": 19,
+     "m": "smallspider",
+     "group": "pantry"
+    },
+    {
+     "k": "mon",
+     "x": 7,
+     "y": 18,
+     "m": "smallspider",
+     "group": "pantry"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 17,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 17,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 20,
+     "p": "barrel"
+    },
+    {
+     "k": "chest",
+     "x": 2,
+     "y": 20,
+     "n": "Flour bin",
+     "items": [
+      "antitoxin",
+      "potion"
+     ],
+     "gold": 6
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 17,
+     "p": "bed",
+     "look": "The bed has been slept in this week. There are seven different coats on the hook.",
+     "do": "set:coats,xp:25"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 16,
+     "p": "candles"
+    },
+    {
+     "k": "chest",
+     "x": 15,
+     "y": 20,
+     "n": "Travellers' packs",
+     "items": [
+      "shortbow",
+      "potion"
+     ],
+     "gold": 38
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 4,
+     "p": "tomb",
+     "look": "An empty casket. Something behind the wall is scratching, politely, as if it would like to be let in."
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 7,
+     "p": "tomb",
+     "look": "An empty casket. Something behind the wall is scratching, politely, as if it would like to be let in."
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 10,
+     "p": "tomb",
+     "look": "An empty casket. Something behind the wall is scratching, politely, as if it would like to be let in."
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 4,
+     "p": "tomb",
+     "look": "An empty casket. Something behind the wall is scratching, politely, as if it would like to be let in."
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 10,
+     "p": "tomb",
+     "look": "An empty casket. Something behind the wall is scratching, politely, as if it would like to be let in."
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 13,
+     "p": "tomb",
+     "look": "An empty casket. Something behind the wall is scratching, politely, as if it would like to be let in."
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 13,
+     "p": "tomb",
+     "n": "Closed casket",
+     "look": "It is the pedlar. The one from the fire in the square. He has been dead for two weeks, and his licence is still in his pocket: CORIN VALE, NEEDLES AND THREAD.",
+     "do": "give:licence,set:corinclue,quest:ghost=face,xp:75"
+    },
+    {
+     "k": "door",
+     "x": 23,
+     "y": 9,
+     "h": 2,
+     "n": "Scratched wall",
+     "secret": 11
+    },
+    {
+     "k": "mon",
+     "x": 31,
+     "y": 9,
+     "m": "hanged",
+     "group": "hanged"
+    },
+    {
+     "k": "mon",
+     "x": 30,
+     "y": 12,
+     "m": "hanged",
+     "group": "hanged"
+    },
+    {
+     "k": "mon",
+     "x": 39,
+     "y": 17,
+     "m": "ghoul",
+     "group": "deep"
+    },
+    {
+     "k": "mon",
+     "x": 27,
+     "y": 23,
+     "m": "hanged",
+     "group": "deep2"
+    },
+    {
+     "k": "prop",
+     "x": 29,
+     "y": 8,
+     "p": "bones",
+     "look": "No names. Only numbers, chalked on the wall, and what they were paid for each."
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 19,
+     "p": "bones",
+     "look": "No names. Only numbers, chalked on the wall, and what they were paid for each."
+    },
+    {
+     "k": "prop",
+     "x": 41,
+     "y": 15,
+     "p": "bones",
+     "look": "No names. Only numbers, chalked on the wall, and what they were paid for each."
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 21,
+     "p": "bones",
+     "look": "No names. Only numbers, chalked on the wall, and what they were paid for each."
+    },
+    {
+     "k": "prop",
+     "x": 30,
+     "y": 24,
+     "p": "bones",
+     "look": "No names. Only numbers, chalked on the wall, and what they were paid for each."
+    },
+    {
+     "k": "chest",
+     "x": 41,
+     "y": 18,
+     "n": "Under the bones",
+     "items": [
+      "hangring"
+     ],
+     "gold": 30
+    },
+    {
+     "k": "zone",
+     "x": 24,
+     "y": 9,
+     "w": 2,
+     "h": 2,
+     "once": true,
+     "say": "The hanged are down here, all the ones nobody would bury. They are very hungry. You could still shut the wall."
+    }
+   ]
+  },
+  "vault": {
+   "name": "The vault",
+   "mood": "crypt",
+   "rows": [
+    "########################",
+    "########################",
+    "###########..###########",
+    "###########..###########",
+    "###########..###########",
+    "###########..###########",
+    "###########..###########",
+    "###########..###########",
+    "###########..###########",
+    "###########..###########",
+    "###########..###########",
+    "########........########",
+    "#######..........#######",
+    "######............######",
+    "#####..............#####",
+    "#####..............#####",
+    "#####..............#####",
+    "#####..............#####",
+    "#####..............#####",
+    "######............######",
+    "#######..........#######",
+    "########........########",
+    "########################",
+    "########################",
+    "########################",
+    "########################"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 11,
+     "y": 2,
+     "w": 2,
+     "h": 1,
+     "n": "Back up",
+     "to": [
+      "under",
+      12,
+      23
+     ]
+    },
+    {
+     "k": "door",
+     "x": 11,
+     "y": 9,
+     "w": 2,
+     "n": "Vault door"
+    },
+    {
+     "k": "npc",
+     "x": 12,
+     "y": 18,
+     "id": "ludo",
+     "if": "!corindead"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 16,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 16,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 16,
+     "p": "rug"
+    },
+    {
+     "k": "chest",
+     "x": 9,
+     "y": 20,
+     "n": "The offerings",
+     "items": [
+      "gem*3",
+      "potion2",
+      "scrollbless"
+     ],
+     "gold": 180
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 19,
+     "p": "bones",
+     "look": "Three fingers on the right hand. Somebody has crossed his arms, and put a blanket over him.",
+     "do": "set:foundludo,xp:25"
+    },
+    {
+     "k": "zone",
+     "x": 10,
+     "y": 11,
+     "w": 5,
+     "h": 3,
+     "once": true,
+     "do": "set:ludoseen",
+     "talk": "ludo",
+     "if": "!corindead,!ludodead,!letgo"
+    }
+   ]
+  }
+ },
+ "people": {
+  "hester": {
+   "name": "Hester Quill",
+   "talk": "hester",
+   "shop": [
+    "potion",
+    "antitoxin",
+    "tools",
+    "shield",
+    "shortbow",
+    "studded",
+    "mace",
+    "dagger"
+   ],
+   "look": {
+    "female": 1,
+    "hair": "#9a9088",
+    "hairstyle": "bun",
+    "cloth": "#39566b"
+   }
+  },
+  "corin": {
+   "name": "Corin Vale",
+   "talk": "corin",
+   "mon": "doppel",
+   "look": {
+    "hair": "#8a6a3c",
+    "cloth": "#7a5a86",
+    "cloak": "#4a3a56",
+    "hairstyle": "curly"
+   },
+   "dies": "set:corindead,xp:200"
+  },
+  "ludo": {
+   "name": "Father Ludo",
+   "talk": "ludo",
+   "mon": "doppel",
+   "look": {
+    "hair": "#d9d3c8",
+    "beard": 1,
+    "hairstyle": "bald",
+    "cloth": "#c9bd97",
+    "cloth2": "#8a6a2c"
+   },
+   "dies": "set:ludodead,xp:200"
+  },
+  "jem": {
+   "name": "Jem Barlow",
+   "companion": true,
+   "cls": "fighter",
+   "race": "human",
+   "talk": "jem",
+   "bio": "The gravedigger's apprentice.",
+   "look": {
+    "hair": "#3a2a20",
+    "cloth": "#4a5a3a"
+   },
+   "skills": [
+    "athletics",
+    "perception"
+   ]
+  },
+  "pia": {
+   "name": "Pia Locke",
+   "companion": true,
+   "cls": "rogue",
+   "race": "halfling",
+   "talk": "pia",
+   "bio": "Locksmith. Curious about doors.",
+   "look": {
+    "female": 1,
+    "hair": "#a5522a",
+    "hairstyle": "braids",
+    "cloth": "#35566b"
+   },
+   "skills": [
+    "stealth",
+    "perception",
+    "investigation",
+    "sleight of hand"
+   ]
+  },
+  "anselm": {
+   "name": "Brother Anselm",
+   "companion": true,
+   "cls": "cleric",
+   "race": "human",
+   "talk": "anselm",
+   "bio": "Father Ludo's pupil.",
+   "look": {
+    "hair": "#5a3b22",
+    "hairstyle": "bald",
+    "cloth": "#c9bd97",
+    "cloth2": "#7a3f35"
+   },
+   "skills": [
+    "religion",
+    "insight"
+   ]
+  }
+ },
+ "talks": {
+  "hester": {
+   "open": [
+    {
+     "if": "ludodead",
+     "to": "laid"
+    },
+    {
+     "if": "corindead",
+     "to": "square"
+    },
+    {
+     "if": "letgo",
+     "to": "gone"
+    },
+    {
+     "if": "quest:ghost",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"You want a bed, and I want to sell you one, and I am going to tell you not to take it,\" says the innkeeper. \"Four people have gone missing from my rooms this month. It is the ghost. Father Ludo. Everybody has seen him.\"",
+     "say": [
+      {
+       "text": "\"Who was Father Ludo?\"",
+       "to": "who"
+      },
+      {
+       "text": "\"Who went missing?\"",
+       "to": "missing"
+      },
+      {
+       "text": "\"We will look in the shrine.\"",
+       "to": "go",
+       "do": "quest:ghost=look"
+      }
+     ],
+     "who": "hester"
+    },
+    "who": {
+     "text": "\"The kindest man in the valley. He would give you his own dinner. Why would he hurt anybody *now*?\" She looks at the shrine, and quickly away.",
+     "say": [
+      {
+       "text": "\"Who went missing?\"",
+       "to": "missing"
+      },
+      {
+       "text": "\"We will look in the shrine.\"",
+       "to": "go",
+       "do": "quest:ghost=look"
+      }
+     ],
+     "who": "hester"
+    },
+    "missing": {
+     "text": "\"A tinker, a midwife, a boy going for a soldier, and a man with a mule. The mule came back.\" She nods at the fire. \"That pedlar is the only one who stayed and was still here at breakfast. He has been here two weeks. He has not sold a needle.\"",
+     "say": [
+      {
+       "text": "\"We will look in the shrine.\"",
+       "to": "go",
+       "do": "quest:ghost=look"
+      }
+     ],
+     "who": "hester"
+    },
+    "go": {
+     "text": "\"Then you will want something off my shelf. Go careful. Go *together*.\"",
+     "say": [
+      {
+       "text": "\"Show me.\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"We will.\""
+      }
+     ],
+     "who": "hester"
+    },
+    "again": {
+     "text": "\"Still breathing? Good. What do you need?\"",
+     "say": [
+      {
+       "text": "\"What is on the shelf?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"What do you know about the pedlar?\"",
+       "to": "ped",
+       "if": "corinclue"
+      },
+      {
+       "text": "\"Nothing yet.\""
+      }
+     ],
+     "who": "hester"
+    },
+    "ped": {
+     "text": "You show her the licence. She reads it twice. Then she looks over your shoulder at the fire, and does not say anything at all.",
+     "say": [
+      {
+       "text": "\"Stay indoors.\""
+      }
+     ],
+     "who": "hester"
+    },
+    "laid": {
+     "text": "You tell her all of it. She sits down. \"So it *was* him we saw,\" she says. \"And it was never him. And he was down there the whole time, and nobody went to look.\"",
+     "say": [
+      {
+       "text": "\"He can be buried now.\"",
+       "do": "end:laid"
+      }
+     ],
+     "who": "hester"
+    },
+    "square": {
+     "text": "The whole of Alder Cross has come out to look at the thing lying by the fire. It is grey, and has no particular face. \"I gave it breakfast,\" says Hester Quill. \"Every *day*.\"",
+     "say": [
+      {
+       "text": "\"Father Ludo is under the shrine. Go and bring him up.\"",
+       "do": "end:square"
+      }
+     ],
+     "who": "hester"
+    },
+    "gone": {
+     "text": "\"Is it over? Is he at rest?\"",
+     "say": [
+      {
+       "text": "\"There was no ghost. It was something that wears faces. We let it go.\"",
+       "do": "end:spared"
+      },
+      {
+       "text": "\"Nearly.\""
+      }
+     ],
+     "who": "hester"
+    }
+   }
+  },
+  "corin": {
+   "open": [
+    {
+     "if": "corinclue",
+     "to": "back"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Corin Vale. Needles and thread.\" The pedlar smiles a little late. \"I slept in the shrine once. I saw the old priest as plain as you. You will want to go in one at a time. A ghost will not show himself to a crowd.\"",
+     "say": [
+      {
+       "text": "\"You are very calm about it.\" (Insight)",
+       "skill": "insight",
+       "dc": 12,
+       "fail": "shrug",
+       "to": "calm"
+      },
+      {
+       "text": "\"Sell me a needle.\"",
+       "to": "needle"
+      },
+      {
+       "text": "\"We will stay together.\""
+      }
+     ],
+     "who": "corin"
+    },
+    "shrug": {
+     "text": "\"I have seen a lot of things on the road,\" he says. \"One gets used to it.\"",
+     "say": [
+      {
+       "text": "\"Good night.\""
+      }
+     ],
+     "who": "corin"
+    },
+    "needle": {
+     "text": "He looks at the tray round his neck as if he had not noticed it before. \"Which ones,\" he says, \"are the needles?\"",
+     "say": [
+      {
+       "text": "Laugh, and back away.",
+       "do": "set:oddpedlar,xp:25"
+      }
+     ],
+     "who": "corin"
+    },
+    "calm": {
+     "text": "He is copying you. When you tilt your head, his tilts too. It stops as soon as you notice.",
+     "say": [
+      {
+       "text": "Say nothing, for now.",
+       "do": "set:oddpedlar,xp:50"
+      }
+     ],
+     "who": "corin"
+    },
+    "back": {
+     "text": "The pedlar is at the fire again. There is cellar dust on his knees. \"Did you find the ghost?\" he asks. \"Did you go in one at a time?\"",
+     "say": [
+      {
+       "text": "Hold up the licence. \"We found Corin Vale.\"",
+       "to": "caught",
+       "if": "item:licence"
+      },
+      {
+       "text": "\"Not yet.\""
+      }
+     ],
+     "who": "corin"
+    },
+    "caught": {
+     "text": "He reads it carefully. \"That is a good likeness,\" he says, and his face begins to slide. All round the square, shutters are opening.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "fight:corin"
+      }
+     ],
+     "who": "corin"
+    }
+   }
+  },
+  "ludo": {
+   "open": [
+    {
+     "if": "!letgo",
+     "to": "hello"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The old priest is sitting among the offerings with his hands in his sleeves. \"My children,\" he says. \"I am so tired of walking. Send one of you to sit with me a while. Only one. The rest may go up.\"",
+     "say": [
+      {
+       "text": "\"Show us your right hand.\"",
+       "to": "hand",
+       "if": "portrait"
+      },
+      {
+       "text": "\"We found the pedlar in a box.\"",
+       "to": "box",
+       "if": "corinclue"
+      },
+      {
+       "text": "\"You are no ghost.\" (Insight)",
+       "skill": "insight",
+       "dc": 13,
+       "fail": "one",
+       "to": "seen"
+      },
+      {
+       "text": "\"Nobody is staying with you.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "ludo"
+    },
+    "one": {
+     "text": "\"Just one,\" says Father Ludo. His eyes go from face to face, as if he were choosing a hat.",
+     "say": [
+      {
+       "text": "\"No.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "ludo"
+    },
+    "hand": {
+     "text": "He holds it out. Five fingers. He looks at them, and then at you, and one by one he puts two of them away. \"Was that it?\" he asks. \"All this time? Nobody *said*.\"",
+     "say": [
+      {
+       "text": "\"What are you?\"",
+       "to": "seen"
+      },
+      {
+       "text": "Draw.",
+       "to": "fight"
+      }
+     ],
+     "who": "ludo"
+    },
+    "box": {
+     "text": "\"Ah,\" says Father Ludo, in the pedlar's voice. \"I did like him. He had such a nice walk.\"",
+     "say": [
+      {
+       "text": "\"What are you?\"",
+       "to": "seen"
+      },
+      {
+       "text": "Draw.",
+       "to": "fight"
+      }
+     ],
+     "who": "ludo"
+    },
+    "seen": {
+     "text": "The face goes smooth, like a pond. \"I was cold, and he let me in,\" it says. \"He gave me his dinner. I thought: I should like to be *that*. So I was. But they ran away when they saw me. So I was somebody else. And somebody else. It never takes.\"",
+     "say": [
+      {
+       "text": "\"You killed them for their faces.\"",
+       "to": "fight"
+      },
+      {
+       "text": "\"Nobody ever taught you how to be one person.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 13,
+       "fail": "fight",
+       "to": "sorry"
+      }
+     ],
+     "who": "ludo"
+    },
+    "sorry": {
+     "text": "It thinks about this for some time. It has no face to think with, so you have to guess. \"I could go a long way off,\" it says, \"and be nobody, and start there. If you did not tell them which way.\"",
+     "say": [
+      {
+       "text": "\"Go. Hurt nobody. We will know.\"",
+       "do": "set:letgo,xp:200,remove:ludo"
+      },
+      {
+       "text": "\"There are four people dead. No.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "ludo"
+    },
+    "fight": {
+     "text": "\"Then I will be *you*,\" it says, and for one moment you are looking at yourself.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "fight:ludo"
+      }
+     ],
+     "who": "ludo"
+    }
+   }
+  },
+  "jem": {
+   "open": [
+    {
+     "if": "with:jem",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"I dug his grave,\" says the apprentice. \"Father Ludo's. We buried an empty box. Nobody ever found him, only the blood. I said so, and I was told not to upset people.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:jem"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "jem"
+    },
+    "join": {
+     "text": "\"I have a shovel and a sword. I am better with the shovel.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "jem"
+    },
+    "along": {
+     "text": "\"An empty box. I *said* so.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "jem"
+    }
+   }
+  },
+  "pia": {
+   "open": [
+    {
+     "if": "with:pia",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Four people have gone in there and not come out, and I fitted the lock on that door. It locks from the *inside*.\" The locksmith holds up a picked pin. \"So who is locking it?\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:pia"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "pia"
+    },
+    "join": {
+     "text": "\"I want a look at that latch.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "pia"
+    },
+    "along": {
+     "text": "\"Ghosts do not need keys. Just saying.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "pia"
+    }
+   }
+  },
+  "anselm": {
+   "open": [
+    {
+     "if": "with:anselm",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"He taught me to read.\" The young priest has got as far as the gate, and no further. \"I came to lay him to rest. I have been standing here since noon. I saw him at the window, and he did not know me.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:anselm"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "anselm"
+    },
+    "join": {
+     "text": "\"Thank you. I could not have gone in alone. I did try.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "anselm"
+    },
+    "along": {
+     "text": "\"He would have known me. That is what I keep thinking.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "anselm"
+    }
+   }
+  }
+ },
+ "quests": {
+  "ghost": {
+   "name": "The ghost of Father Ludo",
+   "stages": {
+    "look": "Father Ludo's ghost walks in the shrine at Alder Cross, and travellers are vanishing. Look inside, and find out what he is.",
+    "face": "Corin Vale the pedlar has been dead in a casket for two weeks. Something in Alder Cross is wearing his face. It may be at the fire in the square, or behind the wall of the priest's quarters."
+   }
+  }
+ },
+ "items": {
+  "licence": {
+   "name": "Pedlar's licence",
+   "type": "misc",
+   "value": 0,
+   "desc": "Corin Vale, needles and thread. There is a good likeness of him."
+  },
+  "symbol": {
+   "name": "Silver holy symbol",
+   "type": "misc",
+   "value": 50,
+   "desc": "Hidden in the podium, and worth fifty gold."
+  },
+  "gem": {
+   "name": "Small emerald",
+   "type": "misc",
+   "value": 50,
+   "desc": "Given to the shrine, once."
+  },
+  "hangring": {
+   "base": "ringprotection",
+   "name": "Hanged man's ring",
+   "desc": "+1 to armour class and saving throws. He did not do it. It says so, inside."
+  },
+  "scrollbless": {
+   "base": "scrollshatter",
+   "name": "Scroll of bless",
+   "spell": "bless",
+   "value": 40
+  }
+ },
+ "monsters": {
+  "centipede": {
+   "base": "rat",
+   "name": "Giant centipede",
+   "look": "centipede",
+   "pack": 0,
+   "ac": 13,
+   "hp": "1d6+1",
+   "cr": "1/4",
+   "xp": 50,
+   "atks": [
+    {
+     "n": "Bite",
+     "hit": 4,
+     "dmg": "1d4+2",
+     "dt": "piercing",
+     "extra": "1d6",
+     "edt": "poison",
+     "save": [
+      "con",
+      11
+     ]
+    }
+   ]
+  },
+  "smallspider": {
+   "base": "rat",
+   "name": "Pantry spider",
+   "look": "spider",
+   "pack": 0,
+   "ac": 13,
+   "hp": "2d6+2",
+   "cr": "1/4",
+   "xp": 50,
+   "tint": {
+    "scale": 0.6
+   },
+   "atks": [
+    {
+     "n": "Bite",
+     "hit": 4,
+     "dmg": "1d4+1",
+     "dt": "piercing",
+     "extra": "1d6",
+     "edt": "poison",
+     "save": [
+      "con",
+      11
+     ]
+    }
+   ]
+  },
+  "hanged": {
+   "base": "zombie",
+   "name": "Hanged man",
+   "hp": "2d8+6"
+  },
+  "doppel": {
+   "base": "thug",
+   "name": "The one with no face",
+   "kind": "monstrosity",
+   "ac": 14,
+   "hp": "6d8+6",
+   "cr": 2,
+   "xp": 450,
+   "multi": 2,
+   "pack": 0,
+   "gear": null,
+   "wear": null,
+   "atks": [
+    {
+     "n": "Your own fist",
+     "hit": 5,
+     "dmg": "1d6+3",
+     "dt": "bludgeoning"
+    }
+   ]
+  }
+ },
+ "endings": {
+  "laid": {
+   "title": "An honest box",
+   "text": "They bury Father Ludo a second time, and on this occasion he attends. Jem Barlow digs the grave and is not told to keep quiet. The hanged are given names, where anybody can remember them. In the spring the shrine has a new priest, who locks the door at night, from the outside."
+  },
+  "square": {
+   "title": "In front of everybody",
+   "text": "It is hard to go on believing in a ghost when you have seen what was pretending to be one. The Cross is ashamed for about a year, which is good for it. They take the sign down and paint blessings back on. Hester Quill never again gives a guest breakfast without asking him something only he would know."
+  },
+  "spared": {
+   "title": "Nobody in particular",
+   "text": "No more travellers go missing at Alder Cross. You told them the truth, and some of them have forgiven you. Years later, in a town a long way north, a quiet person with a very ordinary face gives you their dinner, and will not say why."
+  }
+ }
+}

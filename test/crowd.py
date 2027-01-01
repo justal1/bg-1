@@ -1,0 +1,11 @@
+"""python3 test/cdp.py test/crowd.py : parties of six cross the maps with one order each, including doorways, crossing paths and a fight; nobody may jam."""
+import json
+async def run(p):
+    await p.js("requestAnimationFrame=()=>0;0")
+    for r in json.loads(await p.js(r"""(()=>{UI.create(JSON.parse(JSON.stringify(UI.first)));UI.do('n_go');UI.close();const out=[];for(let i=0;i<5;i++){const u=R.makeChar({name:'p'+i,cls:['rogue','cleric','wizard','fighter','rogue'][i],level:3});u.side='party';G.party.push(u);G.units.push(u)}
+     const go=(nm,area,x,y,tx,ty,o={})=>{G.enter(area,x,y);UI.close();if(!o.fight)G.units=G.units.filter(u=>u.side!='foe');G.area.things.forEach((t,i)=>{G.st().fired[i]=1;if(t.k=='door')G.st().open[i]=1});G.solids();if(o.cross){G.party.forEach((u,i)=>{const s=i%2?[x,y]:[tx,ty],q=G.around(...s,3)[i>>1];u.x=q.x;u.y=q.y});G.party.forEach((u,i)=>{const s=i%2?[tx,ty]:[x,y],q=G.around(...s,3)[i>>1];G.give(u,{k:'move',...q})})}else G.moveTo(G.party,tx+.5,ty+.5);
+       let stuck=0,worst=0,f=0;const run=G.party.map(()=>0);for(;f<60*25&&G.party.some(u=>u.order);f++){const b=G.party.map(u=>[u.x,u.y]);G.tick(1/60);if(UI.talking)UI.endTalk();G.party.forEach((u,i)=>{if(u.moving&&Math.hypot(u.x-b[i][0],u.y-b[i][1])<.008){stuck++;worst=Math.max(worst,++run[i])}else run[i]=0})}out.push([nm,(f/60).toFixed(1)+' s',G.party.filter(u=>!u.order).length+' of 6 arrived','longest jam '+(worst/60).toFixed(2)+' s'])};
+     G.enter('fen',22,19);UI.close();G.watch();let low=0,n=0;for(let f=0;f<60*20&&!G.party.every(u=>u.hp<=0);f++){const b=G.units.map(u=>[u,u.x,u.y]);V.t+=1/60;G.tick(1/60);V.fx.slice().forEach(x=>{V.fxg.remove(x.obj);V.fx.splice(V.fx.indexOf(x),1);x.end?.()});G.paused=false;if(UI.talking)UI.endTalk();for(const [u,x,y] of b)if(u.moving&&alive(u)){n++;if(Math.hypot(u.x-x,u.y-y)<.004)low++}}out.push(['in a fight',(low/n*100).toFixed(1)+'% of walking frames blocked',n+' frames',G.combat?'':'over']);
+     G.party.forEach(u=>{u.dead=false;u.hp=u.maxhp;u.conds=[];u.order=null});G.combat=false;
+     go('fen path','fen',8,8,24,18);go('bog and back','fen',24,18,12,24);go('inn doorway','inn',12,13,20,5);go('crossing paths','inn',6,10,14,11,{cross:1});go('barrow corridor','barrow',5,26,20,15);go('king passage','barrow',20,13,35,12);
+     return JSON.stringify(out)})()""")): print('  '.join(r))

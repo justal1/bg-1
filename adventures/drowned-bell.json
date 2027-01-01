@@ -1,0 +1,2708 @@
+{
+ "format": 1,
+ "id": "drowned-bell",
+ "title": "The Drowned Bell",
+ "author": "BG Minus 1",
+ "licence": "CC-BY-4.0",
+ "level": 3,
+ "blurb": "Every night a bell rings under the water at Saltmere, and every night it is nearer. Seven people have walked out to meet it. A short adventure for a party that starts at level 3, with four companions and three endings.",
+ "intro": [
+  "The road to the coast ends at Saltmere Fen, because the coast moved. There was a town past the dyke once. On a still day you can see the roofs.",
+  "You had meant to stop for one night at the Eel and Candle. But the ferryman would not say why he was leaving, and he was leaving at a run."
+ ],
+ "start": {
+  "area": "inn",
+  "x": 12,
+  "y": 13
+ },
+ "areas": {
+  "inn": {
+   "name": "The Eel and Candle",
+   "mood": "indoors",
+   "rows": [
+    "                          ",
+    " WWWWWWWWWWWWWWWWWWWWWWWW ",
+    " W==============W=======W ",
+    " W==============W=======W ",
+    " W==============W=======W ",
+    " W======================W ",
+    " W==============W=======W ",
+    " W==============W=======W ",
+    " W==============WWWWWWWWW ",
+    " W======================W ",
+    " W======================W ",
+    " W======================W ",
+    " W======================W ",
+    " W======================W ",
+    " W======================W ",
+    " WWWWWWWWWWW==WWWWWWWWWWW ",
+    "           W==W           ",
+    "                          "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 12,
+     "y": 16,
+     "w": 2,
+     "h": 1,
+     "to": [
+      "fen",
+      8,
+      7
+     ],
+     "n": "The fen road"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 2,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 2,
+     "p": "bell",
+     "n": "The tavern bell",
+     "look": "A hand-bell of dull yellow metal hangs over the bar. It is far too heavy for its size, and it is never quite still."
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 2,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 2,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 7,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 7,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 8,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 7,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 9,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 9,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 9,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 12,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 12,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 6,
+     "p": "rug"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 3,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 3,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 13,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 2,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 2,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 10,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 10,
+     "p": "bookshelf",
+     "look": "Parish records. One page has been cut out with a razor: the winter the dyke was built."
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 12,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 12,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 14,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 14,
+     "p": "crate"
+    },
+    {
+     "k": "chest",
+     "x": 23,
+     "y": 6,
+     "n": "Traveller's trunk",
+     "items": [
+      "potion*2",
+      "antitoxin"
+     ],
+     "gold": 15
+    },
+    {
+     "k": "npc",
+     "x": 12,
+     "y": 3,
+     "id": "maud"
+    },
+    {
+     "k": "npc",
+     "x": 6,
+     "y": 8,
+     "id": "hob"
+    },
+    {
+     "k": "npc",
+     "x": 9,
+     "y": 4,
+     "id": "bryn"
+    },
+    {
+     "k": "npc",
+     "x": 20,
+     "y": 11,
+     "id": "corvane"
+    },
+    {
+     "k": "npc",
+     "x": 6,
+     "y": 13,
+     "id": "peat"
+    }
+   ]
+  },
+  "fen": {
+   "name": "Saltmere Fen",
+   "mood": "night",
+   "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTWWWWWWWWWWTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTWWWWWWWWWW,T,TT,,T,,,TT,,TTTTTTT,TT,T,,TTT",
+    "TTTTWWWWWWWWWW,,,T,,TTTTTTTTTTTTTT,TTTTT,TTTTT",
+    "TTTTWWWW==WWWWT,,T\"\"\"\"\"\"T,TD\"\"\",,,,,,,,,,T,,TT",
+    "TTT,,,,,::,,,,,,,\"\"\"\"\"\"D\"\"\"\"\"\"\"\"\",,,,,,,,T,TTT",
+    "TT,,,,,,::,,,,,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,,,,,,TT",
+    "TTT,,,,,::,,,,,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"::,,,,,,~,,T,TT",
+    "TT,TT,,,::,,,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\":::\",,,,,,~~T,TTT",
+    "TTTTT,,,::,,,\"D\"D\"\"\"\"\"\"\"\"\"\":::\"\"\"\"\"\"\"\"~~~~TTTT",
+    "TTTTT,,,::,,\"\"\"\"\"\"\"\"\"\"\"\"\":::\"\"\"D\"\"\"\"\"D~~~TTTTT",
+    "TTTTT,,,::::\"\"\"\"\"\"\"\"\"\"D:::\"\"\"\"\"\"\"\"\"\"\"\"~~~,,TTT",
+    "TTTTT,,,,:::::\"\"D\"::::::\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",TTT",
+    "TTTT,,TT,\"\"::::::::::::::\"\"\"\"\"\"\"\"\"\"D\"\"\"\"\"\"\"TTT",
+    "TT,,T,,\"\"\"\"\"D::::::D\"\":::\"\"\"\"\"D\"\"\"\"~~~~\"\"\"\"TTT",
+    "TT,TT,T\"\"\"\"\"\"\"\"\"~~~~\"\"\":::\"\"\"\"\"\"\"\"\"~~~~\"\"\"\"\"TT",
+    "TTTTT,\"\"\"\"\"\"\"\"\"~~~~~~\"\":::\"\"\"~~\"\"\"~~~~~\"\"\"\"\"TT",
+    "TT,,T\"\"\"\"\"\"\"\"\"~~~~~~\"\"\"\"::\"~~~~~\"\"~~~~\"\"DD\"\"TT",
+    "TTTTT\"\"\"\"\"\"\"\"\"\"~~~\"\"\"\"\"D::~~~~~~\"\"~~~\"\"\"\"\"\"\"TT",
+    "TTTT,\"\"\"D\"\"\"\"\"\"\"\"\"\"\"D\"\"\"::~~~~~~\"\"\"~~\"D\"\"\"\"\"TT",
+    "TT,T,\"\"\"\"~~~\"\"\"\"\"\"\"\"\"\"\"\"::~~~~~~\"\"\"\"\"\"\"\"\"\"\"\"TT",
+    "TTT,T\"\"D~~~~\"\"\"\"\"\"\"\"\"\"\"\"::~~~~~\"\"\"\"\"D\"\"\"DD\"\"TT",
+    "TTT,T\"\"\"~~~~~\"\"\"\"D\"\"\"\"D\"::\"\"~~\"\"\"\"\"\"\"\"\"\"\"\"\"\"TT",
+    "TTT,T\"\"\"~~~~~D\"\"\"\"\"\"\"\"\"::::\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"TTT",
+    "TTTT,\"\"\"\"\"~~~\"\"\"\"\"\"::::\":::::\"D\"\"\"\"\"\"\"\"\"\"\"\"TTT",
+    "TT,TT\"\"\"\"\"\"D\"\"\"\"\"::\"\"\"\"\"\"::::::\"\"\"\"\"\"\"\"\"\"\"\",TT",
+    "TTTT,D\"\"\"\"\"\"\"D\"::\"~~~~~~~\"\"::::::::::::\"\"\"TTTT",
+    "TT,TT\"\"\"\"\"\"\"\"::\"\"~~~~~~~~\"\"\"\":::::::::::\"\"T,TT",
+    "TTTTT\",,,,,,::\"\"D~~~~~~~~\"\"\"\"\"\"\"\"\"\"\"\":::D,T,TT",
+    "TTTTT,,,,,,,\"D\"\"\"\"~~~~~~~\"\"\"\"~~~\"\"\"\"\"\"::,,,TTT",
+    "TT,TT,,,,,,,\"\"\"\"\"\"D\"~~~~~\"\"\"\"~~~~~\"\"RR---RR,TT",
+    "TTT,T,,,,,,,\"\"\"\"\"\"\"\"\"~~\"DT,,\"~~~~~~\"RR---RRTTT",
+    "TTTTT,,,,,,,\"\"~\"\"\"\"\"\"\"D\",,,,,~~~~~~,RR---RRTTT",
+    "TTT,T,,,\"\"\"\"\"~~~~\"\"\"\"D\",,,,,,,T,~~,,RR---RR,TT",
+    "TTTTT,,,,\"\"\"\"~~~~\"\"\"\",,,,,,,,,,,,,,TRRRRRRR,TT",
+    "TTT,,T,,TTD\"\"~~~\"\"\"\"TT,TTTTT,T,,TTT,RRRRRRRTTT",
+    "TTTT,TT,,T,\"\"~~\"\"\",TTT,TTT,T,T,,TTT,RRRRRRRTTT",
+    "TT,TTTT,TT,T,T,,T,TTTT,,TT,,T,TT,,,,T,T,,TT,TT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+   ],
+   "things": [
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 1,
+     "p": "house",
+     "w": 10,
+     "h": 4
+    },
+    {
+     "k": "exit",
+     "x": 8,
+     "y": 4,
+     "w": 2,
+     "h": 1,
+     "to": [
+      "inn",
+      12,
+      14
+     ],
+     "n": "The Eel and Candle"
+    },
+    {
+     "k": "exit",
+     "x": 38,
+     "y": 33,
+     "w": 3,
+     "h": 1,
+     "to": [
+      "barrow",
+      5,
+      29
+     ],
+     "n": "The barrow"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 7,
+     "p": "sign",
+     "look": "SALTMERE, 1 mile. Somebody has scratched it out and written: UNDER WATER."
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 5,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 5,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 6,
+     "p": "cart"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 6,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 6,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 4,
+     "p": "stone",
+     "look": "A standing stone, wet on a dry night. The carving shows a king with a heron's head, and a ring of people giving him a crown."
+    },
+    {
+     "k": "prop",
+     "x": 36,
+     "y": 3,
+     "p": "stone",
+     "look": "A standing stone, wet on a dry night. The carving shows a king with a heron's head, and a ring of people giving him a crown."
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 5,
+     "p": "stone",
+     "look": "A standing stone, wet on a dry night. The carving shows a king with a heron's head, and a ring of people giving him a crown."
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 8,
+     "p": "stone",
+     "look": "A standing stone, wet on a dry night. The carving shows a king with a heron's head, and a ring of people giving him a crown."
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 9,
+     "p": "stone",
+     "look": "A standing stone, wet on a dry night. The carving shows a king with a heron's head, and a ring of people giving him a crown."
+    },
+    {
+     "k": "prop",
+     "x": 32,
+     "y": 7,
+     "p": "stone",
+     "look": "A standing stone, wet on a dry night. The carving shows a king with a heron's head, and a ring of people giving him a crown."
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 6,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 10,
+     "p": "effigy",
+     "look": "A man of straw and eel skins, facing the village. Its hand is raised to its ear."
+    },
+    {
+     "k": "prop",
+     "x": 27,
+     "y": 23,
+     "p": "effigy",
+     "look": "A man of straw. This one wears a real coat."
+    },
+    {
+     "k": "prop",
+     "x": 36,
+     "y": 28,
+     "p": "effigy"
+    },
+    {
+     "k": "prop",
+     "x": 37,
+     "y": 29,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 41,
+     "y": 29,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 29,
+     "p": "boat"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 30,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 20,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 23,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 29,
+     "y": 25,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 24,
+     "p": "gravestone"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 25,
+     "p": "gravestone"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 29,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 12,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 17,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 31,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 25,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 12,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 40,
+     "y": 23,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 34,
+     "y": 25,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 15,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 21,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 29,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 17,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 21,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 29,
+     "y": 10,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 30,
+     "y": 22,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 27,
+     "p": "reeds"
+    },
+    {
+     "k": "npc",
+     "x": 34,
+     "y": 7,
+     "id": "wynn"
+    },
+    {
+     "k": "npc",
+     "x": 8,
+     "y": 30,
+     "id": "sedge"
+    },
+    {
+     "k": "mon",
+     "x": 21,
+     "y": 14,
+     "m": "wolf",
+     "group": "wolves"
+    },
+    {
+     "k": "mon",
+     "x": 23,
+     "y": 15,
+     "m": "wolf",
+     "group": "wolves"
+    },
+    {
+     "k": "mon",
+     "x": 25,
+     "y": 14,
+     "m": "wolf",
+     "group": "wolves"
+    },
+    {
+     "k": "mon",
+     "x": 24,
+     "y": 21,
+     "m": "zombie",
+     "group": "walkers"
+    },
+    {
+     "k": "mon",
+     "x": 26,
+     "y": 23,
+     "m": "zombie",
+     "group": "walkers"
+    },
+    {
+     "k": "mon",
+     "x": 28,
+     "y": 25,
+     "m": "skeletonarcher",
+     "group": "walkers"
+    },
+    {
+     "k": "mon",
+     "x": 23,
+     "y": 24,
+     "m": "zombie",
+     "group": "walkers"
+    },
+    {
+     "k": "mon",
+     "x": 36,
+     "y": 27,
+     "m": "cultist",
+     "group": "listeners"
+    },
+    {
+     "k": "mon",
+     "x": 38,
+     "y": 28,
+     "m": "cultist",
+     "group": "listeners"
+    },
+    {
+     "k": "mon",
+     "x": 40,
+     "y": 27,
+     "m": "skeletonarcher",
+     "group": "listeners"
+    },
+    {
+     "k": "mon",
+     "x": 39,
+     "y": 29,
+     "m": "cultfanatic",
+     "group": "listeners"
+    },
+    {
+     "k": "mon",
+     "x": 15,
+     "y": 22,
+     "m": "spider",
+     "group": "spider"
+    },
+    {
+     "k": "chest",
+     "x": 13,
+     "y": 20,
+     "n": "Webbed satchel",
+     "items": [
+      "scrollweb",
+      "potion",
+      "cloakprotection"
+     ],
+     "gold": 40
+    },
+    {
+     "k": "zone",
+     "x": 7,
+     "y": 8,
+     "w": 4,
+     "h": 2,
+     "once": true,
+     "say": "Far off, under the water, a bell rings once. Behind you the tavern bell answers it."
+    },
+    {
+     "k": "zone",
+     "x": 22,
+     "y": 20,
+     "w": 5,
+     "h": 2,
+     "once": true,
+     "talk": "banterfen",
+     "if": "with:hob,with:bryn"
+    },
+    {
+     "k": "zone",
+     "x": 35,
+     "y": 25,
+     "w": 3,
+     "h": 3,
+     "once": true,
+     "say": "Figures in eel-skin hoods stand in a row, all leaning the same way, listening."
+    }
+   ]
+  },
+  "barrow": {
+   "name": "Aldred's Barrow",
+   "mood": "crypt",
+   "rows": [
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR..-.-..-.RR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR..-......RR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR.-.-.....RR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR......-..RR",
+    "RR..-...RRRRRRRRRRRRRRRRRRRRRRR-...-..--RR",
+    "RR......RRRRR.......-.--...RRRR.......-.RR",
+    "RR.....-RRRRR.-......-..---RRRR...--....RR",
+    "RR......RRRRR.-.-.--....-..RRRR.....-...RR",
+    "RR.............-.......--......-.....-..RR",
+    "RR.....-.....-.....-....-..............-RR",
+    "RR-..-..RRRRR.........-....RRRR...-.....RR",
+    "RR-...--RRRRR.............-RRRR..-......RR",
+    "RR......RRRRR.....-........RRRR-...-..--RR",
+    "RR......RRRRRRRRRRR..RRRRRRRRRR..-....-.RR",
+    "RRRRRRRRRRRRRRRRRRR..RRRRRRRRRR.--...-.-RR",
+    "RRRRRRRRRRRRRRRRRRR..RRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRR..RRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRR..RRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRR~~.........RRRRR-..--...RRR",
+    "RRRRRRRRRRRRRRR~~.....-.-.RRRRR..-..-..RRR",
+    "RRR........RRRR-....-.....RRRRR...~~.-.RRR",
+    "RRR.-......RRRR...-..-....RRRRR..-~~...RRR",
+    "RRR........RRRR....-...........-..~~--.RRR",
+    "RRR-................................-..RRR",
+    "RRR.-.....................RRRRR-...-.-.RRR",
+    "RRR.....-..RRRR-...-.-....RRRRR.-.....-RRR",
+    "RRR.-..--..RRRR...........RRRRR.-......RRR",
+    "RRR.--...-.RRRR.-.-.......RRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+    "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 4,
+     "y": 31,
+     "w": 3,
+     "h": 1,
+     "to": [
+      "fen",
+      39,
+      31
+     ],
+     "n": "Back to the fen"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 25,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 25,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 25,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 25,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 29,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 29,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 22,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 22,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 23,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 30,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 30,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 26,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 28,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 24,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 11,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 14,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 11,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 14,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 10,
+     "p": "altar",
+     "n": "Painted altar",
+     "look": "The paint is bright as new. A king gives his heron crown to drowning people so they may buy stone for a dyke. They promise to bring it back. In the last panel they are melting it down. What they pour it into is shaped like a bell.",
+     "do": "set:truth, xp:450"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 10,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 10,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 10,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 10,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 9,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 9,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 16,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 16,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 13,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 12,
+     "p": "gravestone"
+    },
+    {
+     "k": "prop",
+     "x": 32,
+     "y": 23,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 37,
+     "y": 23,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 23,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 24,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 29,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 28,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 5,
+     "p": "throne"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 5,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 37,
+     "y": 5,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 8,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 39,
+     "y": 8,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 16,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 39,
+     "y": 16,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 8,
+     "p": "rug"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 10,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 37,
+     "y": 10,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 14,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 37,
+     "y": 14,
+     "p": "pillar"
+    },
+    {
+     "k": "door",
+     "x": 19,
+     "y": 19,
+     "w": 2,
+     "n": "Bronze door",
+     "lock": 13,
+     "key": "barrowkey"
+    },
+    {
+     "k": "door",
+     "x": 29,
+     "y": 26,
+     "h": 2,
+     "n": "Iron grate",
+     "lock": 15
+    },
+    {
+     "k": "door",
+     "x": 29,
+     "y": 12,
+     "h": 2,
+     "n": "King's door"
+    },
+    {
+     "k": "trap",
+     "x": 13,
+     "y": 27,
+     "h": 2,
+     "dc": 13,
+     "save": "dex",
+     "dmg": "2d6",
+     "dt": "piercing",
+     "n": "Spear trap"
+    },
+    {
+     "k": "trap",
+     "x": 10,
+     "y": 12,
+     "h": 2,
+     "dc": 14,
+     "save": "con",
+     "dmg": "2d8",
+     "dt": "poison",
+     "n": "Gas vent"
+    },
+    {
+     "k": "mon",
+     "x": 18,
+     "y": 26,
+     "m": "skeleton",
+     "group": "hall"
+    },
+    {
+     "k": "mon",
+     "x": 22,
+     "y": 27,
+     "m": "skeleton",
+     "group": "hall"
+    },
+    {
+     "k": "mon",
+     "x": 24,
+     "y": 24,
+     "m": "skeletonarcher",
+     "group": "hall"
+    },
+    {
+     "k": "mon",
+     "x": 16,
+     "y": 31,
+     "m": "skeletonarcher",
+     "group": "hall"
+    },
+    {
+     "k": "mon",
+     "x": 15,
+     "y": 13,
+     "m": "ghoul",
+     "group": "painted"
+    },
+    {
+     "k": "mon",
+     "x": 25,
+     "y": 13,
+     "m": "ghoul",
+     "group": "painted"
+    },
+    {
+     "k": "mon",
+     "x": 20,
+     "y": 13,
+     "m": "shadow",
+     "group": "painted"
+    },
+    {
+     "k": "mon",
+     "x": 36,
+     "y": 27,
+     "m": "specter",
+     "group": "vault"
+    },
+    {
+     "k": "mon",
+     "x": 33,
+     "y": 29,
+     "m": "shadow",
+     "group": "vault"
+    },
+    {
+     "k": "chest",
+     "x": 37,
+     "y": 29,
+     "n": "Grave goods",
+     "items": [
+      "heronblade",
+      "scrollfireball",
+      "scrollrevivify",
+      "potion2*2"
+     ],
+     "gold": 180,
+     "trap": {
+      "dc": 14,
+      "save": "con",
+      "dmg": "2d6",
+      "dt": "poison"
+     }
+    },
+    {
+     "k": "chest",
+     "x": 24,
+     "y": 31,
+     "n": "Burial urn",
+     "items": [
+      "barrowkey",
+      "potion*2"
+     ],
+     "gold": 35
+    },
+    {
+     "k": "npc",
+     "x": 5,
+     "y": 12,
+     "id": "tam"
+    },
+    {
+     "k": "npc",
+     "x": 35,
+     "y": 7,
+     "id": "king"
+    },
+    {
+     "k": "mon",
+     "x": 32,
+     "y": 9,
+     "m": "skeleton",
+     "group": "court",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 38,
+     "y": 9,
+     "m": "skeleton",
+     "group": "court",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 33,
+     "y": 6,
+     "m": "skeletonarcher",
+     "group": "court",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 38,
+     "y": 6,
+     "m": "skeletonarcher",
+     "group": "court",
+     "hidden": true
+    },
+    {
+     "k": "zone",
+     "x": 17,
+     "y": 18,
+     "w": 6,
+     "h": 1,
+     "once": true,
+     "talk": "banterbarrow",
+     "if": "with:corvane"
+    },
+    {
+     "k": "zone",
+     "x": 32,
+     "y": 10,
+     "w": 7,
+     "h": 4,
+     "once": true,
+     "talk": "king",
+     "if": "!kingdone"
+    },
+    {
+     "k": "mon",
+     "x": 4,
+     "y": 11,
+     "m": "specter",
+     "group": "keepers",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 6,
+     "y": 14,
+     "m": "zombie",
+     "group": "keepers",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 3,
+     "y": 14,
+     "m": "zombie",
+     "group": "keepers",
+     "hidden": true
+    },
+    {
+     "k": "zone",
+     "x": 2,
+     "y": 10,
+     "w": 6,
+     "h": 6,
+     "once": true,
+     "say": "The air is full of a sound just too low to hear.",
+     "if": "!tamfree"
+    }
+   ]
+  }
+ },
+ "people": {
+  "maud": {
+   "name": "Maud Thrupp",
+   "talk": "maud",
+   "shop": [
+    "potion",
+    "potion2",
+    "antitoxin",
+    "scrollshatter",
+    "studded",
+    "scalemail",
+    "breastplate",
+    "longbow",
+    "greatsword",
+    "rapier",
+    "warhammer",
+    "battleaxe",
+    "dagger",
+    "shield",
+    "tools"
+   ],
+   "look": {
+    "female": 1,
+    "hair": "#8b8378",
+    "hairstyle": "bun",
+    "cloth": "#7a3f35",
+    "cloth2": "#d8cdb4",
+    "skin": "#d9a98a"
+   }
+  },
+  "hob": {
+   "name": "Hob Tarrow",
+   "companion": true,
+   "cls": "rogue",
+   "race": "halfling",
+   "level": 3,
+   "talk": "hob",
+   "skills": [
+    "stealth",
+    "sleight of hand",
+    "perception",
+    "deception"
+   ],
+   "bio": "In debt in four towns. Likes: cleverness, shares. Dislikes: waste.",
+   "look": {
+    "hair": "#a5522a",
+    "hairstyle": "curly",
+    "cloth": "#5d6b35",
+    "cloth2": "#3d2f22",
+    "cloak": "#3f4a2c",
+    "skin": "#d99f7c"
+   }
+  },
+  "bryn": {
+   "name": "Sister Bryn",
+   "companion": true,
+   "cls": "cleric",
+   "race": "hilldwarf",
+   "level": 3,
+   "talk": "bryn",
+   "skills": [
+    "medicine",
+    "religion"
+   ],
+   "bio": "A Lamp-Keeper, who buries people properly.",
+   "look": {
+    "female": 1,
+    "hair": "#c98a3a",
+    "hairstyle": "braids",
+    "cloth": "#c9bd97",
+    "cloth2": "#8a6a2c",
+    "skin": "#c98d6a"
+   }
+  },
+  "corvane": {
+   "name": "Corvane Ashlock",
+   "companion": true,
+   "cls": "wizard",
+   "race": "highelf",
+   "level": 3,
+   "talk": "corvane",
+   "skills": [
+    "arcana",
+    "history"
+   ],
+   "bio": "A scholar of things best left alone.",
+   "look": {
+    "hair": "#d9dfe0",
+    "hairstyle": "long",
+    "cloth": "#4a2f5e",
+    "cloth2": "#b59a4a",
+    "skin": "#cfb49d"
+   }
+  },
+  "wynn": {
+   "name": "Wynn Harrow",
+   "companion": true,
+   "cls": "fighter",
+   "race": "human",
+   "level": 3,
+   "talk": "wynn",
+   "style": "great",
+   "eq": {
+    "main": "greatsword",
+    "off": null,
+    "armour": "chainmail",
+    "ranged": "lightcrossbow"
+   },
+   "skills": [
+    "athletics",
+    "perception"
+   ],
+   "bio": "Went into the fen after her brother.",
+   "look": {
+    "female": 1,
+    "hair": "#2c211c",
+    "hairstyle": "short",
+    "cloth": "#35566b",
+    "cloth2": "#22323d",
+    "cloak": "#7a2b2b",
+    "skin": "#8d5a3f"
+   }
+  },
+  "peat": {
+   "name": "Old Peat",
+   "talk": "peat",
+   "look": {
+    "hair": "#dcdcd6",
+    "hairstyle": "bald",
+    "beard": 1,
+    "cloth": "#4f4a3c",
+    "skin": "#c99a80"
+   }
+  },
+  "sedge": {
+   "name": "Nan Sedge",
+   "talk": "sedge",
+   "look": {
+    "female": 1,
+    "hair": "#c8c9c4",
+    "hairstyle": "long",
+    "cloth": "#3d5148",
+    "cloak": "#2d3a35",
+    "hood": 1,
+    "skin": "#b98a6c"
+   }
+  },
+  "tam": {
+   "name": "Tam Harrow",
+   "talk": "tam",
+   "look": {
+    "hair": "#2c211c",
+    "hairstyle": "short",
+    "cloth": "#c9c4b2",
+    "skin": "#8d5a3f"
+   }
+  },
+  "king": {
+   "name": "Aldred, King under the Hill",
+   "talk": "king",
+   "mon": "hernking",
+   "dies": "quest:bell=slain, xp:200, end:slain"
+  }
+ },
+ "talks": {
+  "maud": {
+   "open": [
+    {
+     "if": "belltaken",
+     "to": "robbed"
+    },
+    {
+     "if": "truth,!item:bell",
+     "to": "truth"
+    },
+    {
+     "if": "quest:bell",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Shut that door, you are letting the sound in.\" The innkeeper does not look up from the glass she is drying. \"You are not from here. Good. People from here keep getting up in the night.\"",
+     "say": [
+      {
+       "text": "\"Getting up and going where?\"",
+       "to": "where"
+      },
+      {
+       "text": "\"What sound?\"",
+       "to": "sound"
+      },
+      {
+       "text": "\"I just want to buy a few things.\"",
+       "do": "shop",
+       "to": "trade"
+      }
+     ]
+    },
+    "sound": {
+     "text": "\"A bell. Out in the fen, under the water, where old Saltmere was before the flood.\" She puts the glass down on the one before it. They chatter. \"It started at Michaelmas. Every night it is nearer.\"",
+     "say": [
+      {
+       "text": "\"And people follow it?\"",
+       "to": "where"
+      }
+     ]
+    },
+    "where": {
+     "text": "\"Seven so far. They fold their clothes, they walk out past the stones, and they do not come back. The last was Tam Harrow. His sister went after him with a sword.\" She finally looks at you. \"A hundred gold if it stops ringing. I do not much mind how.\"",
+     "say": [
+      {
+       "text": "\"I will look into it.\"",
+       "do": "quest:bell=find",
+       "to": "go"
+      },
+      {
+       "text": "\"A hundred is thin, for seven people.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 13,
+       "fail": "nomore",
+       "to": "more"
+      },
+      {
+       "text": "\"Why is your own bell humming?\"",
+       "if": "class:cleric",
+       "to": "hum"
+      }
+     ]
+    },
+    "hum": {
+     "text": "Her hand goes up to the bell above the bar and stays there, flat, the way you would quiet a horse. \"It has always been a poor bell,\" she says.",
+     "say": [
+      {
+       "text": "\"I will look into it.\"",
+       "do": "quest:bell=find, set:suspicious",
+       "to": "go"
+      }
+     ]
+    },
+    "more": {
+     "text": "\"A hundred and fifty, then, and I hope you choke on it.\" She seems happier to have been robbed in a way she understands.",
+     "say": [
+      {
+       "text": "\"Done.\"",
+       "do": "quest:bell=find, set:better",
+       "to": "go"
+      }
+     ]
+    },
+    "nomore": {
+     "text": "\"It is thin because I am thin. A hundred.\"",
+     "say": [
+      {
+       "text": "\"Fine.\"",
+       "do": "quest:bell=find",
+       "to": "go"
+      }
+     ]
+    },
+    "go": {
+     "text": "\"Follow the path and stay out of the black water. The barrow is south-east, past the straw men. Nan Sedge lives south-west, and knows more than she says. And take somebody with you. Hob is cheap, Sister Bryn is good, and the elf upstairs is at least confident.\"",
+     "say": [
+      {
+       "text": "\"What are you selling?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Keep the door shut.\""
+      }
+     ]
+    },
+    "again": {
+     "text": "\"Still ringing,\" says Maud. \"I can hear it in my teeth.\"",
+     "say": [
+      {
+       "text": "\"Show me what you have for sale.\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Tell me about your bell.\"",
+       "if": "suspicious,!truth",
+       "to": "bellask"
+      },
+      {
+       "text": "\"I will be back.\""
+      }
+     ]
+    },
+    "bellask": {
+     "text": "\"It is a bell. It calls time.\" She has moved to stand in front of it.",
+     "say": [
+      {
+       "text": "Leave it for now."
+      }
+     ]
+    },
+    "trade": {
+     "text": "\"Not much call for swords until lately.\"",
+     "say": [
+      {
+       "text": "\"About this bell you can hear...\"",
+       "to": "where"
+      },
+      {
+       "text": "\"Another time.\""
+      }
+     ]
+    },
+    "truth": {
+     "text": "You tell her what you learned: the king's crown, the promise, the melting pot. Maud sits down on a barrel. \"My great-gran cast it,\" she says. \"She said nobody would ever miss it. She said he was dead.\"",
+     "say": [
+      {
+       "text": "\"He wants it back. Give it to me, and this can end.\"",
+       "to": "give"
+      },
+      {
+       "text": "\"You let seven people walk out there?\" (Intimidation)",
+       "skill": "intimidation",
+       "dc": 12,
+       "fail": "dig",
+       "to": "shame"
+      },
+      {
+       "text": "Lift the bell while she is talking. (Sleight of hand)",
+       "skill": "sleight of hand",
+       "dc": 13,
+       "fail": "dig",
+       "to": "robbed2"
+      },
+      {
+       "text": "Leave her with it."
+      }
+     ]
+    },
+    "give": {
+     "text": "She unhooks it with both hands. It stops humming the moment it leaves the wall, and everyone in the room breathes out. \"Tell him we are sorry. No. Do not tell him that, it is a hundred years late. Just give it to him.\"",
+     "say": [
+      {
+       "text": "Take the bell.",
+       "do": "give:bell, set:belltaken, set:bellgiven, like:bryn+1, xp:300, quest:bell=crown"
+      }
+     ]
+    },
+    "shame": {
+     "text": "\"I did not know!\" she shouts, and then, much more quietly, \"I did not want to know.\" She takes it down and pushes it across the bar.",
+     "say": [
+      {
+       "text": "Take the bell.",
+       "do": "give:bell, set:belltaken, xp:300, quest:bell=crown"
+      }
+     ]
+    },
+    "dig": {
+     "text": "\"Hands off.\" Then she looks at her own hand, which is shaking in time with the bell. \"Oh, take it. Take it. It is his.\"",
+     "say": [
+      {
+       "text": "Take the bell.",
+       "do": "give:bell, set:belltaken, xp:300, quest:bell=crown"
+      }
+     ]
+    },
+    "robbed2": {
+     "text": "By the time she looks up there is only a hook. She looks at it for a while and says nothing, and you think she may be grateful.",
+     "say": [
+      {
+       "text": "Go.",
+       "do": "give:bell, set:belltaken, like:hob+1, xp:300, quest:bell=crown"
+      }
+     ]
+    },
+    "robbed": {
+     "text": "Maud keeps looking at the empty hook. \"It is very quiet,\" she says. \"I had forgotten quiet.\"",
+     "say": [
+      {
+       "text": "\"What are you selling?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"It will stay quiet.\""
+      }
+     ]
+    }
+   }
+  },
+  "hob": {
+   "open": [
+    {
+     "if": "with:hob",
+     "to": "party"
+    },
+    {
+     "if": "methob",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The halfling has built a small castle out of other people's coins. \"Hob Tarrow. Locks, traps, and seeing to things. I owe money in four towns, so a haunted swamp is honestly the safest place I have been this year.\"",
+     "say": [
+      {
+       "text": "\"I could use someone who sees to things.\"",
+       "to": "join"
+      },
+      {
+       "text": "\"Whose coins are those?\"",
+       "to": "coins"
+      },
+      {
+       "text": "\"Good luck with that.\"",
+       "do": "set:methob"
+      }
+     ]
+    },
+    "coins": {
+     "text": "\"That is a very philosophical question.\" He slides them into his sleeve.",
+     "say": [
+      {
+       "text": "\"Come with me. Bring the sleeve.\"",
+       "do": "like:hob+1",
+       "to": "join"
+      },
+      {
+       "text": "\"I will keep my purse elsewhere.\"",
+       "do": "set:methob"
+      }
+     ]
+    },
+    "join": {
+     "text": "\"Equal shares, I go second through every door, and if anything is wearing a crown I would like first look at it.\" He is already packed.",
+     "say": [
+      {
+       "text": "\"Welcome aboard.\"",
+       "do": "join:hob, set:methob"
+      },
+      {
+       "text": "\"On reflection, no.\"",
+       "do": "set:methob"
+      }
+     ]
+    },
+    "again": {
+     "text": "\"Still here. Still solvent. Changed your mind?\"",
+     "say": [
+      {
+       "text": "\"Come along.\"",
+       "do": "join:hob"
+      },
+      {
+       "text": "\"No.\""
+      }
+     ]
+    },
+    "party": {
+     "text": "\"If this is about the spoons, I can explain the spoons.\"",
+     "say": [
+      {
+       "text": "\"How are you finding it?\"",
+       "to": "how"
+      },
+      {
+       "text": "\"Time we parted ways.\"",
+       "do": "leave:hob"
+      },
+      {
+       "text": "\"Never mind.\""
+      }
+     ]
+    },
+    "how": {
+     "text": "\"Wet. But nobody has asked me for money in two days, and you hold a door for a person. It adds up.\"",
+     "say": [
+      {
+       "text": "\"Stay close.\""
+      }
+     ]
+    }
+   }
+  },
+  "bryn": {
+   "open": [
+    {
+     "if": "with:bryn",
+     "to": "party"
+    },
+    {
+     "if": "metbryn",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "A dwarf in mail is toasting bread at the hearth on the point of a holy symbol. \"Sister Bryn, of the Lamp-Keepers. We bury people properly. Somebody in this parish has not been buried properly, and it is giving me a headache.\"",
+     "say": [
+      {
+       "text": "\"Come and help me find them.\"",
+       "to": "join"
+      },
+      {
+       "text": "\"Is that allowed? The toast?\"",
+       "to": "toast"
+      },
+      {
+       "text": "\"I will leave you to it.\"",
+       "do": "set:metbryn"
+      }
+     ]
+    },
+    "toast": {
+     "text": "\"The Lamp gives warmth. This is warmth.\" She offers you half.",
+     "say": [
+      {
+       "text": "Take the toast. \"Come with me to the fen.\"",
+       "do": "like:bryn+1",
+       "to": "join"
+      },
+      {
+       "text": "\"No, thank you.\"",
+       "do": "set:metbryn"
+      }
+     ]
+    },
+    "join": {
+     "text": "\"Good. One thing. The dead are owed things. Rest, mostly. If we meet some, I will want to ask before we start hitting.\"",
+     "say": [
+      {
+       "text": "\"Agreed.\"",
+       "do": "join:bryn, set:metbryn, like:bryn+1"
+      },
+      {
+       "text": "\"We will see who hits first.\"",
+       "do": "join:bryn, set:metbryn"
+      },
+      {
+       "text": "\"Then you had better stay here.\"",
+       "do": "set:metbryn"
+      }
+     ]
+    },
+    "again": {
+     "text": "\"Headache is worse,\" says Bryn.",
+     "say": [
+      {
+       "text": "\"Come with me.\"",
+       "do": "join:bryn"
+      },
+      {
+       "text": "\"Drink some water.\""
+      }
+     ]
+    },
+    "party": {
+     "text": "\"Hm?\"",
+     "say": [
+      {
+       "text": "\"What do you make of all this?\"",
+       "to": "think"
+      },
+      {
+       "text": "\"You should go back to the inn.\"",
+       "do": "leave:bryn"
+      },
+      {
+       "text": "\"Nothing.\""
+      }
+     ]
+    },
+    "think": {
+     "text": "\"The bell out there is not calling the living. It is asking for something, and the living are the only ones who can hear it. That is not wickedness. That is a debt.\"",
+     "say": [
+      {
+       "text": "\"I will remember that.\"",
+       "if": "!debt",
+       "do": "like:bryn+1,set:debt"
+      },
+      {
+       "text": "\"It killed seven people.\""
+      }
+     ]
+    }
+   }
+  },
+  "corvane": {
+   "open": [
+    {
+     "if": "with:corvane",
+     "to": "party"
+    },
+    {
+     "if": "metcorvane",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The elf has pushed his bed against the wall to make room for more books. \"If you are here about the noise, that was research. If you are here about the barrow, sit down. I am Corvane Ashlock. I am the only person in this building who is pleased.\"",
+     "say": [
+      {
+       "text": "\"Pleased about what?\"",
+       "to": "why"
+      },
+      {
+       "text": "\"Come to the barrow with me.\"",
+       "to": "join"
+      },
+      {
+       "text": "\"Carry on.\"",
+       "do": "set:metcorvane"
+      }
+     ]
+    },
+    "why": {
+     "text": "\"A king who has commanded the dead for a thousand years without a single book! Do you know what the colleges would give for one hour with him?\" He notices your face. \"And the missing villagers, naturally. Terrible.\"",
+     "say": [
+      {
+       "text": "\"Help me, and you can ask him yourself.\"",
+       "to": "join"
+      },
+      {
+       "text": "\"You are not the man I need.\"",
+       "do": "set:metcorvane, like:corvane-1"
+      }
+     ]
+    },
+    "join": {
+     "text": "\"Excellent. I will stand at the back and be extremely dangerous. I ask only this: do not destroy anything unique before I have looked at it.\"",
+     "say": [
+      {
+       "text": "\"Agreed.\"",
+       "do": "join:corvane, set:metcorvane, like:corvane+1"
+      },
+      {
+       "text": "\"No promises.\"",
+       "do": "join:corvane, set:metcorvane"
+      },
+      {
+       "text": "\"No.\"",
+       "do": "set:metcorvane"
+      }
+     ]
+    },
+    "again": {
+     "text": "\"You have returned to your senses?\"",
+     "say": [
+      {
+       "text": "\"Get your staff.\"",
+       "do": "join:corvane"
+      },
+      {
+       "text": "\"Not yet.\""
+      }
+     ]
+    },
+    "party": {
+     "text": "\"Briefly, please, I am composing.\"",
+     "say": [
+      {
+       "text": "\"What do you want from the king?\"",
+       "to": "want"
+      },
+      {
+       "text": "\"We are done here. Go home.\"",
+       "do": "leave:corvane"
+      },
+      {
+       "text": "\"As you were.\""
+      }
+     ]
+    },
+    "want": {
+     "text": "\"What everyone wants. Not to be forgotten.\" It is the first thing he has said quietly.",
+     "say": [
+      {
+       "text": "\"I will not forget you.\"",
+       "if": "!kindcorvane",
+       "do": "like:corvane+1,set:kindcorvane"
+      },
+      {
+       "text": "\"There are worse things.\""
+      }
+     ]
+    }
+   }
+  },
+  "peat": {
+   "nodes": {
+    "hello": {
+     "text": "The old man speaks without opening his eyes. \"My gran told it that there was a king under the hill who was kind to us once. Then she would stop, and we would ask what happened, and she would say: we did.\"",
+     "say": [
+      {
+       "text": "\"What does that mean?\"",
+       "to": "mean"
+      },
+      {
+       "text": "Leave him to sleep."
+      }
+     ]
+    },
+    "mean": {
+     "text": "\"Ask Nan Sedge. Ask her what the dyke was paid for with.\"",
+     "say": [
+      {
+       "text": "\"Thank you.\"",
+       "do": "set:suspicious"
+      }
+     ]
+    }
+   }
+  },
+  "wynn": {
+   "open": [
+    {
+     "if": "with:wynn",
+     "to": "party"
+    },
+    {
+     "if": "metwynn",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "A tall woman sits by the fire with a sword across her knees. She has been awake for a long time. \"If you are going to walk into the water, say so now, so I can knock you down. I have done it twice tonight.\"",
+     "say": [
+      {
+       "text": "\"I am looking for the people who were taken.\"",
+       "to": "tam"
+      },
+      {
+       "text": "\"Are you Tam's sister?\"",
+       "if": "quest:bell",
+       "to": "tam"
+      },
+      {
+       "text": "Back away slowly.",
+       "do": "set:metwynn"
+      }
+     ]
+    },
+    "tam": {
+     "text": "\"Wynn Harrow. My brother Tam is in that barrow. I got as far as the straw men. There are people there, in hoods, singing to it. Too many for one.\" She stands up. \"Is it still too many?\"",
+     "say": [
+      {
+       "text": "\"Not any more. Come with us.\"",
+       "do": "join:wynn, set:metwynn, like:wynn+1, quest:tam=look, xp:100"
+      },
+      {
+       "text": "\"Rest. I will find him.\"",
+       "to": "rest"
+      }
+     ]
+    },
+    "rest": {
+     "text": "\"No,\" says Wynn, quite politely.",
+     "say": [
+      {
+       "text": "\"Then come with us.\"",
+       "do": "join:wynn, set:metwynn, quest:tam=look"
+      },
+      {
+       "text": "\"I cannot have you along.\"",
+       "do": "set:metwynn, quest:tam=look"
+      }
+     ]
+    },
+    "again": {
+     "text": "\"Well? Are we going?\"",
+     "say": [
+      {
+       "text": "\"We are going.\"",
+       "do": "join:wynn, quest:tam=look"
+      },
+      {
+       "text": "\"Not yet.\""
+      }
+     ]
+    },
+    "party": {
+     "text": "She looks at you, then back at the dark.",
+     "say": [
+      {
+       "text": "\"Tell me about Tam.\"",
+       "to": "about"
+      },
+      {
+       "text": "\"You should wait at the fire.\"",
+       "do": "leave:wynn"
+      },
+      {
+       "text": "\"Keep moving.\""
+      }
+     ]
+    },
+    "about": {
+     "text": "\"He keeps ducks. He has names for them. He is twenty-six years old and he was sick on his own boots at my wedding.\" She nearly smiles. \"I want him back, or I want him buried. I will not have him kept.\"",
+     "say": [
+      {
+       "text": "\"You will have one or the other.\"",
+       "if": "!promise",
+       "do": "like:wynn+1,set:promise"
+      },
+      {
+       "text": "\"We should go.\""
+      }
+     ]
+    }
+   }
+  },
+  "sedge": {
+   "open": [
+    {
+     "if": "truth",
+     "to": "known"
+    },
+    {
+     "if": "metsedge",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The old woman under the upturned boat is mending a net with no fish in it. \"You took your time. Sit. Do you want to be told what to do, or do you want to be told what happened?\"",
+     "say": [
+      {
+       "text": "\"What happened.\"",
+       "to": "story"
+      },
+      {
+       "text": "\"What to do.\"",
+       "to": "do"
+      },
+      {
+       "text": "\"Who are you?\"",
+       "to": "who"
+      }
+     ]
+    },
+    "who": {
+     "text": "\"Nan Sedge. I sell eels and keep my mouth shut, and lately there are no eels.\"",
+     "say": [
+      {
+       "text": "\"Then tell me what happened.\"",
+       "to": "story"
+      }
+     ]
+    },
+    "do": {
+     "text": "\"Everyone picks that. All right: go and hit him with a sword. He has been hit with swords. It makes him sleep a while. Come back in a hundred years and tell me how it went.\"",
+     "say": [
+      {
+       "text": "\"Fine. What happened?\"",
+       "to": "story"
+      },
+      {
+       "text": "\"That will do for me.\"",
+       "do": "set:metsedge"
+      }
+     ]
+    },
+    "story": {
+     "text": "\"Old Saltmere was drowning. Aldred, that is the king, he gave them the crown off his own head to buy a dyke. Lend, he said. Not give. Then he died, and they buried him without it, and never said. He has woken up cold and he is ringing for it.\"",
+     "say": [
+      {
+       "text": "\"Where is the crown now?\"",
+       "to": "crown"
+      },
+      {
+       "text": "\"You could have told someone.\" (Insight)",
+       "skill": "insight",
+       "dc": 12,
+       "fail": "crown",
+       "to": "guilt"
+      }
+     ]
+    },
+    "guilt": {
+     "text": "\"I did. I told Maud Thrupp, in spring, and she threw a jug at me.\" She bites off the thread. \"So now you know where to look.\"",
+     "say": [
+      {
+       "text": "\"The tavern bell.\"",
+       "do": "xp:50",
+       "to": "bell"
+      }
+     ]
+    },
+    "crown": {
+     "text": "\"Gold is gold. It melts, it pours. What did they need, in a place that floods? Something loud.\" She waits for you to get there.",
+     "say": [
+      {
+       "text": "\"The tavern bell.\"",
+       "to": "bell"
+      }
+     ]
+    },
+    "bell": {
+     "text": "\"There. Take it to him and say nothing clever. And here, this was my mother's. It is no use to me, I never go anywhere.\"",
+     "say": [
+      {
+       "text": "Take the ring.",
+       "do": "give:ringprotection, set:truth, set:metsedge, xp:300"
+      }
+     ]
+    },
+    "again": {
+     "text": "\"Changed your mind about the long version?\"",
+     "say": [
+      {
+       "text": "\"Yes. What happened?\"",
+       "to": "story"
+      },
+      {
+       "text": "\"No.\""
+      }
+     ]
+    },
+    "known": {
+     "text": "\"You know what it is and you know whose it is,\" says Nan Sedge. \"What are you doing here?\"",
+     "say": [
+      {
+       "text": "\"Could we rest by your fire?\"",
+       "do": "rest"
+      },
+      {
+       "text": "\"Leaving.\""
+      }
+     ]
+    }
+   }
+  },
+  "tam": {
+   "open": [
+    {
+     "if": "tamfree",
+     "to": "free"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "Seven people stand barefoot on the stone. Six are only shapes now. The seventh is a young man with duckweed in his hair, mouthing along to a bell you cannot hear. Behind him something with long hands has him by the shoulder.",
+     "say": [
+      {
+       "text": "\"Tam!\"",
+       "if": "with:wynn",
+       "to": "wynn"
+      },
+      {
+       "text": "Speak the rite of the unburied. (Religion)",
+       "skill": "religion",
+       "dc": 13,
+       "fail": "slip",
+       "to": "rite"
+      },
+      {
+       "text": "Pull him away by force. (Athletics)",
+       "skill": "athletics",
+       "dc": 14,
+       "fail": "slip",
+       "to": "pull"
+      },
+      {
+       "text": "Leave them."
+      }
+     ]
+    },
+    "wynn": {
+     "text": "Wynn is past you before you can speak. She takes his face in both hands. \"Tam. The ducks are out.\" His eyes move. \"Which ducks?\" he says.",
+     "say": [
+      {
+       "text": "Get him out of there.",
+       "do": "set:tamfree, set:tamsaved, xp:600, like:wynn+2, quest:tam=saved"
+      }
+     ]
+    },
+    "rite": {
+     "text": "You say the words for people who were never given any. Six shapes sigh and come apart like mist. The long hands let go. The young man falls over, and is sick on your boots.",
+     "say": [
+      {
+       "text": "\"Go home, Tam.\"",
+       "do": "set:tamfree, set:tamsaved, xp:600, like:bryn+1, like:wynn+2, quest:tam=saved"
+      }
+     ]
+    },
+    "pull": {
+     "text": "It is like pulling a post out of clay. Then it is not, and you both go over backwards.",
+     "say": [
+      {
+       "text": "\"Go home, Tam.\"",
+       "do": "set:tamfree, set:tamsaved, xp:600, like:wynn+2, quest:tam=saved"
+      }
+     ]
+    },
+    "slip": {
+     "text": "The thing with long hands notices you. The six shapes turn round.",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "spawn:keepers"
+      }
+     ]
+    },
+    "free": {
+     "text": "\"I can hear how quiet it is,\" says Tam. \"I will wait here till it is light, if that is all right. I am not walking in the dark again.\"",
+     "say": [
+      {
+       "text": "\"Stay put.\""
+      }
+     ]
+    }
+   }
+  },
+  "king": {
+   "open": [
+    {
+     "if": "dark",
+     "to": "sit"
+    },
+    {
+     "if": "turned,item:bell",
+     "to": "after"
+    },
+    {
+     "if": "turned",
+     "to": "after2"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "He is sitting as he was buried, with his hands open on his knees. Where the crown should be the bone is worn smooth, as if by a hundred years of touching it. \"I LENT YOU SOMETHING,\" says the king under the hill.",
+     "say": [
+      {
+       "text": "\"We have brought it back.\"",
+       "if": "item:bell",
+       "to": "return"
+      },
+      {
+       "text": "\"Let the people go, and I will find what you lost.\"",
+       "if": "!item:bell",
+       "to": "find"
+      },
+      {
+       "text": "\"You command the dead. Teach me.\"",
+       "to": "bargain"
+      },
+      {
+       "text": "\"You have taken seven people. That is enough.\"",
+       "to": "fight"
+      },
+      {
+       "text": "Step back out of the light."
+      }
+     ]
+    },
+    "find": {
+     "text": "\"IT IS IN THE HOUSE WITH THE CANDLE. I HAVE RUNG AND RUNG.\" The hands close slowly. \"I WILL WAIT. I AM GOOD AT IT.\"",
+     "say": [
+      {
+       "text": "Go back for it.",
+       "do": "set:truth, quest:bell=crown"
+      },
+      {
+       "text": "\"No. This ends here.\"",
+       "to": "fight"
+      }
+     ]
+    },
+    "return": {
+     "text": "You hold out the bell. The bone face turns to it the way a face turns to a fire. Nobody in the room moves.",
+     "say": [
+      {
+       "text": "Put it in his hands.",
+       "if": "with:corvane",
+       "to": "corvane"
+      },
+      {
+       "text": "Put it in his hands.",
+       "if": "!with:corvane",
+       "to": "rest"
+      },
+      {
+       "text": "Keep hold of it. \"First, teach me.\"",
+       "to": "bargain"
+      }
+     ]
+    },
+    "corvane": {
+     "text": "\"Stop.\" Corvane has his staff up, and it is shaking. \"A thousand years, and you will put him to bed like a child? One hour with him. I will not ask twice.\"",
+     "who": "corvane",
+     "say": [
+      {
+       "text": "\"You told me you did not want to be forgotten. Nor does he. Let him be finished.\"",
+       "if": "liked:corvane>=2",
+       "to": "yield"
+      },
+      {
+       "text": "\"He is not a book, Corvane.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 15,
+       "fail": "turn",
+       "to": "yield"
+      },
+      {
+       "text": "\"Get out of the way.\"",
+       "to": "turn"
+      }
+     ]
+    },
+    "yield": {
+     "text": "A long breath. The staff comes down. \"I shall want it noted,\" says Corvane, \"that I was magnanimous.\"",
+     "who": "corvane",
+     "say": [
+      {
+       "text": "Put the bell in the king's hands.",
+       "to": "rest"
+      }
+     ]
+    },
+    "turn": {
+     "text": "\"Then I am sorry,\" says Corvane, and he truly seems to be.",
+     "who": "corvane",
+     "say": [
+      {
+       "text": "Defend yourself!",
+       "do": "set:turned, fight:corvane"
+      }
+     ]
+    },
+    "after": {
+     "text": "The king has not moved. He is looking at the bell. \"ANOTHER ONE WHO WANTED,\" he says.",
+     "say": [
+      {
+       "text": "Put it in his hands.",
+       "to": "rest"
+      },
+      {
+       "text": "\"No. You end here.\"",
+       "to": "fight"
+      }
+     ]
+    },
+    "after2": {
+     "text": "\"ANOTHER ONE WHO WANTED,\" says the king. \"WHAT DO YOU WANT?\"",
+     "say": [
+      {
+       "text": "\"An end to this.\"",
+       "to": "fight"
+      },
+      {
+       "text": "Step back."
+      }
+     ]
+    },
+    "rest": {
+     "text": "The bell rings once in his hands, and the sound goes on and on and gets warmer. Then it is a crown. He puts it on, a little crooked. \"THERE,\" says Aldred of Saltmere, and he is only a very old skeleton in a chair, and above you, far off, it starts to get light.",
+     "say": [
+      {
+       "text": "Go up into the morning.",
+       "do": "take:bell, set:kingdone, quest:bell=rest, xp:400, like:bryn+2, end:rest"
+      }
+     ]
+    },
+    "bargain": {
+     "text": "\"I AM TIRED,\" says the king. \"SIT HERE. WEAR WHAT I WORE. RING FOR WHAT YOU ARE OWED. THEY WILL COME.\" The seat beside him is small and plain and exactly your size.",
+     "say": [
+      {
+       "text": "Sit down.",
+       "if": "with:wynn",
+       "to": "wynnstops"
+      },
+      {
+       "text": "Sit down.",
+       "if": "!with:wynn",
+       "to": "sit"
+      },
+      {
+       "text": "\"No.\"",
+       "to": "fight"
+      }
+     ]
+    },
+    "wynnstops": {
+     "text": "\"No,\" says Wynn Harrow. She has got between you and the chair. \"I said I would not have anybody kept. That was not only about Tam.\"",
+     "who": "wynn",
+     "say": [
+      {
+       "text": "Step back. \"You are right.\"",
+       "to": "hello"
+      },
+      {
+       "text": "\"Stand aside.\"",
+       "do": "set:turned, set:dark, fight:wynn"
+      }
+     ]
+    },
+    "sit": {
+     "text": "It is not even cold. Out in the dark you can hear every door in the county, and who is behind it, and what they owe.",
+     "say": [
+      {
+       "text": "Ring.",
+       "do": "set:kingdone, quest:bell=warden, end:warden"
+      }
+     ]
+    },
+    "fight": {
+     "text": "\"THEN I WILL COLLECT,\" says the king, and stands up, and keeps standing up.",
+     "say": [
+      {
+       "text": "Draw your weapon.",
+       "do": "set:kingdone, fight:king, spawn:court"
+      }
+     ]
+    }
+   }
+  },
+  "banterfen": {
+   "nodes": {
+    "a": {
+     "text": "\"Sister,\" says Hob, \"professionally speaking. If a man were to borrow something from a tomb.\"",
+     "who": "hob",
+     "say": [
+      {
+       "text": "Listen.",
+       "to": "b"
+      }
+     ]
+    },
+    "b": {
+     "text": "\"Borrow,\" says Bryn. \"With a view to returning it?\"",
+     "who": "bryn",
+     "say": [
+      {
+       "text": "Listen.",
+       "to": "c"
+      }
+     ]
+    },
+    "c": {
+     "text": "\"With a view to returning it eventually.\" There is a long silence, in which something in the bog goes plop.",
+     "who": "hob",
+     "say": [
+      {
+       "text": "\"Nobody is borrowing anything.\"",
+       "do": "like:bryn+1"
+      },
+      {
+       "text": "\"Depends what it is, Hob.\"",
+       "do": "like:hob+1"
+      },
+      {
+       "text": "Say nothing."
+      }
+     ]
+    }
+   }
+  },
+  "banterbarrow": {
+   "nodes": {
+    "a": {
+     "text": "\"Look at the door,\" Corvane whispers. \"No hinges on the outside. They did not build this to keep robbers out.\"",
+     "who": "corvane",
+     "say": [
+      {
+       "text": "\"To keep him in?\"",
+       "to": "b"
+      },
+      {
+       "text": "\"Less talking.\"",
+       "do": "like:corvane-1"
+      }
+     ]
+    },
+    "b": {
+     "text": "\"To let him out. He was expected to come and go. They were not afraid of him.\" He frowns, as if that were a mark against his theory.",
+     "who": "corvane",
+     "say": [
+      {
+       "text": "\"Interesting.\"",
+       "do": "like:corvane+1"
+      },
+      {
+       "text": "Open it."
+      }
+     ]
+    }
+   }
+  }
+ },
+ "quests": {
+  "bell": {
+   "name": "The bell under the water",
+   "stages": {
+    "find": "Maud Thrupp will pay if the bell stops. It rings from somewhere past the standing stones, in the old barrow to the south-east. Nan Sedge, to the south-west, may know why.",
+    "crown": "The king under the hill lent the village his crown, and they melted it into the tavern bell. Bring it to him in the barrow, or decide not to.",
+    "rest": "The king has his crown. The fen is quiet.",
+    "slain": "The king is broken, and the bell is silent for now.",
+    "warden": "The bell has a new ringer."
+   }
+  },
+  "tam": {
+   "name": "Wynn's brother",
+   "stages": {
+    "look": "Tam Harrow walked into the fen after the bell. Look for him in the barrow.",
+    "saved": "Tam is alive, and will walk home when it is light."
+   }
+  }
+ },
+ "items": {
+  "bell": {
+   "name": "The tavern bell",
+   "type": "misc",
+   "value": 0,
+   "desc": "Dull gold, heavier than it should be. It was a crown once."
+  },
+  "barrowkey": {
+   "name": "Bronze key",
+   "type": "misc",
+   "value": 0,
+   "desc": "Green with age. Shaped like a heron."
+  },
+  "heronblade": {
+   "base": "longsword",
+   "name": "Heron, longsword +1",
+   "bonus": 1,
+   "extra": "1d4 cold",
+   "value": 900,
+   "desc": "+1 to attack and damage, and 1d4 cold damage. The blade is narrow and grey and seems to be watching for fish."
+  }
+ },
+ "monsters": {
+  "hernking": {
+   "base": "wight",
+   "name": "Aldred",
+   "hp": "10d8+30",
+   "ac": 15,
+   "xp": 1800,
+   "cr": 5,
+   "size": 1.35,
+   "look": "king",
+   "atks": [
+    {
+     "n": "Grave-cold sword",
+     "hit": 6,
+     "dmg": "1d10+4",
+     "dt": "slashing"
+    },
+    {
+     "n": "Collect what is owed",
+     "hit": 6,
+     "dmg": "2d6",
+     "dt": "necrotic",
+     "range": 30,
+     "recharge": 5,
+     "save": [
+      "wis",
+      13
+     ],
+     "cond": "frightened",
+     "dur": 12
+    }
+   ]
+  }
+ },
+ "endings": {
+  "rest": {
+   "title": "The debt is paid",
+   "text": "In the morning the water is a hand lower. By midsummer you can walk to the first roofs of old Saltmere and knock on the doors. Maud hangs a tin bell over the bar. It has a terrible sound. Everybody loves it."
+  },
+  "slain": {
+   "title": "A hundred years of quiet",
+   "text": "You broke him, as people have before. The bell stops, and the village sleeps. Maud pays you and will not meet your eye. In the fen, very slowly, small bones are beginning to find one another."
+  },
+  "warden": {
+   "title": "The warden under the hill",
+   "text": "The bell rings more sweetly now. Nobody in Saltmere remembers your name, but they all owe you something, and one by one, in the evenings, they remember what."
+  }
+ }
+}

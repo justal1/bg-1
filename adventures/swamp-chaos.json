@@ -1,0 +1,1836 @@
+{
+ "format": 1,
+ "id": "swamp-chaos",
+ "title": "Swamp Chaos",
+ "author": "Adapted for BG Minus 1",
+ "licence": "CC-BY-SA-3.0",
+ "credit": "From \"Swamp Chaos\" by Dennis Filipiak, One Page Dungeon Contest 2011, CC BY-SA 3.0. Changed for this game, and shared under the same licence: creativecommons.org/licenses/by-sa/3.0",
+ "level": 2,
+ "blurb": "Goblins took a priest prisoner. He prayed for help, and something answered. Now the goblins are outside their own fort, the dead are inside it, and both sides would like a word with you.",
+ "intro": [
+  "For a season the goblins in the swamp have lived on Stonebridge: a cow here, a cheese there. Last week they took people. A priest called Lethos, and those who were with him.",
+  "Then, three nights ago, the goblins all ran *out* of their fort, and have been sitting in front of it ever since, shouting at the door."
+ ],
+ "start": {
+  "area": "swamp",
+  "x": 51,
+  "y": 39
+ },
+ "areas": {
+  "swamp": {
+   "name": "The swamp",
+   "mood": "dusk",
+   "rows": [
+    "DTDTTDT~DTTDTD~TD~TDTTDTDTTDTTD~TD~DTTDTTDTTDTDT~DT~DTTDTD~TDT",
+    "DTTDTTDTDT~DT~DTTDTD~TDTTDT~DTDTTDTTD~TDTDTTDTTDTTDTDT~DTTDTTD",
+    "TDTDTTDTTDTTDTD,~DTTDTTDTD~TDTTDT~DTDTTD~TD~TDTDTTDTTDTTD~DT~D",
+    "TD~TD~TDT,,,,,,,,,,,,,~DTTDTTDTDTTDT~DT,DTDTTD~TDTTDTDTTDTTDTT",
+    "T~DTDTT,,,,,,,,,,,,,,,,,D~DTTDTTDTTD,,,,,,,DTTDTD~TD~TDTTDTDTT",
+    "TTDT~D,,,,,,,,,,,,,,,,,,,TTD~TD~DTT,,,,,,,,,T~DT~DTTDTD~TDTTDT",
+    "DTTDT,,,,,\"........,,,,,,,,,,,,\"\",,,,,,,,,,,DTTDTDT~DTTDTTDTD~",
+    "DTTDT,,,,,\"........,,,,,,,,,\"\",\"\",,,,,,,,,,,,TTDTTDTTD~DT~DTTD",
+    "TD~T,,,,,,,........,,,,,,,,,\"\",,,,,,,,,,,,,,TDTTDTDTTDTTDTTD~D",
+    "TDTTD,,,,,,........,,,,,,,DTTDTTDTD,,,,,,,,,TD~TD~TDTTDTDTTDTT",
+    "T~DTT,,,,,,........,,,,,,,TD~DTTDTTD,,,,,,,DT~DTTDTD~TDTTDT~DT",
+    "DTDT~D,,,,,........,,,,,,TTDTTD~TDTDTTD,,,,TDTDT~DTTDTTDTD~TDT",
+    "DTTDTTD,,,,,,,,,,,,,,,,,TDT~DTDTTD~TD~TD,\"\"TDT,DTTD~DT~DTTDTTD",
+    "TDTDTTDTT,,,,,,,,,,,,,TDTDTTDT~DT~DTDTTD,\"\",,,,,,,,TTDTTD~DTTD",
+    "TD~TDTTDTDTTDTT,TTD~DTTDTTDTTDTDTTDT~DTT,,,,,,,,,,,,TDTTDTTD~T",
+    "TTDTD~TD~TDTTDTDTTDTTD~TD~DTTDTTDTTDTDT~,,,,,,,,,,,,,TDT~DTDTT",
+    "T~DT~DTTDTD~TDTTDT~RTDTTDTTD~TDTDTTDTTD,,,,,\"\",,,,,,,,D~TDTTDT",
+    "DTTDTDT~DTTDTTRRRRRRRRRRRDTDTTD~TD~TDTD,,,,,\"\",,,,,,,,TDTTDTDT",
+    "DTTDTTDTTD~RRRRRRRRRRRRRRRRRDT~DTDTTD~,,,,,,,,,,,,,,,,,DTTDTTD",
+    "TDTTDTDTTDRRRRRRRRRRRRRRRRRRRTTDT~DTTDT,,,,,,,,,,,,,,,TTD~TD~D",
+    "TD~TD~TDRRRRRRRRRRRRRRRRRRRRRRRTD,,,,,,,,,,,,,,,,,,,,,DTDTTDTT",
+    "T~DTTDTRRRRRRRRRRRRRRRRRRRRRRRRRD,,,,,,,,,,,,,,,,,\"\",TDTTDT~DT",
+    "DTDT~DTRRRRRRRRRRRRRRRRRRRRRRRRRT,,,,,,,,,,,,,,,,,\"\"DTTDTDTTDT",
+    "DTTDTTRRRRRRRRRRRRRRRRRRRRRRRRRRRD~TDTTDTD,,,,,,,,,~DTTDTTDTTD",
+    "TDTDTRRRRRRRRRRRRRRRRRRRRRRRRRRRRRDTD~TD~TDTTD,,,TDTTD~TD~DTTD",
+    "TD~TDRRRRRRRRRRRRRRRRRRRRRRRRRRRRRDT~DTTDTD~TD,,,T~DTDTTDTTD~T",
+    "TTDTDRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTDTDT~DTTDTT,,,~TDTTDT~DTDTT",
+    "T~DTTRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTDTTDTTD~DT~\"\",DTTDTDTTDT~DT",
+    "DTTDRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTDTDTTDTTDT\"\"\"DTTDTTDTTDTDT",
+    "DTTDTRRRRRRRRRRRRRRRRRRRRRRRRRRRRR~TD~TDTTDTDT,\"\"TD~TD~DTTDTTD",
+    "TDTTDRRRRRRRRRRRRRRRRRRRRRRRRRRRRRDTTDTD~TDTTD,,,TDTTDTTD~TDTD",
+    "TD~TDRRRRRRRRRRRRRRRRRRRRRRRRRRRRRDT~DTTDTTDTD,,,,TDT~DTDTTD~T",
+    "TTDTTRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTDTTD~DT~DT,,,,,,,,,DT~DT~DT",
+    "D~DT~DRRRRRRRRRRRRRRRRRRRRRRRRRRRDTDTTDTTDTT,,,,,,,,,,,DTDTTDT",
+    "DTTDTTDRRRRRRRRRRRRRRRRRRRRRRRRRTD~TDTTDTDT,,,,,,,,,,,,,TTDTTD",
+    "TDTDTTDRRRRRRRRRRRRRRRRRRRRRRRRRTTDTD~TDTT,,,,,,,,,,,\"\",,TDTTD",
+    "TDTTDT~DRRRRRRRRRRRRRRRRRRRRRRRDT~DTTDTTDT,,,,,,,,,,,\"\",,~TD~T",
+    "TTDTD~TDTTRRRRRRRRRRRRRRRRRRRDTTDTTD~DT~DT,,,,,,,,,,,,,,,DTDTT",
+    "T~DTTDTTDTDRRRRRRRRRRRRRRRRRTTDTDTTDTTDTT,,,,,,,,,,,,,,,,,T~DT",
+    "DTTD~DTTDTTDTTRRRRRRRRRRRDTD~TD~TDTTDTDTTD,,,,,,,,,,,,,,,TDTDT",
+    "DTTDTTD~TD~DTTDTT::RDTDT~DT~DTTDTD~TDTTDT~,,,\"\",,,,,,,,,,TDTTD",
+    "TDT~DTDTTDTTD~TDT::TDTTDTTDTDT~DTTDTTDTD~T,,,\"\",,,,,,,,,,~TDTD",
+    "TD~TDTTDT~DTDTTD~::~TDTDTTDTTDTTD~DT~DTT,,,,,,,,,,,,,,,,DTTD~T",
+    "TTDTTDTDTTDT~DT~D::TTD~TDTTDTDTTDTTDTTD~,,,,,,,,,,,,,,,T~DTTDT",
+    "D~DTTDTTDTTD,,,,,::,,,,,,~TD~TDTTDTDTTDT,,,,D,,,,,,,,,TDTDT~DT",
+    "DTTD~TD~D,,,,,,,,,,,,,,,,,,,DTD~TDTTDT~D,,,,DTTD~,DTDTTDTTDTTD",
+    "~DTDTTDT,,,,,,,,,,,,,,,,,,,,,TTDTTDTD~TD,,,,~DTDTTD~TD~TDTDTTD",
+    "TDTTDT~,,,,,,,,,,,,,,,,,\"\",,,,~DT~DTTDTT,,,,TDT~DT~DTDTTD~TDTT",
+    "TTDTDT,,,,,,,,,,,,,,,,,,\"\",,,,,,,,,,\"\",,,,,,TTDTDTTDT~DTTDTD~T",
+    "TTDTTD,,,,,,,,,,,,,,,,,,,,,,,,,,\"\",,\"\",,,,,,TTDTTDTTDTDT~DT~DT",
+    "D~TD~,,,,,,,,,,,,,,,,,,,,,,,,,,,\"\",,,,,,,,,,D~TDTDTTDTTDTTDTDT",
+    "DTTDTT,,,,,,,,,,,,,,,,,,,,,,,,,DTD~TDTTDT~DTDTTD~TD~TDTDTTDTTD",
+    "TDT~DT,,,,,,\"\",,,,,,,,,,,,,,,,,DTTDTTDTDTTDT~DT~DTDTTD~TDTTDTD",
+    "TDTTDT~,,,,,\"\",,,,,,,,,,,,,,,,TTD~DTTDTTDTTDTDTTDT~DTTDTD~TD~T",
+    "TTDTTDTD,,,,,,,,,,,,,,,,,,,,,DTTDTTD~TD~DTTDTTDTTDTDT~DT~DTTDT",
+    "D~DTTDTTD,,,,,,,,,,,,,,,,,,,TTDT~DTDTTDTTD~TDTDTTDTTDTTDTDT~DT",
+    "DTTD~TDTDTTD,,,,,,,,,,,,,DTTDTD~TDTTDT~DTDTTD~TD~TDTDTTDTTDTTD",
+    "~DTDTTD~TD~TDTDTTD,TDTTD~DT~DTTDTTDTDTTDT~DT~DTDTTD~TDTTDTDTTD",
+    "TDT~DT~DTDTTD~TDTTDTDTTDTTDTTD~DTTDTTDTTDTDTTDT~DTTDTD~TD~TDTT",
+    "TTDTDTTDT~DTTDTD~TD~TDTTDTDTTDTTD~TD~DTTDTTDTTDTDT~DT~DTTDTD~T"
+   ],
+   "things": [
+    {
+     "k": "prop",
+     "x": 52,
+     "y": 40,
+     "p": "sign",
+     "look": "STONEBRIDGE, TWO MILES. Somebody has added, in mud: GIV COWS."
+    },
+    {
+     "k": "prop",
+     "x": 50,
+     "y": 41,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 54,
+     "y": 38,
+     "p": "cart"
+    },
+    {
+     "k": "npc",
+     "x": 52,
+     "y": 37,
+     "id": "reeve"
+    },
+    {
+     "k": "npc",
+     "x": 47,
+     "y": 41,
+     "id": "dain"
+    },
+    {
+     "k": "npc",
+     "x": 50,
+     "y": 36,
+     "id": "sorrel"
+    },
+    {
+     "k": "npc",
+     "x": 46,
+     "y": 38,
+     "id": "wick"
+    },
+    {
+     "k": "prop",
+     "x": 43,
+     "y": 20,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 51,
+     "y": 17,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 48,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 54,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 9,
+     "p": "reeds"
+    },
+    {
+     "k": "npc",
+     "x": 45,
+     "y": 18,
+     "id": "nib"
+    },
+    {
+     "k": "npc",
+     "x": 48,
+     "y": 16,
+     "id": "grot"
+    },
+    {
+     "k": "npc",
+     "x": 42,
+     "y": 17,
+     "id": "snag"
+    },
+    {
+     "k": "prop",
+     "x": 47,
+     "y": 19,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 50,
+     "y": 14,
+     "p": "crate"
+    },
+    {
+     "k": "zone",
+     "x": 42,
+     "y": 22,
+     "w": 9,
+     "h": 2,
+     "once": true,
+     "talk": "nib",
+     "if": "!pact,!picketdone"
+    },
+    {
+     "k": "exit",
+     "x": 33,
+     "y": 20,
+     "w": 1,
+     "h": 3,
+     "n": "Crack in the rock",
+     "to": [
+      "shelter",
+      35,
+      21
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 5,
+     "p": "effigy",
+     "n": "The dryad's tree",
+     "look": "An old willow with its feet in the water. It has been watching you for a while.",
+     "talk": "dryad"
+    },
+    {
+     "k": "prop",
+     "x": 36,
+     "y": 7,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 41,
+     "y": 6,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 6,
+     "p": "pillar",
+     "look": "The name of a god of light. The goblins have drawn a hat on him."
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 6,
+     "p": "pillar",
+     "look": "The name of a god of light. The goblins have drawn a hat on him."
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 11,
+     "p": "pillar",
+     "look": "The name of a god of light. The goblins have drawn a hat on him."
+    },
+    {
+     "k": "mon",
+     "x": 14,
+     "y": 9,
+     "m": "deadgob",
+     "group": "shrine"
+    },
+    {
+     "k": "mon",
+     "x": 17,
+     "y": 8,
+     "m": "deadgob",
+     "group": "shrine"
+    },
+    {
+     "k": "mon",
+     "x": 12,
+     "y": 8,
+     "m": "deadgob",
+     "group": "shrine"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 6,
+     "p": "altar",
+     "n": "Fallen altar stone",
+     "look": "The altar has slid off its step. Cold air is coming up from behind it.",
+     "talk": "stone"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 11,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 15,
+     "y": 11,
+     "w": 2,
+     "h": 1,
+     "n": "Steps under the altar",
+     "to": [
+      "shelter",
+      20,
+      6
+     ],
+     "if": "passage",
+     "say": "The altar stone has fallen across the steps. It would have to be moved."
+    },
+    {
+     "k": "npc",
+     "x": 18,
+     "y": 48,
+     "id": "ruk"
+    },
+    {
+     "k": "npc",
+     "x": 15,
+     "y": 47,
+     "id": "g1"
+    },
+    {
+     "k": "npc",
+     "x": 21,
+     "y": 47,
+     "id": "g2"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 51,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 50,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 50,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 27,
+     "y": 50,
+     "p": "fence"
+    },
+    {
+     "k": "mon",
+     "x": 24,
+     "y": 52,
+     "m": "wolf",
+     "group": "wolves",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 26,
+     "y": 52,
+     "m": "wolf",
+     "group": "wolves",
+     "hidden": true
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 48,
+     "p": "effigy",
+     "look": "A priest, made of straw. It has been stabbed a good deal."
+    },
+    {
+     "k": "zone",
+     "x": 26,
+     "y": 47,
+     "w": 3,
+     "h": 5,
+     "once": true,
+     "talk": "ruk",
+     "if": "!rukdead"
+    },
+    {
+     "k": "exit",
+     "x": 17,
+     "y": 40,
+     "w": 2,
+     "h": 1,
+     "n": "Shelter gate",
+     "to": [
+      "shelter",
+      20,
+      43
+     ]
+    }
+   ]
+  },
+  "shelter": {
+   "name": "The old shelter",
+   "mood": "crypt",
+   "rows": [
+    "############################################",
+    "############################################",
+    "####################..######################",
+    "####################..######################",
+    "####################..######################",
+    "####################..######################",
+    "####################..######################",
+    "####################..######################",
+    "####################..######################",
+    "####################..######################",
+    "################..........##################",
+    "################..........##################",
+    "################..........##################",
+    "################..........##################",
+    "################..........##################",
+    "################..........##################",
+    "################..........##################",
+    "################..........##################",
+    "################..........####.........#####",
+    "####################..########.........#####",
+    "####.........#######...................-####",
+    "####.........#######...................-####",
+    "####..................########.........-####",
+    "####..................########.........#####",
+    "####.........#######..########.........#####",
+    "####.........#######..######################",
+    "####.........#######..######################",
+    "####################..######################",
+    "####################..########.......#######",
+    "####################..########.......#######",
+    "####################..########.......#######",
+    "###############......................#######",
+    "#####.......###......................#######",
+    "#####.......###............#################",
+    "#####......................#################",
+    "#####......................###.......#######",
+    "#####.......###......................#######",
+    "#####.......###......................#######",
+    "#####.......###............###.......#######",
+    "###############............###.......#######",
+    "####################..######################",
+    "####################..######################",
+    "####################..######################",
+    "####################..######################",
+    "####################..######################",
+    "####################..######################",
+    "####################..######################",
+    "############################################",
+    "############################################",
+    "############################################"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 20,
+     "y": 2,
+     "w": 2,
+     "h": 1,
+     "n": "Up to the old shrine",
+     "to": [
+      "swamp",
+      15,
+      8
+     ],
+     "if": "passage",
+     "say": "There is daylight round the edges of a fallen stone. It will not move from this side."
+    },
+    {
+     "k": "exit",
+     "x": 20,
+     "y": 46,
+     "w": 2,
+     "h": 1,
+     "n": "Out of the gate",
+     "to": [
+      "swamp",
+      17,
+      44
+     ]
+    },
+    {
+     "k": "door",
+     "x": 28,
+     "y": 20,
+     "h": 2,
+     "n": "Broken door"
+    },
+    {
+     "k": "exit",
+     "x": 39,
+     "y": 20,
+     "w": 1,
+     "h": 3,
+     "n": "Crack in the wall",
+     "to": [
+      "swamp",
+      37,
+      21
+     ]
+    },
+    {
+     "k": "door",
+     "x": 28,
+     "y": 31,
+     "h": 2,
+     "n": "Door"
+    },
+    {
+     "k": "door",
+     "x": 28,
+     "y": 36,
+     "h": 2,
+     "n": "Door"
+    },
+    {
+     "k": "door",
+     "x": 13,
+     "y": 34,
+     "h": 2,
+     "n": "Door"
+    },
+    {
+     "k": "door",
+     "x": 15,
+     "y": 22,
+     "h": 2,
+     "n": "Outer cell door"
+    },
+    {
+     "k": "door",
+     "x": 13,
+     "y": 22,
+     "h": 2,
+     "n": "Inner cell door",
+     "lock": 12,
+     "key": "cellkey"
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 33,
+     "p": "effigy",
+     "look": "A god with no head. The head is in the corner. It looks relieved."
+    },
+    {
+     "k": "mon",
+     "x": 17,
+     "y": 33,
+     "m": "skeleton",
+     "group": "hall"
+    },
+    {
+     "k": "mon",
+     "x": 24,
+     "y": 36,
+     "m": "skeleton",
+     "group": "hall"
+    },
+    {
+     "k": "mon",
+     "x": 18,
+     "y": 37,
+     "m": "skeleton",
+     "group": "hall"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 31,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 31,
+     "p": "torch"
+    },
+    {
+     "k": "mon",
+     "x": 33,
+     "y": 37,
+     "m": "skeleton",
+     "group": "store"
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 36,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 39,
+     "p": "crate"
+    },
+    {
+     "k": "chest",
+     "x": 36,
+     "y": 38,
+     "n": "Siege stores",
+     "items": [
+      "potion",
+      "scrollsleep"
+     ],
+     "gold": 15
+    },
+    {
+     "k": "mon",
+     "x": 32,
+     "y": 29,
+     "m": "deadman",
+     "group": "sleepers"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 28,
+     "p": "bed",
+     "look": "Men and goblins, laid side by side, with their eyes closed for them. Somebody did this carefully."
+    },
+    {
+     "k": "prop",
+     "x": 34,
+     "y": 28,
+     "p": "bed",
+     "look": "Men and goblins, laid side by side, with their eyes closed for them. Somebody did this carefully."
+    },
+    {
+     "k": "prop",
+     "x": 36,
+     "y": 31,
+     "p": "bed",
+     "look": "Men and goblins, laid side by side, with their eyes closed for them. Somebody did this carefully."
+    },
+    {
+     "k": "chest",
+     "x": 36,
+     "y": 29,
+     "n": "Folded clothes",
+     "items": [
+      "cellkey"
+     ],
+     "gold": 6
+    },
+    {
+     "k": "mon",
+     "x": 34,
+     "y": 20,
+     "m": "deadman",
+     "group": "breach"
+    },
+    {
+     "k": "mon",
+     "x": 36,
+     "y": 23,
+     "m": "deadman",
+     "group": "breach"
+    },
+    {
+     "k": "mon",
+     "x": 32,
+     "y": 22,
+     "m": "deadman",
+     "group": "breach"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 24,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 37,
+     "y": 19,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 33,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 38,
+     "p": "barrel"
+    },
+    {
+     "k": "chest",
+     "x": 5,
+     "y": 37,
+     "n": "The tribe's treasures",
+     "items": [
+      "horn",
+      "potion",
+      "shortsword"
+     ],
+     "gold": 70,
+     "trap": {
+      "dc": 12,
+      "save": "dex",
+      "dmg": "1d6",
+      "dt": "piercing"
+     }
+    },
+    {
+     "k": "mon",
+     "x": 8,
+     "y": 35,
+     "m": "deadgob",
+     "group": "trash"
+    },
+    {
+     "k": "mon",
+     "x": 9,
+     "y": 37,
+     "m": "deadgob",
+     "group": "trash"
+    },
+    {
+     "k": "npc",
+     "x": 7,
+     "y": 23,
+     "id": "wenna"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 25,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 21,
+     "p": "bed"
+    },
+    {
+     "k": "npc",
+     "x": 20,
+     "y": 13,
+     "id": "lethos"
+    },
+    {
+     "k": "mon",
+     "x": 17,
+     "y": 12,
+     "m": "skeleton",
+     "group": "choir",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 24,
+     "y": 12,
+     "m": "skeleton",
+     "group": "choir",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 17,
+     "y": 16,
+     "m": "deadman",
+     "group": "choir",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 24,
+     "y": 16,
+     "m": "deadman",
+     "group": "choir",
+     "hidden": true
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 11,
+     "p": "altar",
+     "look": "The altar is covered in writing. It is the same prayer, over and over. About halfway along it stops asking and starts telling."
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 11,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 11,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 14,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 14,
+     "p": "tomb"
+    },
+    {
+     "k": "zone",
+     "x": 18,
+     "y": 16,
+     "w": 6,
+     "h": 3,
+     "once": true,
+     "talk": "lethos",
+     "if": "!lethosdone"
+    },
+    {
+     "k": "zone",
+     "x": 20,
+     "y": 8,
+     "w": 2,
+     "h": 2,
+     "once": true,
+     "talk": "lethos",
+     "if": "!lethosdone"
+    }
+   ]
+  }
+ },
+ "people": {
+  "reeve": {
+   "name": "Reeve Anna Holt",
+   "talk": "reeve",
+   "shop": [
+    "potion",
+    "antitoxin",
+    "tools",
+    "shield",
+    "chainshirt",
+    "scalemail",
+    "longsword",
+    "mace",
+    "longbow",
+    "studded"
+   ],
+   "look": {
+    "female": 1,
+    "hair": "#6b4a30",
+    "hairstyle": "bun",
+    "cloth": "#7a3f35"
+   }
+  },
+  "nib": {
+   "name": "Nib",
+   "talk": "nib",
+   "mon": "goblin",
+   "look": {
+    "body": "goblin",
+    "cloth": "#7a6a4a"
+   }
+  },
+  "grot": {
+   "name": "Grot",
+   "talk": "nib",
+   "mon": "goblin",
+   "look": {
+    "body": "goblin",
+    "cloth": "#5d6b35"
+   }
+  },
+  "snag": {
+   "name": "Snag",
+   "talk": "nib",
+   "mon": "goblin",
+   "look": {
+    "body": "goblin",
+    "cloth": "#6b5a3a"
+   }
+  },
+  "g1": {
+   "name": "Ru'kuush's guard",
+   "talk": "ruk",
+   "mon": "goblin",
+   "look": {
+    "body": "goblin",
+    "cloth": "#7a3f35"
+   }
+  },
+  "g2": {
+   "name": "Ru'kuush's guard",
+   "talk": "ruk",
+   "mon": "goblin",
+   "look": {
+    "body": "goblin",
+    "cloth": "#7a3f35"
+   }
+  },
+  "ruk": {
+   "name": "Ru'kuush",
+   "talk": "ruk",
+   "mon": "ruk",
+   "look": {
+    "body": "goblin",
+    "cloth": "#8a2f2a",
+    "scale": 1.35
+   },
+   "dies": "set:rukdead,xp:100"
+  },
+  "wenna": {
+   "name": "Wenna Tarn",
+   "talk": "wenna",
+   "look": {
+    "female": 1,
+    "hair": "#c9a25a",
+    "hairstyle": "braids",
+    "cloth": "#35566b"
+   }
+  },
+  "lethos": {
+   "name": "Lethos",
+   "talk": "lethos",
+   "mon": "lethos",
+   "look": {
+    "hair": "#1f1a17",
+    "beard": 1,
+    "hairstyle": "long",
+    "cloth": "#c9bd97",
+    "cloth2": "#7a2a26"
+   },
+   "dies": "set:lethosdone,set:lethosdead,xp:100"
+  },
+  "dain": {
+   "name": "Dain Harrow",
+   "companion": true,
+   "cls": "fighter",
+   "race": "hilldwarf",
+   "talk": "dain",
+   "bio": "Drover. Counts cattle, and grudges.",
+   "look": {
+    "hair": "#a5522a",
+    "beard": 1,
+    "cloth": "#6b5a3a"
+   },
+   "skills": [
+    "athletics",
+    "animal handling"
+   ]
+  },
+  "sorrel": {
+   "name": "Sorrel Finch",
+   "companion": true,
+   "cls": "rogue",
+   "race": "halfling",
+   "talk": "sorrel",
+   "bio": "Fowler. Knows the dry paths.",
+   "look": {
+    "female": 1,
+    "hair": "#3a2a20",
+    "hairstyle": "short",
+    "cloth": "#5d6b35",
+    "cloak": "#3f4a2c"
+   },
+   "skills": [
+    "stealth",
+    "perception",
+    "nature",
+    "sleight of hand"
+   ]
+  },
+  "wick": {
+   "name": "Wick Amory",
+   "companion": true,
+   "cls": "wizard",
+   "race": "human",
+   "talk": "wick",
+   "bio": "Was at school with Lethos.",
+   "look": {
+    "hair": "#c9a25a",
+    "hairstyle": "curly",
+    "cloth": "#4a2f5e"
+   },
+   "skills": [
+    "arcana",
+    "history"
+   ]
+  }
+ },
+ "talks": {
+  "reeve": {
+   "open": [
+    {
+     "if": "lethosout,settled",
+     "to": "saved"
+    },
+    {
+     "if": "lethosout,rukdead",
+     "to": "saved"
+    },
+    {
+     "if": "lethosdead,settled",
+     "to": "pact"
+    },
+    {
+     "if": "lethosdead,rukdead",
+     "to": "clean"
+    },
+    {
+     "if": "lethosdead",
+     "to": "half"
+    },
+    {
+     "if": "lethosout",
+     "to": "half"
+    },
+    {
+     "if": "quest:swamp",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"They took Lethos, and two lads who help in the chapel, and Wenna Tarn from the mill,\" says the Reeve. \"Then something went wrong in there. I do not know what. I have never before seen a goblin *homesick*.\"",
+     "say": [
+      {
+       "text": "\"What do the goblins want?\"",
+       "to": "want"
+      },
+      {
+       "text": "\"We will bring back whoever is left.\"",
+       "to": "go",
+       "do": "quest:swamp=look"
+      }
+     ],
+     "who": "reeve"
+    },
+    "want": {
+     "text": "\"Ru'kuush wants cows. He is a thief, but he is a thief you can talk to. What is in the fort is not.\" She rubs her eyes. \"I can live with either of them gone. I cannot live with both of them *here*.\"",
+     "say": [
+      {
+       "text": "\"We will see to it.\"",
+       "to": "go",
+       "do": "quest:swamp=look"
+      }
+     ],
+     "who": "reeve"
+    },
+    "go": {
+     "text": "\"Take what you need from the cart. Stonebridge will stand you half, and I will stand you the truth, which is that it has never been enough.\"",
+     "say": [
+      {
+       "text": "\"Show me the cart.\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Keep the fire in.\""
+      }
+     ],
+     "who": "reeve"
+    },
+    "again": {
+     "text": "\"Well?\"",
+     "say": [
+      {
+       "text": "\"What is in the cart?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Not finished yet.\""
+      }
+     ],
+     "who": "reeve"
+    },
+    "half": {
+     "text": "\"So the fort is quiet,\" says the Reeve. \"And Ru'kuush is still sitting in front of it with an army. Talk to him, or do the other thing. Then come and tell me it is over.\"",
+     "say": [
+      {
+       "text": "\"What is in the cart?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"We will speak to him.\""
+      }
+     ],
+     "who": "reeve"
+    },
+    "saved": {
+     "text": "Lethos is sitting on the tail of the cart with a blanket round him, looking at his hands. \"He asked to be tried,\" says the Reeve quietly. \"He *asked*. What in the world do I do with that?\"",
+     "say": [
+      {
+       "text": "\"Be fair. He has not been, to himself.\"",
+       "do": "end:saved"
+      }
+     ],
+     "who": "reeve"
+    },
+    "pact": {
+     "text": "A goblin is standing beside the cart, holding a rope. On the other end of the rope is a cow. \"It says it is *returning* it,\" says the Reeve.",
+     "say": [
+      {
+       "text": "\"Count them. There should be eleven.\"",
+       "do": "end:pact"
+      }
+     ],
+     "who": "reeve"
+    },
+    "clean": {
+     "text": "\"Both of them,\" says the Reeve. She looks at the swamp for a while. \"I did ask, did I not?\"",
+     "say": [
+      {
+       "text": "\"You did.\"",
+       "do": "end:clean"
+      }
+     ],
+     "who": "reeve"
+    }
+   }
+  },
+  "nib": {
+   "open": [
+    {
+     "if": "picketdone",
+     "to": "after"
+    },
+    {
+     "if": "pact",
+     "to": "after"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "Three goblins jump up from behind one small bush. \"STOP,\" says the nearest. \"This is *our* crack. We are guarding it, so that nothing comes...\" He thinks. \"Out.\"",
+     "say": [
+      {
+       "text": "\"We have come to deal with what is inside.\"",
+       "to": "in"
+      },
+      {
+       "text": "\"Ru'kuush sent us.\" (Deception)",
+       "skill": "deception",
+       "dc": 11,
+       "fail": "lie",
+       "to": "sent"
+      },
+      {
+       "text": "Attack.",
+       "do": "set:picketdone,fight:nib,fight:grot,fight:snag"
+      }
+     ],
+     "who": "nib"
+    },
+    "in": {
+     "text": "They look at one another with open hope. \"All of it?\" says Nib. \"Even the ones that used to be *us*?\"",
+     "say": [
+      {
+       "text": "\"Even those.\"",
+       "do": "set:picketdone,xp:75"
+      },
+      {
+       "text": "\"Starting with you.\"",
+       "do": "set:picketdone,fight:nib,fight:grot,fight:snag"
+      }
+     ],
+     "who": "nib"
+    },
+    "sent": {
+     "text": "\"Oh good,\" says Nib. \"We thought he had forgotten us.\" He gives you a biscuit. It is somebody else's biscuit.",
+     "say": [
+      {
+       "text": "Take the biscuit.",
+       "do": "set:picketdone,xp:75"
+      }
+     ],
+     "who": "nib"
+    },
+    "lie": {
+     "text": "\"Ru'kuush says *never* say Ru'kuush sent us,\" says Nib, narrowing his eyes. \"It is how we tell.\"",
+     "say": [
+      {
+       "text": "\"We have come to deal with what is inside.\"",
+       "to": "in"
+      },
+      {
+       "text": "Attack.",
+       "do": "set:picketdone,fight:nib,fight:grot,fight:snag"
+      }
+     ],
+     "who": "nib"
+    },
+    "after": {
+     "text": "\"We are still guarding,\" whispers Nib. \"Very hard. From back here.\"",
+     "say": [
+      {
+       "text": "\"Good work.\""
+      }
+     ],
+     "who": "nib"
+    }
+   }
+  },
+  "dryad": {
+   "open": [
+    {
+     "if": "willow",
+     "to": "after"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The willow opens an eye. \"You are loud,\" it says. \"But you are *alive*, and you will stop, in time. The ones in the rock do not stop. They walk on my roots all night, and they do not weigh the right amount.\"",
+     "say": [
+      {
+       "text": "\"Help us, and we will put them to rest.\"",
+       "to": "help"
+      },
+      {
+       "text": "\"Sorry to have woken you.\""
+      }
+     ]
+    },
+    "help": {
+     "text": "\"There was a man with a bottle. He was in the water for some years. He does not need it.\" A root hands it to you. \"And there is a stone on the steps, by the old bright god. I have had a root under it since before you were born.\" Somewhere to the west, something very heavy rolls over.",
+     "say": [
+      {
+       "text": "\"Thank you.\"",
+       "do": "give:potion2,set:passage,set:willow,xp:75"
+      }
+     ]
+    },
+    "after": {
+     "text": "\"Still loud,\" says the willow, and closes its eye.",
+     "say": [
+      {
+       "text": "Leave it in peace."
+      }
+     ]
+    }
+   }
+  },
+  "stone": {
+   "open": [
+    {
+     "if": "passage",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "It would take three strong people, or one very stubborn one.",
+     "say": [
+      {
+       "text": "Put your shoulder to it. (Athletics)",
+       "skill": "athletics",
+       "dc": 13,
+       "fail": "no",
+       "to": "yes"
+      },
+      {
+       "text": "Leave it."
+      }
+     ]
+    },
+    "no": {
+     "text": "It moves the width of a finger, and then moves back.",
+     "say": [
+      {
+       "text": "Get your breath."
+      }
+     ]
+    },
+    "yes": {
+     "text": "It goes over with a noise like a door slamming in another year. There are steps underneath.",
+     "say": [
+      {
+       "text": "Look down.",
+       "do": "set:passage,xp:50"
+      }
+     ]
+    },
+    "done": {
+     "text": "The steps are open.",
+     "say": [
+      {
+       "text": "Go on."
+      }
+     ]
+    }
+   }
+  },
+  "ruk": {
+   "open": [
+    {
+     "if": "settled",
+     "to": "done"
+    },
+    {
+     "if": "lethosdead",
+     "to": "dead"
+    },
+    {
+     "if": "lethosout",
+     "to": "out"
+    },
+    {
+     "if": "pact",
+     "to": "wait"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The goblin chief is sitting on a cow's saddle with his back to his own front door. \"You,\" says Ru'kuush. \"Tall ones. You see that fort? It is *my* fort. There is a priest in it. I put him in a cell, like a guest. He let my dead out. My own dead! My *uncle* is in there, walking about!\"",
+     "say": [
+      {
+       "text": "\"What would you give to have it back?\"",
+       "to": "deal"
+      },
+      {
+       "text": "\"You took people from Stonebridge.\"",
+       "to": "took"
+      },
+      {
+       "text": "\"This ends here.\"",
+       "do": "set:rukwar,fight:ruk,fight:g1,fight:g2,spawn:wolves"
+      }
+     ],
+     "who": "ruk"
+    },
+    "took": {
+     "text": "\"I took *cows*,\" he says. \"People was Nib's idea. I said no people. They eat, they cry, they pray.\" He looks at the fort. \"I was right about the praying.\"",
+     "say": [
+      {
+       "text": "\"What would you give to have your fort back?\"",
+       "to": "deal"
+      },
+      {
+       "text": "\"This ends here.\"",
+       "do": "set:rukwar,fight:ruk,fight:g1,fight:g2,spawn:wolves"
+      }
+     ],
+     "who": "ruk"
+    },
+    "deal": {
+     "text": "\"Bring me the priest's head. Then I will not take so much as an egg from Stonebridge, and my sons will not, and I will say so on my uncle.\" He spits in his hand. It takes him two tries. \"The gate is open. Nobody has *wanted* to shut it.\"",
+     "say": [
+      {
+       "text": "Shake on it. \"No promises about the head.\"",
+       "do": "set:pact,quest:swamp=pact,xp:75"
+      },
+      {
+       "text": "\"We will think about it.\""
+      },
+      {
+       "text": "\"This ends here.\"",
+       "do": "set:rukwar,fight:ruk,fight:g1,fight:g2,spawn:wolves"
+      }
+     ],
+     "who": "ruk"
+    },
+    "wait": {
+     "text": "\"Is he dead? Is my uncle sitting down?\"",
+     "say": [
+      {
+       "text": "\"Not yet.\""
+      },
+      {
+       "text": "\"This ends here.\"",
+       "do": "set:rukwar,fight:ruk,fight:g1,fight:g2,spawn:wolves"
+      }
+     ],
+     "who": "ruk"
+    },
+    "dead": {
+     "text": "He listens for a long time. Nothing in the rock is walking. \"You did it,\" says Ru'kuush. \"My uncle is sitting down.\"",
+     "say": [
+      {
+       "text": "\"Then you owe Stonebridge eleven cows, and your word.\"",
+       "do": "set:settled,quest:swamp=tell,xp:150"
+      },
+      {
+       "text": "\"One more thing.\" Draw.",
+       "do": "set:rukwar,fight:ruk,fight:g1,fight:g2,spawn:wolves"
+      }
+     ],
+     "who": "ruk"
+    },
+    "out": {
+     "text": "\"The dead are lying down,\" says Ru'kuush. \"Good. But I see a priest walking away on his *own neck*.\"",
+     "say": [
+      {
+       "text": "Give him his horn. \"We found this. Call it even.\"",
+       "to": "horn",
+       "if": "item:horn"
+      },
+      {
+       "text": "\"He took the dead with him. Ask your uncle.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 13,
+       "fail": "cross",
+       "to": "even"
+      },
+      {
+       "text": "\"Yes. And you will let him.\"",
+       "to": "cross"
+      }
+     ],
+     "who": "ruk"
+    },
+    "horn": {
+     "text": "He takes the horn in both hands. He blows it, very quietly, just to see. All round the camp, small goblins stand up straight. \"Even,\" says Ru'kuush, when he can.",
+     "say": [
+      {
+       "text": "\"And no more cows.\"",
+       "do": "take:horn,set:settled,quest:swamp=tell,xp:200"
+      }
+     ],
+     "who": "ruk"
+    },
+    "even": {
+     "text": "He thinks about his uncle. \"Even,\" he says at last. \"But he is not to pray *near* me.\"",
+     "say": [
+      {
+       "text": "\"And no more cows.\"",
+       "do": "set:settled,quest:swamp=tell,xp:150"
+      }
+     ],
+     "who": "ruk"
+    },
+    "cross": {
+     "text": "\"Then I will have *yours*,\" says Ru'kuush, and whistles for the wolves.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "set:rukwar,fight:ruk,fight:g1,fight:g2,spawn:wolves"
+      }
+     ],
+     "who": "ruk"
+    },
+    "done": {
+     "text": "\"Shut the gate when you go,\" says Ru'kuush happily. \"I have a gate.\"",
+     "say": [
+      {
+       "text": "\"Goodbye, Ru'kuush.\""
+      }
+     ],
+     "who": "ruk"
+    }
+   }
+  },
+  "wenna": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "A young woman is sitting against the far wall with a spoon held like a knife. \"Are you warm?\" she says. \"Let me feel your hand. ...Oh, thank goodness.\"",
+     "say": [
+      {
+       "text": "\"What happened here?\"",
+       "to": "what"
+      }
+     ],
+     "who": "wenna"
+    },
+    "what": {
+     "text": "\"The boys were dying. He asked his god to help them, and asked, and asked. And then he asked *anyone*. And they got up.\" She swallows. \"He does not command them. He thinks he does. He is more frightened than I was. At sunset he still tries to say the evening prayer, and he cannot get past the second line.\"",
+     "say": [
+      {
+       "text": "\"Tell us the rest of it.\"",
+       "to": "prayer"
+      }
+     ],
+     "who": "wenna"
+    },
+    "prayer": {
+     "text": "She tells you. It is not very long. It is mostly about leaving a light on.",
+     "say": [
+      {
+       "text": "\"Go home, Wenna. The way is clear.\"",
+       "do": "set:prayer,set:wennafree,xp:100,remove:wenna"
+      }
+     ],
+     "who": "wenna"
+    }
+   }
+  },
+  "lethos": {
+   "open": [
+    {
+     "if": "lethosfree,killed:choir",
+     "to": "after"
+    },
+    {
+     "if": "lethosfree",
+     "to": "hush"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "A priest kneels at the altar, with the dead all round the walls behind him, standing like a choir. \"Do not run,\" he says. \"They follow if you run. Did Ru'kuush send you? Do you know the way out? I can get you out. I can get us all out. They do what I say. They do what I say. They do what I say.\"",
+     "say": [
+      {
+       "text": "Say the evening prayer, past the second line.",
+       "to": "light",
+       "if": "prayer"
+      },
+      {
+       "text": "\"Wick is here, Lethos.\"",
+       "to": "wick",
+       "if": "with:wick"
+      },
+      {
+       "text": "\"They do not obey you. Let them go.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 14,
+       "fail": "no",
+       "to": "let"
+      },
+      {
+       "text": "\"What did you do to those boys?\"",
+       "to": "boys"
+      }
+     ],
+     "who": "lethos"
+    },
+    "boys": {
+     "text": "\"I *saved* them,\" says Lethos. \"Look. They are standing up.\" Two of the smaller ones turn their heads at the same time.",
+     "say": [
+      {
+       "text": "\"They are dead. Let them go.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 14,
+       "fail": "no",
+       "to": "let"
+      },
+      {
+       "text": "\"This has to stop.\" Draw.",
+       "to": "no"
+      }
+     ],
+     "who": "lethos"
+    },
+    "wick": {
+     "text": "\"Wick?\" For a moment he is just a tired man on his knees. \"You should not be here. I have done something I cannot... What time is it? Is it evening?\"",
+     "say": [
+      {
+       "text": "\"It is evening. Let them go, Lethos.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 10,
+       "fail": "no",
+       "to": "let"
+      },
+      {
+       "text": "Say the evening prayer with him.",
+       "to": "light",
+       "if": "prayer"
+      }
+     ],
+     "who": "lethos"
+    },
+    "light": {
+     "text": "His lips move. The third line. The fourth. By the last one his voice has come back, and it is a good voice. \"*...and leave a light for those who are late.*\" He puts his hand flat on the altar. \"I take it back,\" says Lethos. \"All of it. I let you go.\" Behind him, every head turns.",
+     "say": [
+      {
+       "text": "Get in front of him.",
+       "do": "set:lethosdone,set:lethosfree,xp:150,spawn:choir"
+      }
+     ],
+     "who": "lethos"
+    },
+    "let": {
+     "text": "He shuts his eyes. \"If I let go they will kill us.\"",
+     "say": [
+      {
+       "text": "\"Then we will be standing in front of you.\"",
+       "to": "light2"
+      }
+     ],
+     "who": "lethos"
+    },
+    "light2": {
+     "text": "\"I take it back,\" says Lethos, in a voice you can hardly hear. \"I let you go.\" Behind him, every head turns.",
+     "say": [
+      {
+       "text": "Get in front of him.",
+       "do": "set:lethosdone,set:lethosfree,xp:100,spawn:choir"
+      }
+     ],
+     "who": "lethos"
+    },
+    "no": {
+     "text": "\"No,\" he says. \"No, no. You are his. You are *his*.\" And the choir steps forward.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "set:lethosdone,fight:lethos,spawn:choir"
+      }
+     ],
+     "who": "lethos"
+    },
+    "after": {
+     "text": "They are lying down, all of them, the way the dead should. Lethos goes round and shuts their eyes. It takes him some time. \"I should like to go home,\" he says, \"and be asked about this.\"",
+     "say": [
+      {
+       "text": "\"Come on. There is a light on.\"",
+       "do": "set:lethosout,quest:swamp=out,xp:150,remove:lethos"
+      }
+     ],
+     "who": "lethos"
+    },
+    "hush": {
+     "text": "\"Behind you,\" whispers Lethos.",
+     "say": [
+      {
+       "text": "Turn round."
+      }
+     ],
+     "who": "lethos"
+    }
+   }
+  },
+  "dain": {
+   "open": [
+    {
+     "if": "with:dain",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Eleven cows,\" says the dwarf. \"I am not a violent person. I am a person who has lost *eleven cows*.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:dain"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "dain"
+    },
+    "join": {
+     "text": "\"I shall start with the one who took Buttercup.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "dain"
+    },
+    "along": {
+     "text": "\"Eleven.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "dain"
+    }
+   }
+  },
+  "sorrel": {
+   "open": [
+    {
+     "if": "with:sorrel",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"There are three ways into that rock,\" says the fowler. \"The gate, a crack to the north of here, and an old shrine out past the willow. I would be nice to the willow.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:sorrel"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "sorrel"
+    },
+    "join": {
+     "text": "\"Step where it is green. Not where it is *very* green.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "sorrel"
+    },
+    "along": {
+     "text": "\"Nobody guards the shrine. Nobody living.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "sorrel"
+    }
+   }
+  },
+  "wick": {
+   "open": [
+    {
+     "if": "with:wick",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Lethos is the gentlest man I know,\" says the young wizard. \"He once apologised to a door. If the dead are walking in there, then somebody has done something *dreadful* to him.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:wick"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "wick"
+    },
+    "join": {
+     "text": "\"Let me speak to him, if there is any him left.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "wick"
+    },
+    "along": {
+     "text": "\"He would say the evening prayer. Every day, whatever happened. I used to set my clock by it.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "wick"
+    }
+   }
+  }
+ },
+ "quests": {
+  "swamp": {
+   "name": "The fort in the swamp",
+   "stages": {
+    "look": "Goblins took Lethos the priest and others from Stonebridge. Now the goblins are outside their fort, and something else is in it. Ways in: the gate to the south-west, a crack to the north, and an old shrine past the willow.",
+    "pact": "Ru'kuush will leave Stonebridge alone if Lethos dies and the fort is his again. He may settle for less.",
+    "out": "Lethos has let the dead go, and is on his way to the Reeve. Ru'kuush is still at the gate, and will have to be dealt with.",
+    "tell": "It is settled. Tell Reeve Anna Holt."
+   }
+  }
+ },
+ "items": {
+  "cellkey": {
+   "name": "Goblin cell key",
+   "type": "misc",
+   "value": 0,
+   "desc": "It was in the pocket of somebody who no longer needed it."
+  },
+  "horn": {
+   "name": "The tribe's horn",
+   "type": "misc",
+   "value": 0,
+   "desc": "Older than the tribe. It has been polished every day by somebody with very small hands."
+  },
+  "scrollsleep": {
+   "base": "scrollshatter",
+   "name": "Scroll of sleep",
+   "spell": "sleep",
+   "value": 40
+  }
+ },
+ "monsters": {
+  "deadgob": {
+   "base": "skeleton",
+   "name": "Dead goblin",
+   "hp": "2d6+2",
+   "tint": {
+    "scale": 0.78
+   }
+  },
+  "deadman": {
+   "base": "zombie",
+   "name": "One of the risen",
+   "hp": "2d8+7"
+  },
+  "ruk": {
+   "base": "goblin",
+   "name": "Ru'kuush",
+   "hp": "6d8+6",
+   "ac": 15,
+   "cr": 1,
+   "xp": 200,
+   "multi": 2,
+   "slip": 0,
+   "atks": [
+    {
+     "n": "Scimitar",
+     "hit": 4,
+     "dmg": "1d6+2",
+     "dt": "slashing"
+    }
+   ]
+  },
+  "lethos": {
+   "base": "cultfanatic",
+   "name": "Lethos",
+   "hp": "5d8+5",
+   "cr": 1,
+   "xp": 200,
+   "hood": 0,
+   "spells": {
+    "inflictwounds": 1,
+    "holdperson": 1
+   }
+  }
+ },
+ "endings": {
+  "saved": {
+   "title": "A light for those who are late",
+   "text": "They try Lethos in the mill, because it is the only room big enough. Wenna Tarn speaks for an hour. The mothers of the two boys speak for less. He is not forgiven, and he is not hanged. He keeps the chapel lamp lit for the rest of his life, and nobody in Stonebridge has ever seen it go out."
+  },
+  "pact": {
+   "title": "Eleven cows",
+   "text": "It is not a noble peace, but it holds. Ru'kuush keeps his word, mostly by not thinking about it. His uncle is buried under the gate, sitting down. On market days a small goblin in a clean hat comes to Stonebridge to buy eggs, with money, and is very proud of himself. Nobody asks what became of the priest."
+  },
+  "clean": {
+   "title": "Nobody's fort",
+   "text": "The swamp takes the gate that winter, and the willow takes the rest. Stonebridge sleeps well. Now and then somebody finds a small wooden toy in the reeds, or a page of a prayer book, and puts it in their pocket, and does not mention it at home."
+  }
+ }
+}

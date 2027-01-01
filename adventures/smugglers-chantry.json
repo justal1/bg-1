@@ -1,0 +1,2509 @@
+{
+ "format": 1,
+ "id": "smugglers-chantry",
+ "title": "Smuggler's Chantry",
+ "author": "Adapted for BG Minus 1",
+ "licence": "CC-BY-SA-3.0",
+ "credit": "From \"Smuggler's Chantry\" by DeForest Piper, One Page Dungeon Contest 2010, CC BY-SA 3.0. Changed for this game, and shared under the same licence: creativecommons.org/licenses/by-sa/3.0",
+ "level": 4,
+ "blurb": "The Chantry on the quay gives soup to anybody, and asks no questions. It is a front for smugglers. That is what the smugglers think, too.",
+ "intro": [
+  "Tarrow Quay is a good place to lose something. Brandy, for instance, or a name. Since spring it has also been a good place to lose people.",
+  "Mostly they were poor, and nobody made a fuss. Then, four nights ago, it was Sheddra Dibble, whose father owns six ships. He is making a fuss."
+ ],
+ "start": {
+  "area": "quay",
+  "x": 24,
+  "y": 23
+ },
+ "areas": {
+  "quay": {
+   "name": "Tarrow Quay",
+   "mood": "night",
+   "rows": [
+    "##################################################",
+    "##################################################",
+    "##................##############................##",
+    "##................##############................##",
+    "##................##############................##",
+    "##................##############................##",
+    "##................##############................##",
+    "##................##############................##",
+    "##................##############................##",
+    "##................##############................##",
+    "##................######..######................##",
+    "##..............................................##",
+    "##..............................................##",
+    "##..............................................##",
+    "##..............................................##",
+    "##..............................................##",
+    "##..............................................##",
+    "##..............................................##",
+    "##..............................................##",
+    "##..............................................##",
+    "##..............................................##",
+    "##.........................................WWWWW##",
+    "##.........................................W====##",
+    "##.........................................W====##",
+    "##.........................................=====##",
+    "##.........................................=====##",
+    "##.........................................W====##",
+    "##.........................................W====##",
+    "##......===.........................===....W====##",
+    "~~~~~~~~===~~~~~~~~~~~~~~~~~~~~~~~~~===~~~~~~~~~~~",
+    "~~~~~~~~===~~~~~~~~~~~~~~~~~~~~~~~~~===~~~~~~~~~~~",
+    "~~~~~~~~===~~~~~~~~~~~~~~~~~~~~~~~~~===~~~~~~~~~~~",
+    "~~~~~~~~===~~~~~~~~~~~~~~~~~~~~~~~~~===~~~~~~~~~~~",
+    "~~~~~~~~===~~~~~~~~~~~~~~~~~~~~~~~~~===~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 24,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Chantry doors",
+     "to": [
+      "hall",
+      14,
+      34
+     ],
+     "if": "quest:girl",
+     "say": "They would let you in. They let anybody in. Find out first what you are looking for."
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 8,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 40,
+     "y": 8,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 18,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 41,
+     "y": 18,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 31,
+     "p": "boat"
+    },
+    {
+     "k": "prop",
+     "x": 34,
+     "y": 31,
+     "p": "boat"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 26,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 26,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 34,
+     "y": 25,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 26,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 26,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 26,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 18,
+     "p": "well"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 12,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 27,
+     "y": 12,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 28,
+     "y": 14,
+     "p": "sign",
+     "look": "THE CHANTRY. ALL WELCOME. SOUP. In smaller letters: no questions asked. Somebody has underlined *asked*."
+    },
+    {
+     "k": "exit",
+     "x": 47,
+     "y": 24,
+     "w": 1,
+     "h": 2,
+     "n": "Behind the nets",
+     "to": [
+      "base",
+      31,
+      40
+     ],
+     "if": "tunnel",
+     "say": "Nets, and tar, and a wall. The boat is dry, and the floor is wet."
+    },
+    {
+     "k": "prop",
+     "x": 45,
+     "y": 27,
+     "p": "boat"
+    },
+    {
+     "k": "npc",
+     "x": 20,
+     "y": 20,
+     "id": "dibble"
+    },
+    {
+     "k": "npc",
+     "x": 27,
+     "y": 22,
+     "id": "mab"
+    },
+    {
+     "k": "npc",
+     "x": 30,
+     "y": 18,
+     "id": "corwen"
+    },
+    {
+     "k": "npc",
+     "x": 16,
+     "y": 24,
+     "id": "tamsin"
+    }
+   ]
+  },
+  "hall": {
+   "name": "The Chantry",
+   "mood": "indoors",
+   "rows": [
+    "##############################",
+    "##############################",
+    "##############################",
+    "###########........###########",
+    "##########..........##########",
+    "#########............#########",
+    "#########............#########",
+    "########..............########",
+    "########..............########",
+    "########..............########",
+    "########..............########",
+    "########..............########",
+    "#########............#########",
+    "###........................###",
+    "###.................#......###",
+    "###.................#......###",
+    "###......#..........#......###",
+    "#####..###..........###..#####",
+    "###======#..........#......###",
+    "###======#..........#......###",
+    "###======#..........#......###",
+    "###======..................###",
+    "###======..................###",
+    "###======#..........#......###",
+    "###======#..........#......###",
+    "###======#..........#......###",
+    "###======#..........#......###",
+    "###======#..........#......###",
+    "####..########..#######..#####",
+    "###========================###",
+    "###========================###",
+    "###========================###",
+    "###========================###",
+    "###========================###",
+    "###========================###",
+    "###========================###",
+    "###========================###",
+    "##############==##############",
+    "##############################",
+    "##############################",
+    "##############################"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 14,
+     "y": 37,
+     "w": 2,
+     "h": 1,
+     "n": "Out to the quay",
+     "to": [
+      "quay",
+      24,
+      14
+     ]
+    },
+    {
+     "k": "door",
+     "x": 14,
+     "y": 28,
+     "n": "Reinforced doors",
+     "w": 2
+    },
+    {
+     "k": "door",
+     "x": 9,
+     "y": 14,
+     "n": "Stair door",
+     "h": 2,
+     "lock": 13,
+     "key": "chantrykey"
+    },
+    {
+     "k": "door",
+     "x": 5,
+     "y": 17,
+     "n": "Panel",
+     "w": 2,
+     "secret": 13
+    },
+    {
+     "k": "door",
+     "x": 9,
+     "y": 21,
+     "n": "Rothius's door",
+     "h": 2
+    },
+    {
+     "k": "door",
+     "x": 4,
+     "y": 28,
+     "n": "Door",
+     "w": 2
+    },
+    {
+     "k": "door",
+     "x": 20,
+     "y": 21,
+     "n": "Kitchen door",
+     "h": 2
+    },
+    {
+     "k": "door",
+     "x": 23,
+     "y": 28,
+     "n": "Door",
+     "w": 2
+    },
+    {
+     "k": "door",
+     "x": 23,
+     "y": 17,
+     "n": "Robing room",
+     "w": 2,
+     "lock": 14,
+     "key": "chantrykey"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 13,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 3,
+     "y": 13,
+     "w": 2,
+     "h": 1,
+     "n": "Down",
+     "to": [
+      "base",
+      7,
+      15
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 13,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 25,
+     "y": 13,
+     "w": 2,
+     "h": 1,
+     "n": "Down",
+     "to": [
+      "base",
+      28,
+      16
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 5,
+     "p": "altar",
+     "look": "The altar is on wheels."
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 6,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 6,
+     "p": "candles"
+    },
+    {
+     "k": "npc",
+     "x": 15,
+     "y": 8,
+     "id": "rothius"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 12,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 12,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 16,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 16,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 20,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 20,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 24,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 24,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 20,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 24,
+     "p": "hearth"
+    },
+    {
+     "k": "chest",
+     "x": 8,
+     "y": 27,
+     "n": "Rothius's chest",
+     "items": [
+      "potion"
+     ],
+     "gold": 70,
+     "lock": 12
+    },
+    {
+     "k": "npc",
+     "x": 24,
+     "y": 21,
+     "id": "kelpis"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 24,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 24,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 19,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 27,
+     "p": "barrel"
+    },
+    {
+     "k": "chest",
+     "x": 21,
+     "y": 13,
+     "n": "Robes",
+     "items": [
+      "robes"
+     ],
+     "gold": 0
+    },
+    {
+     "k": "npc",
+     "x": 8,
+     "y": 32,
+     "id": "fenn"
+    },
+    {
+     "k": "npc",
+     "x": 19,
+     "y": 33,
+     "id": "drinker"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 33,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 31,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 33,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 31,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 33,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 32,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 29,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 29,
+     "p": "barrel"
+    }
+   ]
+  },
+  "base": {
+   "name": "Under the Chantry",
+   "mood": "crypt",
+   "rows": [
+    "##########################################",
+    "##########################################",
+    "#################.########################",
+    "##############.......#####################",
+    "#############.........####################",
+    "############...........###################",
+    "###########.............##################",
+    "###########.............##################",
+    "###########.............##################",
+    "##########...............#################",
+    "###########.............##################",
+    "###########.............##################",
+    "###########.............##################",
+    "############...........###################",
+    "###.......###.........###.......##########",
+    "###.......#.............#.......##########",
+    "###.............................##########",
+    "###.............................##########",
+    "#####..####.............##################",
+    "###.......#.............#.......##########",
+    "###.......#.............#.......##########",
+    "###.......#.....................##########",
+    "###.......#.....................##########",
+    "###.......#.............#.......##########",
+    "###.......#.............#.......##########",
+    "###.......#.............###..#############",
+    "###########.............#.........########",
+    "###########.............#.........########",
+    "###########.............#.........########",
+    "###########.............#.........########",
+    "###########.............#.........########",
+    "###########.............#.........########",
+    "#########################.........########",
+    "#########################.........########",
+    "###########============##.........########",
+    "###########============##.........########",
+    "###########============...........########",
+    "###########============...........########",
+    "###########============##.........########",
+    "###########============###################",
+    "###########============-------------######",
+    "###########============-------------######",
+    "###########============###################",
+    "##########################################",
+    "##########################################",
+    "##########################################",
+    "##########################################",
+    "##########################################"
+   ],
+   "things": [
+    {
+     "k": "door",
+     "x": 5,
+     "y": 18,
+     "n": "Panel",
+     "w": 2,
+     "secret": 12,
+     "known": "poxknown"
+    },
+    {
+     "k": "door",
+     "x": 10,
+     "y": 16,
+     "n": "Door",
+     "h": 2
+    },
+    {
+     "k": "door",
+     "x": 24,
+     "y": 16,
+     "n": "Door",
+     "h": 2
+    },
+    {
+     "k": "door",
+     "x": 24,
+     "y": 21,
+     "n": "Armoury",
+     "h": 2,
+     "lock": 13,
+     "key": "chantrykey"
+    },
+    {
+     "k": "door",
+     "x": 27,
+     "y": 25,
+     "n": "Barracks",
+     "w": 2
+    },
+    {
+     "k": "door",
+     "x": 24,
+     "y": 36,
+     "h": 2,
+     "n": "Edric's door"
+    },
+    {
+     "k": "door",
+     "x": 23,
+     "y": 40,
+     "h": 2,
+     "n": "Tunnel door"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 14,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 3,
+     "y": 14,
+     "w": 2,
+     "h": 1,
+     "n": "Up to the chantry",
+     "to": [
+      "hall",
+      7,
+      15
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 30,
+     "y": 14,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 30,
+     "y": 14,
+     "w": 2,
+     "h": 1,
+     "n": "Up to the robing room",
+     "to": [
+      "hall",
+      22,
+      15
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 17,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 3,
+     "y": 17,
+     "w": 2,
+     "h": 1,
+     "n": "Iron grating",
+     "to": [
+      "deep",
+      10,
+      20
+     ],
+     "if": "item:ironkey",
+     "say": "A grating over newer steps, with a lock as big as your hand. The air coming up is *warm*."
+    },
+    {
+     "k": "exit",
+     "x": 35,
+     "y": 40,
+     "w": 1,
+     "h": 2,
+     "n": "Tunnel to the quay",
+     "to": [
+      "quay",
+      45,
+      25
+     ]
+    },
+    {
+     "k": "zone",
+     "x": 29,
+     "y": 40,
+     "w": 2,
+     "h": 2,
+     "once": true,
+     "do": "set:tunnel"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 6,
+     "p": "tomb",
+     "look": "Bones, sorted by size. Somebody was very patient, or very bored."
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 6,
+     "p": "tomb",
+     "look": "Bones, sorted by size. Somebody was very patient, or very bored."
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 10,
+     "p": "tomb",
+     "look": "Bones, sorted by size. Somebody was very patient, or very bored."
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 5,
+     "p": "crate",
+     "look": "Brandy. Lace. Brandy. A crate with air holes in it."
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 5,
+     "p": "crate",
+     "look": "Brandy. Lace. Brandy. A crate with air holes in it."
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 9,
+     "p": "crate",
+     "look": "Brandy. Lace. Brandy. A crate with air holes in it."
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 11,
+     "p": "crate",
+     "look": "Brandy. Lace. Brandy. A crate with air holes in it."
+    },
+    {
+     "k": "chest",
+     "x": 17,
+     "y": 4,
+     "n": "Behind the skulls",
+     "items": [
+      "opal*3"
+     ],
+     "gold": 0
+    },
+    {
+     "k": "chest",
+     "x": 21,
+     "y": 11,
+     "n": "Goods",
+     "items": [
+      "potion2",
+      "scrollweb"
+     ],
+     "gold": 60
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 18,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 22,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 26,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 30,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 18,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 22,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 26,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 30,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 18,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 22,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 26,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 30,
+     "p": "pillar"
+    },
+    {
+     "k": "mon",
+     "x": 15,
+     "y": 24,
+     "m": "spider",
+     "group": "spiders"
+    },
+    {
+     "k": "mon",
+     "x": 19,
+     "y": 20,
+     "m": "spider",
+     "group": "spiders"
+    },
+    {
+     "k": "mon",
+     "x": 20,
+     "y": 28,
+     "m": "spider",
+     "group": "spiders"
+    },
+    {
+     "k": "zone",
+     "x": 11,
+     "y": 19,
+     "w": 13,
+     "h": 2,
+     "once": true,
+     "say": "It is very dark between the pillars. There are webs up there as thick as rope, and they are well looked after."
+    },
+    {
+     "k": "npc",
+     "x": 6,
+     "y": 22,
+     "id": "poxtil"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 19,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 24,
+     "p": "table",
+     "n": "Ledger",
+     "look": "Names, dates, and the boats that brought them. \"Passage paid, in good faith, by E. the Red.\" In another column, in red: \"Fed.\" There are nineteen.",
+     "do": "give:ledger,xp:100"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 24,
+     "p": "bookshelf"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 20,
+     "p": "candles"
+    },
+    {
+     "k": "chest",
+     "x": 30,
+     "y": 20,
+     "n": "Arms rack",
+     "items": [
+      "greatsword",
+      "longbow",
+      "breastplate",
+      "shield"
+     ],
+     "gold": 0
+    },
+    {
+     "k": "chest",
+     "x": 30,
+     "y": 23,
+     "n": "Small arms",
+     "items": [
+      "rapier",
+      "potion"
+     ],
+     "gold": 25
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 19,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 22,
+     "p": "barrel"
+    },
+    {
+     "k": "npc",
+     "x": 27,
+     "y": 31,
+     "id": "s1"
+    },
+    {
+     "k": "npc",
+     "x": 31,
+     "y": 30,
+     "id": "s2"
+    },
+    {
+     "k": "npc",
+     "x": 31,
+     "y": 35,
+     "id": "s3"
+    },
+    {
+     "k": "npc",
+     "x": 27,
+     "y": 35,
+     "id": "c1"
+    },
+    {
+     "k": "npc",
+     "x": 29,
+     "y": 37,
+     "id": "c2"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 27,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 31,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 35,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 30,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 34,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 29,
+     "y": 32,
+     "p": "roundtable"
+    },
+    {
+     "k": "zone",
+     "x": 26,
+     "y": 27,
+     "w": 6,
+     "h": 2,
+     "once": true,
+     "talk": "crew",
+     "if": "!crewdone"
+    },
+    {
+     "k": "npc",
+     "x": 16,
+     "y": 38,
+     "id": "edric"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 38,
+     "p": "rug"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 36,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 41,
+     "p": "table",
+     "look": "A chess set, with jewels for eyes. He is playing both sides, and losing."
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 41,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 35,
+     "p": "candles"
+    },
+    {
+     "k": "chest",
+     "x": 11,
+     "y": 41,
+     "n": "Under the cushions",
+     "items": [
+      "brooch*2",
+      "potion2"
+     ],
+     "gold": 120,
+     "lock": 14
+    }
+   ]
+  },
+  "deep": {
+   "name": "The warm place",
+   "mood": "crypt",
+   "rows": [
+    "####################################",
+    "####################################",
+    "####################################",
+    "###.........########################",
+    "###.........#########.##############",
+    "###.........######.......###########",
+    "###.........#####.........##########",
+    "###.........####...........#########",
+    "###.........................########",
+    "###.........................########",
+    "###.........###.............########",
+    "###.........###.............########",
+    "########..####...............#######",
+    "########..#####.............########",
+    "########..#####.............########",
+    "#####.......................########",
+    "#####.......................########",
+    "#####......................#########",
+    "#####.....................##########",
+    "#####..........###.......###########",
+    "#####..........######.##############",
+    "#####..........#####################",
+    "#####..........#####################",
+    "#####..........#####################",
+    "####################################",
+    "####################################",
+    "####################################",
+    "####################################",
+    "####################################",
+    "####################################",
+    "####################################",
+    "####################################"
+   ],
+   "things": [
+    {
+     "k": "door",
+     "x": 12,
+     "y": 8,
+     "h": 2,
+     "n": "Black door"
+    },
+    {
+     "k": "door",
+     "x": 8,
+     "y": 13,
+     "w": 2,
+     "n": "Door"
+    },
+    {
+     "k": "door",
+     "x": 15,
+     "y": 17,
+     "h": 2,
+     "n": "Ceremony door"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 23,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 5,
+     "y": 23,
+     "w": 2,
+     "h": 1,
+     "n": "Up",
+     "to": [
+      "base",
+      7,
+      16
+     ]
+    },
+    {
+     "k": "npc",
+     "x": 13,
+     "y": 21,
+     "id": "sheddra"
+    },
+    {
+     "k": "mon",
+     "x": 11,
+     "y": 17,
+     "m": "cultist",
+     "group": "keepers"
+    },
+    {
+     "k": "mon",
+     "x": 7,
+     "y": 18,
+     "m": "cultist",
+     "group": "keepers"
+    },
+    {
+     "k": "mon",
+     "x": 12,
+     "y": 19,
+     "m": "thug",
+     "group": "keepers",
+     "n": "Keeper"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 16,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 16,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 23,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 4,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 3,
+     "p": "effigy",
+     "look": "A god doing something to another god. The sculptor enjoyed it too much."
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 5,
+     "p": "effigy",
+     "look": "A god doing something to another god. The sculptor enjoyed it too much."
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 9,
+     "p": "effigy",
+     "look": "A god doing something to another god. The sculptor enjoyed it too much."
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 3,
+     "p": "bookshelf"
+    },
+    {
+     "k": "chest",
+     "x": 4,
+     "y": 11,
+     "n": "Orind's strongbox",
+     "items": [
+      "orindring",
+      "scrollfireball"
+     ],
+     "gold": 220,
+     "trap": {
+      "dc": 14,
+      "save": "con",
+      "dmg": "2d8",
+      "dt": "poison"
+     }
+    },
+    {
+     "k": "npc",
+     "x": 22,
+     "y": 7,
+     "id": "orind",
+     "group": "orind"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 11,
+     "p": "well",
+     "look": "It is not a well. It goes down a long way, and there is a light at the bottom of it."
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 7,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 7,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 15,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 15,
+     "p": "candles"
+    },
+    {
+     "k": "mon",
+     "x": 18,
+     "y": 9,
+     "m": "hellhound",
+     "group": "hounds",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 25,
+     "y": 9,
+     "m": "hellhound",
+     "group": "hounds",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 17,
+     "y": 13,
+     "m": "cultist",
+     "group": "guard",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 25,
+     "y": 13,
+     "m": "cultist",
+     "group": "guard",
+     "hidden": true
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 16,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 17,
+     "p": "bones"
+    },
+    {
+     "k": "zone",
+     "x": 17,
+     "y": 15,
+     "w": 9,
+     "h": 3,
+     "once": true,
+     "talk": "orind",
+     "if": "!orinddone"
+    },
+    {
+     "k": "zone",
+     "x": 14,
+     "y": 8,
+     "w": 2,
+     "h": 2,
+     "once": true,
+     "talk": "orind",
+     "if": "!orinddone"
+    }
+   ]
+  }
+ },
+ "people": {
+  "dibble": {
+   "name": "Osric Dibble",
+   "talk": "dibble",
+   "shop": [
+    "potion",
+    "potion2",
+    "antitoxin",
+    "tools",
+    "shield",
+    "breastplate",
+    "chainmail",
+    "longsword",
+    "greatsword",
+    "warhammer",
+    "longbow",
+    "studded",
+    "scrollweb",
+    "cloakprotection"
+   ],
+   "look": {
+    "stout": 1,
+    "hair": "#9a9088",
+    "beard": 1,
+    "cloth": "#7a2a3f",
+    "cloak": "#3a2a30"
+   }
+  },
+  "rothius": {
+   "name": "Rothius",
+   "talk": "rothius",
+   "mon": "cultfanatic",
+   "look": {
+    "hair": "#9a9088",
+    "hairstyle": "bald",
+    "beard": 1,
+    "cloth": "#c9bd97",
+    "cloth2": "#4a5a6a"
+   },
+   "dies": "set:rothdone,give:chantrykey"
+  },
+  "kelpis": {
+   "name": "Kelpis",
+   "talk": "kelpis",
+   "mon": "sergeant",
+   "look": {
+    "hair": "#1f1a17",
+    "cloth": "#4a5a3a",
+    "gear": "shortsword"
+   },
+   "dies": "set:kelpisdone,give:chantrykey"
+  },
+  "fenn": {
+   "name": "Old Fenn",
+   "talk": "fenn",
+   "look": {
+    "hair": "#d9d3c8",
+    "beard": 1,
+    "cloth": "#6b5a3a"
+   }
+  },
+  "drinker": {
+   "name": "A woman with a bowl",
+   "talk": "drinker",
+   "look": {
+    "female": 1,
+    "hair": "#6b4a30",
+    "hairstyle": "long",
+    "cloth": "#5a5346"
+   }
+  },
+  "poxtil": {
+   "name": "Poxtil",
+   "talk": "poxtil",
+   "mon": "cultfanatic",
+   "look": {
+    "hood": 1,
+    "cloth": "#3a1f26"
+   },
+   "dies": "set:poxdone,give:ironkey"
+  },
+  "edric": {
+   "name": "Edric the Red",
+   "talk": "edric",
+   "mon": "edric",
+   "look": {
+    "hair": "#a3262a",
+    "beard": 1,
+    "cloth": "#7a2a26",
+    "cloak": "#2a2320",
+    "gear": "shortsword"
+   },
+   "dies": "set:edricdone,give:edricblade"
+  },
+  "s1": {
+   "name": "Smuggler",
+   "talk": "crew",
+   "mon": "bandit",
+   "look": {
+    "hair": "#4a3424",
+    "cloth": "#39566b"
+   }
+  },
+  "s2": {
+   "name": "Smuggler",
+   "talk": "crew",
+   "mon": "bandit",
+   "look": {
+    "hair": "#4a3424",
+    "cloth": "#6b5a3a"
+   }
+  },
+  "s3": {
+   "name": "Smuggler",
+   "talk": "crew",
+   "mon": "thug",
+   "look": {
+    "hair": "#4a3424",
+    "cloth": "#4a5a3a"
+   }
+  },
+  "c1": {
+   "name": "Acolyte",
+   "talk": "crew",
+   "mon": "cultist",
+   "look": {
+    "hair": "#4a3424",
+    "cloth": "#3a1f26",
+    "hood": 1
+   }
+  },
+  "c2": {
+   "name": "Acolyte",
+   "talk": "crew",
+   "mon": "cultist",
+   "look": {
+    "hair": "#4a3424",
+    "cloth": "#3a1f26",
+    "hood": 1
+   }
+  },
+  "sheddra": {
+   "name": "Sheddra Dibble",
+   "talk": "sheddra",
+   "look": {
+    "female": 1,
+    "hair": "#3a2a20",
+    "hairstyle": "bun",
+    "cloth": "#7a2a3f"
+   }
+  },
+  "orind": {
+   "name": "Orind",
+   "talk": "orind",
+   "mon": "orind",
+   "look": {
+    "hair": "#1f1a17",
+    "hairstyle": "bald",
+    "cloth": "#4a1418",
+    "cloak": "#1f1418"
+   },
+   "dies": "set:orinddead,xp:200"
+  },
+  "mab": {
+   "name": "Mab Tully",
+   "companion": true,
+   "cls": "fighter",
+   "race": "human",
+   "talk": "mab",
+   "bio": "Used to row for Edric the Red.",
+   "look": {
+    "female": 1,
+    "hair": "#a5522a",
+    "hairstyle": "short",
+    "cloth": "#39566b"
+   },
+   "skills": [
+    "athletics",
+    "intimidation"
+   ]
+  },
+  "corwen": {
+   "name": "Corwen Ash",
+   "companion": true,
+   "cls": "wizard",
+   "race": "highelf",
+   "talk": "corwen",
+   "bio": "Assessor of customs, unofficially.",
+   "look": {
+    "hair": "#d9d3c8",
+    "hairstyle": "long",
+    "cloth": "#4a2f5e"
+   },
+   "skills": [
+    "arcana",
+    "investigation"
+   ]
+  },
+  "tamsin": {
+   "name": "Sister Tamsin",
+   "companion": true,
+   "cls": "cleric",
+   "race": "hilldwarf",
+   "talk": "tamsin",
+   "bio": "Runs the other soup kitchen.",
+   "look": {
+    "female": 1,
+    "hair": "#6b4a30",
+    "hairstyle": "braids",
+    "cloth": "#c9bd97",
+    "cloth2": "#39566b"
+   },
+   "skills": [
+    "medicine",
+    "insight"
+   ]
+  }
+ },
+ "talks": {
+  "dibble": {
+   "open": [
+    {
+     "if": "sheddrafree,orinddead,edricturned",
+     "to": "quiet"
+    },
+    {
+     "if": "sheddrafree,orinddead",
+     "to": "loud"
+    },
+    {
+     "if": "sheddrafree",
+     "to": "some"
+    },
+    {
+     "if": "quest:girl",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Five hundred gold,\" says the merchant. \"That is the reward. I have said it so often that it has stopped sounding like money.\" His hands are shaking. \"She went to the Chantry, to ask why three of our deckhands had stopped coming to work. She *noticed*. I had not noticed. She told me so, at some length, and then she went.\"",
+     "say": [
+      {
+       "text": "\"What is the Chantry?\"",
+       "to": "what"
+      },
+      {
+       "text": "\"We will find her.\"",
+       "to": "go",
+       "do": "quest:girl=find"
+      }
+     ],
+     "who": "dibble"
+    },
+    "what": {
+     "text": "\"A charity. Soup, and a fire, and a priest who drinks. Everybody knows that smugglers use it. I have bought the brandy. I thought that was the *secret*.\"",
+     "say": [
+      {
+       "text": "\"We will find her.\"",
+       "to": "go",
+       "do": "quest:girl=find"
+      }
+     ],
+     "who": "dibble"
+    },
+    "go": {
+     "text": "\"My warehouse is open. Take what you need, at cost. I would give it to you, but I find I cannot stop *counting* things.\"",
+     "say": [
+      {
+       "text": "\"Show me.\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Keep counting.\""
+      }
+     ],
+     "who": "dibble"
+    },
+    "again": {
+     "text": "\"Any word?\"",
+     "say": [
+      {
+       "text": "\"What is in the warehouse?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Not yet.\""
+      }
+     ],
+     "who": "dibble"
+    },
+    "some": {
+     "text": "She is there, with his coat round her, and he is holding on to the sleeve of it. \"They are still down there,\" says Sheddra. \"You do know that. They will only dig another hole.\" Her father says nothing. He looks at you, and you can see him trying not to ask.",
+     "say": [
+      {
+       "text": "\"We will finish it.\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"You have her back. That is what we came for.\"",
+       "do": "end:away"
+      }
+     ],
+     "who": "dibble"
+    },
+    "quiet": {
+     "text": "The quay is full of smugglers, standing in a line, with their hats off. Sheddra Dibble has a ledger open and is asking each one of them for names. \"They are not under arrest,\" her father says, wonderingly. \"She is *hiring* them.\"",
+     "say": [
+      {
+       "text": "\"All nineteen names?\"",
+       "do": "end:quiet"
+      }
+     ],
+     "who": "dibble"
+    },
+    "loud": {
+     "text": "Smoke is coming up through the Chantry floor, and there is nobody left inside to put it out. \"I do not want to know how many,\" says Osric Dibble. \"I think I ought to, though. I think I ought to know.\"",
+     "say": [
+      {
+       "text": "Tell him.",
+       "do": "end:loud"
+      }
+     ],
+     "who": "dibble"
+    }
+   }
+  },
+  "fenn": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Best place in Tarrow,\" says the old man, and raises a cup at you, and at somebody behind you who is not there. \"Warm! Have you noticed? Warm *floors*. That is holiness, that is. My friend Pell went down to ask about it.\"",
+     "say": [
+      {
+       "text": "\"And what did Pell say?\"",
+       "to": "pell"
+      }
+     ],
+     "who": "fenn"
+    },
+    "pell": {
+     "text": "He thinks. You watch him lose it, and look for it, and give up. \"Warm floors,\" says Old Fenn.",
+     "say": [
+      {
+       "text": "\"Keep warm, Fenn.\"",
+       "do": "xp:25"
+      }
+     ],
+     "who": "fenn"
+    }
+   }
+  },
+  "drinker": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Do not stare at the kitchen,\" the woman says into her bowl. \"That is Kelpis. He has the keys. He is all right. It is the ones in robes who go down and come up *pleased*. They use the stair behind the priest's bed. There is a panel.\"",
+     "say": [
+      {
+       "text": "\"Thank you.\"",
+       "do": "xp:25"
+      }
+     ],
+     "who": "drinker"
+    }
+   }
+  },
+  "rothius": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "The priest is leaning on his altar, and it is rolling slowly away from him. \"Welcome, welcome,\" says Rothius. \"There is soup. There is a sermon, but I should have the soup.\"",
+     "say": [
+      {
+       "text": "\"Where is Sheddra Dibble?\"",
+       "to": "girl"
+      },
+      {
+       "text": "\"How much do they pay you?\"",
+       "to": "pay"
+      }
+     ],
+     "who": "rothius"
+    },
+    "pay": {
+     "text": "\"Seven gold a week. I used to do conjuring, at fairs.\" He finds his cup. \"I do not go downstairs. It was in the terms.\"",
+     "say": [
+      {
+       "text": "\"Where is Sheddra Dibble?\"",
+       "to": "girl"
+      }
+     ],
+     "who": "rothius"
+    },
+    "girl": {
+     "text": "He is suddenly much less drunk. \"I do not go downstairs,\" he says again. \"I thought it was brandy. For a month I thought it was *brandy*.\"",
+     "say": [
+      {
+       "text": "\"A hundred gold, and you can be on a boat tonight.\"",
+       "to": "sell",
+       "do": "gold:-100",
+       "if": "gold>=100"
+      },
+      {
+       "text": "\"You have known since then. Help us now.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 13,
+       "fail": "shout",
+       "to": "sell"
+      },
+      {
+       "text": "\"They will kill you too, when this goes wrong.\" (Intimidation)",
+       "skill": "intimidation",
+       "dc": 13,
+       "fail": "shout",
+       "to": "sell"
+      },
+      {
+       "text": "\"Enjoy the soup.\""
+      }
+     ],
+     "who": "rothius"
+    },
+    "shout": {
+     "text": "\"I think,\" says Rothius unhappily, \"that I am supposed to shout, now.\" And he does, a little.",
+     "say": [
+      {
+       "text": "Shut him up.",
+       "do": "fight:rothius"
+      }
+     ],
+     "who": "rothius"
+    },
+    "sell": {
+     "text": "He puts a key on the altar and holds on to it while it rolls. \"Two stairs. Behind my bed there is a panel. Downstairs, in the stair room, there is another, and Poxtil sleeps behind it with the *other* key. And there is a tunnel, from the boathouse on the quay. Edric thinks nobody knows.\" He swallows. \"Edric does not know what the grating is for. He really does not. Show him the ledger.\"",
+     "say": [
+      {
+       "text": "\"Get out of Tarrow, Rothius.\"",
+       "do": "set:rothdone,set:poxknown,set:tunnel,give:chantrykey,xp:150,remove:rothius"
+      }
+     ],
+     "who": "rothius"
+    }
+   }
+  },
+  "kelpis": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "A broad man is cutting onions as if they owed him money. \"Kitchen is private,\" says Kelpis. \"Soup is out there.\"",
+     "say": [
+      {
+       "text": "\"What is under the kitchen?\"",
+       "to": "under"
+      },
+      {
+       "text": "\"We are friends of Edric.\"",
+       "to": "edric"
+      },
+      {
+       "text": "\"Carry on.\""
+      }
+     ],
+     "who": "kelpis"
+    },
+    "under": {
+     "text": "\"Cellar,\" he says. The knife has stopped. \"Customs, are you?\"",
+     "say": [
+      {
+       "text": "\"No. We are looking for a girl, and eighteen others.\"",
+       "to": "count"
+      },
+      {
+       "text": "Draw.",
+       "do": "fight:kelpis"
+      }
+     ],
+     "who": "kelpis"
+    },
+    "edric": {
+     "text": "\"Edric does not have friends. He has a crew, and he has a beard.\" But he nearly smiles.",
+     "say": [
+      {
+       "text": "\"What is under the kitchen?\"",
+       "to": "under"
+      },
+      {
+       "text": "\"Carry on.\""
+      }
+     ],
+     "who": "kelpis"
+    },
+    "count": {
+     "text": "\"We land them. They go in to the priests, to be given work, up the coast.\" He looks at the onions. \"Nobody has written. I did think that. I did think somebody would have *written*.\" He takes a key off his belt and puts it down next to the salt. \"I am going out for some air. I will be a while.\"",
+     "say": [
+      {
+       "text": "Take the key.",
+       "do": "set:kelpisdone,give:chantrykey,xp:100,remove:kelpis"
+      }
+     ],
+     "who": "kelpis"
+    }
+   }
+  },
+  "poxtil": {
+   "open": [
+    {
+     "if": "poxdone",
+     "to": "after"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "A thin man looks up from a ledger. He has ink on his fingers and something else under his nails. \"New,\" he says. \"You are to knock. Are you delivering, or are you being delivered?\"",
+     "say": [
+      {
+       "text": "Pull up your hood. \"Orind wants the grating open. Give us the key.\"",
+       "to": "key",
+       "if": "item:robes"
+      },
+      {
+       "text": "\"Delivering.\" (Deception)",
+       "skill": "deception",
+       "dc": 15,
+       "fail": "fight",
+       "to": "key"
+      },
+      {
+       "text": "\"Nineteen people.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "poxtil"
+    },
+    "key": {
+     "text": "\"Before the bell? He is eager.\" He hands it over without looking, and goes back to his column. \"Tell him the merchant's girl has not eaten. They do like them to have *eaten*.\"",
+     "say": [
+      {
+       "text": "Take the key. Leave him to his sums.",
+       "do": "set:poxdone,give:ironkey,xp:150"
+      },
+      {
+       "text": "Take the key, and then draw.",
+       "do": "set:poxdone,give:ironkey,fight:poxtil"
+      }
+     ],
+     "who": "poxtil"
+    },
+    "fight": {
+     "text": "\"Twenty, tonight,\" says Poxtil, and blots the page.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "fight:poxtil"
+      }
+     ],
+     "who": "poxtil"
+    },
+    "after": {
+     "text": "\"*Knock*,\" says Poxtil, without looking up.",
+     "say": [
+      {
+       "text": "Leave him."
+      },
+      {
+       "text": "Draw.",
+       "do": "fight:poxtil"
+      }
+     ],
+     "who": "poxtil"
+    }
+   }
+  },
+  "crew": {
+   "open": [
+    {
+     "if": "crewdone",
+     "to": "after"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "Five of them, round a table. Three are playing cards. Two, in robes, are only watching. Everybody stops. \"You are not on the rota,\" says one of the smugglers.",
+     "say": [
+      {
+       "text": "Pull up your hood. \"Orind sent us for Edric.\"",
+       "to": "pass",
+       "if": "item:robes"
+      },
+      {
+       "text": "\"We need a word with Edric. Mab can tell you who we are.\"",
+       "to": "mab",
+       "if": "with:mab"
+      },
+      {
+       "text": "\"We are new.\" (Deception)",
+       "skill": "deception",
+       "dc": 15,
+       "fail": "fight",
+       "to": "pass"
+      },
+      {
+       "text": "\"Now you come to mention it, no.\"",
+       "to": "fight"
+      }
+     ]
+    },
+    "pass": {
+     "text": "\"Through there,\" says the smuggler. \"He is playing chess. Do not tell him he is winning, it upsets him.\" The two in robes go on watching.",
+     "say": [
+      {
+       "text": "Walk, do not run.",
+       "do": "set:crewdone,xp:150"
+      }
+     ]
+    },
+    "mab": {
+     "text": "\"Mab *Tully*,\" says the biggest one, and grins all over his face. \"He said you had drowned.\" He kicks out a chair for her. \"He is through there. He will be pleased. He will not say so.\"",
+     "say": [
+      {
+       "text": "\"Deal me in, later.\"",
+       "do": "set:crewdone,xp:150"
+      }
+     ]
+    },
+    "fight": {
+     "text": "The cards go up in the air. Nobody was winning anyway.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "set:crewdone,fight:s1,fight:s2,fight:s3,fight:c1,fight:c2"
+      }
+     ]
+    },
+    "after": {
+     "text": "\"Your deal,\" says somebody.",
+     "say": [
+      {
+       "text": "\"Not tonight.\""
+      }
+     ]
+    }
+   }
+  },
+  "edric": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "A big red man sits over a chessboard among far too many cushions. \"You came through my crew or past my crew,\" says Edric the Red. \"Either way I suppose you had better sit down. Do you play?\"",
+     "say": [
+      {
+       "text": "Put the ledger on the board. \"Read the red column.\"",
+       "to": "read",
+       "if": "item:ledger"
+      },
+      {
+       "text": "\"Your passengers are being fed to something.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 16,
+       "fail": "no",
+       "to": "read2"
+      },
+      {
+       "text": "\"Mab says that you look, and do not listen. So come and look.\"",
+       "to": "read2",
+       "if": "with:mab"
+      },
+      {
+       "text": "\"We are here for the girl.\" Draw.",
+       "to": "no"
+      }
+     ],
+     "who": "edric"
+    },
+    "read": {
+     "text": "He reads it once, quickly, like a man who checks a great many bills. Then he reads it again with his finger under each name. \"I carried her,\" he says. \"That one. She had a *cat*.\" He closes the book very gently. \"I took their fares.\"",
+     "say": [
+      {
+       "text": "\"What will you do?\"",
+       "to": "turn"
+      }
+     ],
+     "who": "edric"
+    },
+    "read2": {
+     "text": "\"Work, up the coast,\" he says. \"That is what I was told.\" He goes out. He is away for as long as it takes to walk to the iron grating, and put a hand on it, and smell what is coming up. When he comes back he is not red any more.",
+     "say": [
+      {
+       "text": "\"What will you do?\"",
+       "to": "turn"
+      }
+     ],
+     "who": "edric"
+    },
+    "turn": {
+     "text": "\"Take my people out. They did not know, and they are going to have to know it for ever.\" He unbuckles his sword and holds it out to you, hilt first. \"I would only do it badly. I should want to talk to him first.\"",
+     "say": [
+      {
+       "text": "Take the sword. \"Go to Dibble. Tell his clerk the names.\"",
+       "do": "set:edricturned,set:edricdone,set:crewdone,set:tunnel,give:edricblade,quest:girl=deep,xp:250,remove:s1,remove:s2,remove:s3,remove:edric"
+      }
+     ],
+     "who": "edric"
+    },
+    "no": {
+     "text": "\"I do not land stories, either,\" says Edric the Red, and turns over the board.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "fight:edric"
+      }
+     ],
+     "who": "edric"
+    }
+   }
+  },
+  "sheddra": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"If you are here to be sacrificed, there is a queue,\" says the young woman chained to the wall. Then she looks at you properly. \"Oh. You are here to *rescue* somebody. Good. I have been counting. He comes through that door, and there are two dogs, and they are not dogs.\"",
+     "say": [
+      {
+       "text": "\"Your father sent us. Can you walk?\"",
+       "to": "walk"
+      }
+     ],
+     "who": "sheddra"
+    },
+    "walk": {
+     "text": "\"I can *run*,\" she says. \"I have been looking at that stair for four days. Please stop him. There were others here. I have got all their names, I made them tell me. I am not going to have been the only one somebody came for.\"",
+     "say": [
+      {
+       "text": "Break the chain. \"Go. Straight up.\"",
+       "do": "set:sheddrafree,quest:girl=end,xp:200,remove:sheddra"
+      }
+     ],
+     "who": "sheddra"
+    }
+   }
+  },
+  "orind": {
+   "open": [
+    {
+     "if": "!orinddone",
+     "to": "hello"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The man at the edge of the pit is dressed like a prince, and is scratching something behind the ears. It is the size of a calf, and there is a light on inside it. \"I did wonder who was walking about,\" says Orind. \"Do come nearer. They are shy, before supper.\"",
+     "say": [
+      {
+       "text": "\"Edric has gone, and his whole crew with him.\"",
+       "to": "alone",
+       "if": "edricturned"
+      },
+      {
+       "text": "\"What is at the bottom of that?\"",
+       "to": "pit"
+      },
+      {
+       "text": "\"Nineteen people.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "orind"
+    },
+    "pit": {
+     "text": "\"Patience,\" says Orind. \"That is its name. It has been waiting so much longer than you have.\" He smiles. \"It does not grant wishes, you know. I was *so* disappointed. And then I found I liked the feeding.\"",
+     "say": [
+      {
+       "text": "\"Edric has gone, and his whole crew with him.\"",
+       "to": "alone",
+       "if": "edricturned"
+      },
+      {
+       "text": "\"That is enough.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "orind"
+    },
+    "alone": {
+     "text": "He stops scratching. \"He read it,\" says Orind. \"I told Poxtil not to write it *down*.\" Behind him, two hooded figures look at each other, and then at the stairs, and then they simply go. \"It makes no difference,\" says Orind, a little too loudly.",
+     "say": [
+      {
+       "text": "\"It makes two.\"",
+       "do": "set:orinddone,xp:150,fight:orind,spawn:hounds"
+      }
+     ],
+     "who": "orind"
+    },
+    "fight": {
+     "text": "\"Supper,\" says Orind tenderly, and lets go of both collars.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "set:orinddone,fight:orind,spawn:hounds,spawn:guard"
+      }
+     ],
+     "who": "orind"
+    }
+   }
+  },
+  "mab": {
+   "open": [
+    {
+     "if": "with:mab",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"I rowed for Edric the Red six years,\" says the woman mending an oar. \"Brandy, lace, the odd bishop. Then he started carrying people who never came back down the gangplank. I asked about it, once. That is why I am on the quay, mending an oar.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:mab"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "mab"
+    },
+    "join": {
+     "text": "\"Edric is a thief. He is not the other thing. I would like to know that he knows that.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "mab"
+    },
+    "along": {
+     "text": "\"Show him what it is. Do not just tell him. He does not listen, he *looks*.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "mab"
+    }
+   }
+  },
+  "corwen": {
+   "open": [
+    {
+     "if": "with:corwen",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"I am from the customs,\" says the elf, and watches you to see whether you laugh. \"Something under that building is being *heated*. They have not bought coal since March. I notice coal.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:corwen"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "corwen"
+    },
+    "join": {
+     "text": "\"I shall put you all down as equipment.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "corwen"
+    },
+    "along": {
+     "text": "\"Nineteen arrivals. No departures. I do like a column to balance.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "corwen"
+    }
+   }
+  },
+  "tamsin": {
+   "open": [
+    {
+     "if": "with:tamsin",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"I give out soup at the east gate,\" says the dwarf. \"Forty bowls. It was sixty in the spring. They told me people had gone to the Chantry because the soup was better. I have *tasted* that soup.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:tamsin"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "tamsin"
+    },
+    "join": {
+     "text": "\"Good. I have names. I want to read them to somebody.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "tamsin"
+    },
+    "along": {
+     "text": "\"Twenty bowls short. You do not forget who is not there.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "tamsin"
+    }
+   }
+  }
+ },
+ "quests": {
+  "girl": {
+   "name": "Nineteen passengers",
+   "stages": {
+    "find": "Sheddra Dibble went to the Chantry on Tarrow Quay and did not come back. Get below it. The priest and the cook may have keys.",
+    "deep": "Edric the Red has taken his crew out. Under the iron grating is whatever they were all being fed to, and Sheddra.",
+    "end": "Sheddra is free, and on her way to her father. Orind is still at the edge of the pit."
+   }
+  }
+ },
+ "items": {
+  "chantrykey": {
+   "name": "Chantry key",
+   "type": "misc",
+   "value": 0,
+   "desc": "It smells of onions, or of wine."
+  },
+  "ironkey": {
+   "name": "Iron key",
+   "type": "misc",
+   "value": 0,
+   "desc": "It is as long as your hand, and warm."
+  },
+  "robes": {
+   "name": "Acolyte's robes",
+   "type": "misc",
+   "value": 0,
+   "desc": "Enough of them for everybody. They have been washed, and washed again."
+  },
+  "ledger": {
+   "name": "Poxtil's ledger",
+   "type": "misc",
+   "value": 0,
+   "desc": "Nineteen names, and a red column."
+  },
+  "opal": {
+   "name": "Opal",
+   "type": "misc",
+   "value": 200,
+   "desc": "It was in a skull."
+  },
+  "brooch": {
+   "name": "Jewelled brooch",
+   "type": "misc",
+   "value": 125,
+   "desc": "Undeclared."
+  },
+  "edricblade": {
+   "base": "shortsword",
+   "name": "Edric's blade",
+   "bonus": 2,
+   "value": 900,
+   "desc": "+2 to attack and damage. There is a ship on the hilt."
+  },
+  "orindring": {
+   "base": "ringprotection",
+   "name": "Orind's ring"
+  }
+ },
+ "monsters": {
+  "sergeant": {
+   "base": "thug",
+   "name": "Kelpis",
+   "hp": "5d8+10",
+   "ac": 13
+  },
+  "edric": {
+   "base": "thug",
+   "name": "Edric the Red",
+   "hp": "9d8+18",
+   "ac": 15,
+   "cr": 3,
+   "xp": 700,
+   "multi": 2,
+   "pack": 0,
+   "gear": "shortsword",
+   "shield": 1,
+   "atks": [
+    {
+     "n": "Edric's blade",
+     "hit": 7,
+     "dmg": "1d6+5",
+     "dt": "piercing"
+    }
+   ]
+  },
+  "orind": {
+   "base": "cultfanatic",
+   "name": "Orind",
+   "hp": "9d8+9",
+   "ac": 14,
+   "cr": 4,
+   "xp": 1100,
+   "multi": 1,
+   "hood": 0,
+   "spells": {
+    "holdperson": 2
+   },
+   "atks": [
+    {
+     "n": "Ritual knife",
+     "hit": 5,
+     "dmg": "2d4+3",
+     "dt": "piercing"
+    },
+    {
+     "n": "Magic missile",
+     "hit": 9,
+     "dmg": "3d4+3",
+     "dt": "force",
+     "range": 60
+    }
+   ]
+  },
+  "hellhound": {
+   "base": "wolf",
+   "name": "Hell hound",
+   "kind": "fiend",
+   "ac": 15,
+   "hp": "5d8+10",
+   "cr": 2,
+   "xp": 450,
+   "size": 1.35,
+   "tint": {
+    "cloth": "#2a1414",
+    "scale": 1.3
+   },
+   "immune": [
+    "fire"
+   ],
+   "atks": [
+    {
+     "n": "Bite",
+     "hit": 5,
+     "dmg": "1d8+3",
+     "dt": "piercing",
+     "extra": "1d6",
+     "edt": "fire"
+    },
+    {
+     "n": "Fire breath",
+     "hit": 5,
+     "dmg": "3d6",
+     "dt": "fire",
+     "range": 15,
+     "recharge": 5
+    }
+   ]
+  }
+ },
+ "endings": {
+  "quiet": {
+   "title": "The names, read out",
+   "text": "They read them on the quay, all nineteen, and it takes longer than you would think. Edric the Red stands at the back and is the last to put his hat on. The pit is filled with the Chantry itself, stone by stone. Sister Tamsin has a proper kitchen now, with a clerk, a great deal of brandy nobody will explain, and sixty bowls."
+  },
+  "loud": {
+   "title": "Down to the water",
+   "text": "It is finished, and it is thorough. The Chantry burns until morning, and the floor is the last thing to cool. Some of the men under it had been told that they were landing people to find work, and nobody can now ask them what they thought. Sheddra Dibble puts all the names on one stone. She has argued with her father about it, and she was right."
+  },
+  "away": {
+   "title": "Somebody came for her",
+   "text": "Osric Dibble pays you in full, and sends his daughter to an aunt, inland. She writes to you every week. They are short letters. They are mostly a list of names. In the autumn a charity opens in the next town up the coast. It gives soup to anybody. They say that it has the most wonderful warm floors."
+  }
+ }
+}

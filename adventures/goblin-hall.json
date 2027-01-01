@@ -1,0 +1,1894 @@
+{
+ "format": 1,
+ "id": "goblin-hall",
+ "title": "The Hall of the Goblin Lord",
+ "author": "Adapted for BG Minus 1",
+ "licence": "CC-BY-SA-3.0",
+ "credit": "From \"The Hall of the Goblin Lord\" by Iain Jones, One Page Dungeon Contest 2011, CC BY-SA 3.0 US. Changed for this game, and shared under the same licence: creativecommons.org/licenses/by-sa/3.0",
+ "level": 3,
+ "blurb": "Goblins in the old temple have taken a pig farmer's daughter. That is the easy part. Nobody has told the goblins what is going on downstairs.",
+ "intro": [
+  "Harrod Pike owns two hundred pigs and one daughter, and would trade you the first for the second without stopping to count.",
+  "The goblins took her three nights ago, up to the ruined temple in the lone hill. They asked for a ransom. They spelled it wrong, but they meant it."
+ ],
+ "start": {
+  "area": "hill",
+  "x": 9,
+  "y": 20
+ },
+ "areas": {
+  "hill": {
+   "name": "The lone hill",
+   "mood": "dusk",
+   "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TT,,,,,,,,,RRRRRRRRRRRRRRRRRR,,,,,TT",
+    "TT,,,,,,,,,RRRRRRRRRRRRRRRRRR,,,,,TT",
+    "TT,,,,,,,,,RRRRRRRRRRRRRRRRRR,,,,,TT",
+    "TT,,,T,,,,,RRRRRRRRRRRRRRRRRR,,,,,TT",
+    "TT,,,,,,,,,RRRRRRRR..RRRRRRRR,,,,,TT",
+    "TT,,,,,,,,,RRRRRRRR..RRRRRRRR,,,,,TT",
+    "TT,,,,,,,,,RRRRRRR....RRRRRRR,,T,,TT",
+    "TT,,,,,,,,,,,,RRRR....RRRR,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,....,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,T,,,,,,,,,,,,,,::,,,,T,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,::,,,,,,,,,T,,,TT",
+    "TT,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,T,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,::,,,,,,,T,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,T,,,,,::,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,TT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+   ],
+   "things": [
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 10,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 10,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 8,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 8,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 20,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 19,
+     "p": "bed"
+    },
+    {
+     "k": "npc",
+     "x": 7,
+     "y": 18,
+     "id": "harrod"
+    },
+    {
+     "k": "npc",
+     "x": 5,
+     "y": 22,
+     "id": "nessa"
+    },
+    {
+     "k": "npc",
+     "x": 10,
+     "y": 21,
+     "id": "fenwick"
+    },
+    {
+     "k": "npc",
+     "x": 9,
+     "y": 17,
+     "id": "ruth"
+    },
+    {
+     "k": "exit",
+     "x": 19,
+     "y": 6,
+     "w": 2,
+     "h": 1,
+     "n": "The temple in the hill",
+     "to": [
+      "up",
+      22,
+      50
+     ],
+     "if": "quest:girl",
+     "say": "Two goblins are supposed to be on guard here. They are asleep. The man by the fire is waving at you to come back."
+    },
+    {
+     "k": "mon",
+     "x": 18,
+     "y": 11,
+     "m": "goblin",
+     "group": "watch"
+    },
+    {
+     "k": "mon",
+     "x": 21,
+     "y": 11,
+     "m": "goblin",
+     "group": "watch"
+    }
+   ]
+  },
+  "up": {
+   "name": "The goblin hall",
+   "mood": "crypt",
+   "rows": [
+    "##################################################",
+    "##################################################",
+    "##################################################",
+    "##################################################",
+    "##################################################",
+    "##################################################",
+    "##################################################",
+    "##################################################",
+    "###############................###################",
+    "###############................###################",
+    "###############................###################",
+    "###############................###################",
+    "###############................###################",
+    "###############................###################",
+    "###############................###################",
+    "###############................###################",
+    "###############................###################",
+    "###############................###################",
+    "###############................###################",
+    "###############................###################",
+    "#####################....#########################",
+    "#####################....#########################",
+    "###############................###################",
+    "###############................###################",
+    "######.......##................##........##..#####",
+    "######.......##................##........##..#####",
+    "######.......##................##........##..#####",
+    "######.......##................##........##..#####",
+    "######.......................................#####",
+    "######.......................................#####",
+    "######.......##................##........##..#####",
+    "######.......##................##........##..#####",
+    "######.......##................##........##..#####",
+    "######.......##................##........##..#####",
+    "###############................############..#####",
+    "###############................############..#####",
+    "#####################....##################..#####",
+    "#####################....##################..#####",
+    "####################......#################..#####",
+    "##############....##......##.....##########..#####",
+    "##############...................##########..#####",
+    "##############....##......##.....##########..#####",
+    "####################......#################..#####",
+    "#########.........##......##.........######..#####",
+    "#########.........##......##.........######..#####",
+    "#########.........##......##.........######..#####",
+    "#########........................................#",
+    "#########........................................#",
+    "#########.........##......##.........#############",
+    "#########.........##......##.........#############",
+    "#########.........##......##.........#############",
+    "####################......#####..#################",
+    "####################......#####..#################",
+    "####################......###......###############",
+    "####################......###......###############",
+    "####################......###......###############",
+    "#############################......###############",
+    "##################################################"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 21,
+     "y": 55,
+     "w": 4,
+     "h": 1,
+     "n": "Out to the hillside",
+     "to": [
+      "hill",
+      19,
+      11
+     ]
+    },
+    {
+     "k": "trap",
+     "x": 20,
+     "y": 45,
+     "w": 6,
+     "h": 1,
+     "n": "Tripwire with tin cups on it",
+     "dc": 12,
+     "save": "dex",
+     "dmg": "1",
+     "dt": "piercing"
+    },
+    {
+     "k": "door",
+     "x": 18,
+     "y": 46,
+     "h": 2,
+     "n": "Barrack door"
+    },
+    {
+     "k": "door",
+     "x": 27,
+     "y": 46,
+     "h": 2,
+     "n": "Barrack door"
+    },
+    {
+     "k": "door",
+     "x": 31,
+     "y": 51,
+     "w": 2,
+     "n": "Cell door",
+     "lock": 13,
+     "key": "cellkey"
+    },
+    {
+     "k": "door",
+     "x": 26,
+     "y": 40,
+     "n": "Secret door",
+     "secret": 14
+    },
+    {
+     "k": "door",
+     "x": 41,
+     "y": 28,
+     "h": 2,
+     "n": "Secret door",
+     "secret": 13,
+     "known": "coldwall"
+    },
+    {
+     "k": "door",
+     "x": 37,
+     "y": 46,
+     "h": 2,
+     "n": "Secret door",
+     "secret": 13,
+     "known": "coldwall"
+    },
+    {
+     "k": "mon",
+     "x": 11,
+     "y": 44,
+     "m": "goblin",
+     "group": "sleepers"
+    },
+    {
+     "k": "mon",
+     "x": 15,
+     "y": 49,
+     "m": "goblin",
+     "group": "sleepers"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 46,
+     "p": "rug"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 45,
+     "p": "rug"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 43,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 50,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 43,
+     "p": "bed"
+    },
+    {
+     "k": "chest",
+     "x": 9,
+     "y": 49,
+     "n": "Goblin sack",
+     "items": [
+      "potion"
+     ],
+     "gold": 14
+    },
+    {
+     "k": "mon",
+     "x": 31,
+     "y": 46,
+     "m": "goblin",
+     "group": "dicers"
+    },
+    {
+     "k": "mon",
+     "x": 33,
+     "y": 47,
+     "m": "bossgob",
+     "group": "dicers"
+    },
+    {
+     "k": "prop",
+     "x": 32,
+     "y": 47,
+     "p": "roundtable",
+     "look": "Dice, and a pile of teeth to bet with."
+    },
+    {
+     "k": "prop",
+     "x": 36,
+     "y": 43,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 28,
+     "y": 50,
+     "p": "bed"
+    },
+    {
+     "k": "chest",
+     "x": 35,
+     "y": 49,
+     "n": "Lieutenant's box",
+     "items": [
+      "cellkey",
+      "antitoxin"
+     ],
+     "gold": 22
+    },
+    {
+     "k": "npc",
+     "x": 31,
+     "y": 55,
+     "id": "mizzik"
+    },
+    {
+     "k": "prop",
+     "x": 34,
+     "y": 53,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 40,
+     "p": "effigy",
+     "n": "God of Vengeance",
+     "look": "A stone god, painted with a moustache. The eyes are rubies.",
+     "do": "give:ruby*2,xp:25"
+    },
+    {
+     "k": "chest",
+     "x": 31,
+     "y": 39,
+     "n": "Dusty chest",
+     "items": [
+      "ringprotection",
+      "scrollfireball"
+     ],
+     "gold": 50,
+     "lock": 12,
+     "trap": {
+      "dc": 14,
+      "save": "dex",
+      "dmg": "3d6",
+      "dt": "acid"
+     }
+    },
+    {
+     "k": "mon",
+     "x": 20,
+     "y": 26,
+     "m": "goblin",
+     "group": "temple"
+    },
+    {
+     "k": "mon",
+     "x": 25,
+     "y": 28,
+     "m": "goblin",
+     "group": "temple"
+    },
+    {
+     "k": "mon",
+     "x": 27,
+     "y": 32,
+     "m": "goblin",
+     "group": "temple"
+    },
+    {
+     "k": "mon",
+     "x": 18,
+     "y": 32,
+     "m": "gobarcher",
+     "group": "temple"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 29,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 29,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 22,
+     "p": "bookshelf",
+     "look": "Scrolls about vengeance. Somebody has drawn goblins in the margins."
+    },
+    {
+     "k": "prop",
+     "x": 29,
+     "y": 22,
+     "p": "bookshelf",
+     "look": "Scrolls about vengeance. Somebody has drawn goblins in the margins."
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 24,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 29,
+     "y": 24,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 33,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 29,
+     "y": 33,
+     "p": "torch"
+    },
+    {
+     "k": "chest",
+     "x": 30,
+     "y": 31,
+     "n": "Jar of daggers",
+     "items": [
+      "dagger*3",
+      "scrollweb"
+     ],
+     "gold": 20
+    },
+    {
+     "k": "mon",
+     "x": 8,
+     "y": 27,
+     "m": "ogre",
+     "group": "chained"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 30,
+     "p": "altar",
+     "look": "One end of a chain is fixed to the altar. The other end is fixed to the ogre."
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 32,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 25,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 32,
+     "p": "bones"
+    },
+    {
+     "k": "mon",
+     "x": 35,
+     "y": 26,
+     "m": "skeleton",
+     "group": "bound"
+    },
+    {
+     "k": "prop",
+     "x": 37,
+     "y": 29,
+     "p": "altar",
+     "n": "Altar of Vengeance",
+     "look": "As you step up, four braziers light themselves and four burning figures rush at you. They go straight through you like warm air. Under the altar cloth is a mace of black glass.",
+     "do": "give:godmace,xp:75"
+    },
+    {
+     "k": "prop",
+     "x": 34,
+     "y": 25,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 39,
+     "y": 25,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 34,
+     "y": 32,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 39,
+     "y": 32,
+     "p": "torch"
+    },
+    {
+     "k": "mon",
+     "x": 44,
+     "y": 33,
+     "m": "hollow",
+     "group": "corridor"
+    },
+    {
+     "k": "prop",
+     "x": 48,
+     "y": 46,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 47,
+     "y": 46,
+     "w": 2,
+     "h": 2,
+     "n": "Down, towards the chanting",
+     "to": [
+      "low",
+      45,
+      36
+     ]
+    },
+    {
+     "k": "npc",
+     "x": 22,
+     "y": 10,
+     "id": "skragg",
+     "group": "court"
+    },
+    {
+     "k": "npc",
+     "x": 27,
+     "y": 10,
+     "id": "elsbet"
+    },
+    {
+     "k": "mon",
+     "x": 18,
+     "y": 14,
+     "m": "goblin",
+     "group": "court",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 28,
+     "y": 14,
+     "m": "goblin",
+     "group": "court",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 18,
+     "y": 17,
+     "m": "goblin",
+     "group": "court",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 28,
+     "y": 17,
+     "m": "gobarcher",
+     "group": "court",
+     "hidden": true
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 9,
+     "p": "throne"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 9,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 29,
+     "y": 9,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 13,
+     "p": "rug"
+    },
+    {
+     "k": "chest",
+     "x": 29,
+     "y": 18,
+     "n": "Skragg's hoard",
+     "items": [
+      "potion2",
+      "gem*3"
+     ],
+     "gold": 250,
+     "if": "!deal"
+    },
+    {
+     "k": "zone",
+     "x": 20,
+     "y": 17,
+     "w": 6,
+     "h": 2,
+     "once": true,
+     "talk": "skragg",
+     "if": "!courtdone"
+    }
+   ]
+  },
+  "low": {
+   "name": "The temple below",
+   "mood": "crypt",
+   "rows": [
+    "####################################################",
+    "####################################################",
+    "#####################....................###########",
+    "#####################....................###########",
+    "#####################....................###########",
+    "#####################....................###########",
+    "#####################....................###########",
+    "#####################....................###########",
+    "#####################....................###########",
+    "#####################....................###########",
+    "#####################....................###########",
+    "###########################........#################",
+    "##########.################........#################",
+    "#######.......#############........#################",
+    "######.........######....................###########",
+    "######.........######....................###########",
+    "#####....................................###########",
+    "######...................................###########",
+    "######.........######....................###########",
+    "#######.......#######....................###########",
+    "##########.##################....###################",
+    "#############################....###########-#######",
+    "#############################....########-------####",
+    "#############################....#######-----~~~-###",
+    "#############################....#######-----~~~-###",
+    "#############################....######------~~~--##",
+    "#################....########....#######---------###",
+    "#################....######.........##-----------###",
+    "#################....................#----------####",
+    "#################.........................##-#######",
+    "########################...............#############",
+    "#######################.................############",
+    "#######################.................############",
+    "################....###.................####....####",
+    "################................................####",
+    "################................................####",
+    "################....###.................####....####",
+    "#######################.................####....####",
+    "########################...............#####....####",
+    "#################....###...............#####....####",
+    "#################....................#######....####",
+    "#################.........#.........################",
+    "#################....##########.####################",
+    "####################################################",
+    "####################################################",
+    "####################################################"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 45,
+     "y": 40,
+     "w": 2,
+     "h": 1,
+     "n": "Up to the goblin halls",
+     "to": [
+      "up",
+      43,
+      43
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 34,
+     "p": "well",
+     "n": "Fountain",
+     "look": "Cold, clean water, and much deeper than the fountain is tall. Something at the bottom opens its eyes.",
+     "do": "spawn:deep"
+    },
+    {
+     "k": "mon",
+     "x": 30,
+     "y": 32,
+     "m": "hollow",
+     "group": "deep",
+     "hidden": true
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 27,
+     "p": "effigy",
+     "look": "The god again. Here he is weighing something in his hand, and it has a face."
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 34,
+     "p": "effigy",
+     "look": "The god again. Here he is weighing something in his hand, and it has a face."
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 41,
+     "p": "effigy",
+     "look": "The god again. Here he is weighing something in his hand, and it has a face."
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 31,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 37,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 27,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 40,
+     "y": 24,
+     "p": "boulder"
+    },
+    {
+     "k": "prop",
+     "x": 47,
+     "y": 28,
+     "p": "boulder"
+    },
+    {
+     "k": "prop",
+     "x": 42,
+     "y": 28,
+     "p": "boulder"
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 40,
+     "p": "boulder"
+    },
+    {
+     "k": "chest",
+     "x": 44,
+     "y": 24,
+     "n": "Water-tight chest",
+     "items": [
+      "banish",
+      "potion2"
+     ],
+     "gold": 0,
+     "trap": {
+      "dc": 13,
+      "save": "con",
+      "dmg": "2d6",
+      "dt": "poison"
+     }
+    },
+    {
+     "k": "mon",
+     "x": 43,
+     "y": 26,
+     "m": "crawler",
+     "group": "pool"
+    },
+    {
+     "k": "mon",
+     "x": 46,
+     "y": 27,
+     "m": "crawler",
+     "group": "pool"
+    },
+    {
+     "k": "mon",
+     "x": 25,
+     "y": 16,
+     "m": "cultist",
+     "group": "ante"
+    },
+    {
+     "k": "mon",
+     "x": 36,
+     "y": 16,
+     "m": "cultist",
+     "group": "ante"
+    },
+    {
+     "k": "mon",
+     "x": 31,
+     "y": 15,
+     "m": "hollow",
+     "group": "ante"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 15,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 39,
+     "y": 15,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 28,
+     "y": 3,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 3,
+     "p": "torch"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 15,
+     "p": "bones",
+     "look": "A pit of bones with coins among them.",
+     "do": "gold:25"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 17,
+     "p": "bones",
+     "look": "A pit of bones with coins among them.",
+     "do": "gold:25"
+    },
+    {
+     "k": "npc",
+     "x": 7,
+     "y": 15,
+     "id": "osric"
+    },
+    {
+     "k": "npc",
+     "x": 9,
+     "y": 18,
+     "id": "osric2",
+     "group": "twin"
+    },
+    {
+     "k": "npc",
+     "x": 30,
+     "y": 5,
+     "id": "veshna",
+     "group": "rite"
+    },
+    {
+     "k": "mon",
+     "x": 26,
+     "y": 6,
+     "m": "cultist",
+     "group": "rite",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 35,
+     "y": 6,
+     "m": "cultist",
+     "group": "rite",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 28,
+     "y": 8,
+     "m": "cultist",
+     "group": "rite",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 33,
+     "y": 8,
+     "m": "cultist",
+     "group": "rite",
+     "hidden": true
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 3,
+     "p": "altar",
+     "n": "The gate",
+     "look": "A ring of green light hangs over the altar. Something on the far side is leaning on it.",
+     "talk": "gate"
+    },
+    {
+     "k": "prop",
+     "x": 27,
+     "y": 4,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 4,
+     "p": "candles"
+    },
+    {
+     "k": "mon",
+     "x": 31,
+     "y": 5,
+     "m": "avatar",
+     "group": "avatar",
+     "hidden": true
+    },
+    {
+     "k": "zone",
+     "x": 27,
+     "y": 9,
+     "w": 8,
+     "h": 2,
+     "once": true,
+     "talk": "veshna",
+     "if": "!ritedone"
+    }
+   ]
+  }
+ },
+ "people": {
+  "harrod": {
+   "name": "Harrod Pike",
+   "talk": "harrod",
+   "shop": [
+    "potion",
+    "potion2",
+    "antitoxin",
+    "tools",
+    "shield",
+    "scalemail",
+    "breastplate",
+    "longsword",
+    "greatsword",
+    "longbow",
+    "studded"
+   ],
+   "look": {
+    "hair": "#a5522a",
+    "beard": 1,
+    "cloth": "#6b5a3a"
+   }
+  },
+  "elsbet": {
+   "name": "Elsbet Pike",
+   "talk": "elsbet",
+   "look": {
+    "female": 1,
+    "hair": "#a5522a",
+    "hairstyle": "long",
+    "cloth": "#39566b",
+    "gear": "club"
+   }
+  },
+  "mizzik": {
+   "name": "Mizzik",
+   "talk": "mizzik",
+   "mon": "goblin",
+   "look": {
+    "cloth": "#39566b"
+   }
+  },
+  "skragg": {
+   "name": "Lord Skragg",
+   "talk": "skragg",
+   "mon": "skragg",
+   "dies": "set:courtdone,give:pendant"
+  },
+  "osric": {
+   "name": "Old man in rags",
+   "talk": "osric",
+   "look": {
+    "hair": "#d9d3c8",
+    "beard": 1,
+    "hairstyle": "bald",
+    "cloth": "#5a5346"
+   }
+  },
+  "osric2": {
+   "name": "Old man in rags",
+   "talk": "osric2",
+   "mon": "hollowman",
+   "look": {
+    "hair": "#d9d3c8",
+    "beard": 1,
+    "hairstyle": "bald",
+    "cloth": "#5a5346"
+   }
+  },
+  "veshna": {
+   "name": "Veshna",
+   "talk": "veshna",
+   "mon": "cultfanatic",
+   "look": {
+    "female": 1,
+    "hood": 1,
+    "cloth": "#1f4a3a"
+   },
+   "dies": "set:ritedone"
+  },
+  "nessa": {
+   "name": "Nessa Vane",
+   "companion": true,
+   "cls": "rogue",
+   "race": "human",
+   "talk": "nessa",
+   "bio": "Ransom broker. Honest, for a given value.",
+   "look": {
+    "female": 1,
+    "hair": "#2a2320",
+    "hairstyle": "braids",
+    "cloth": "#3a3550",
+    "cloak": "#25232f"
+   },
+   "skills": [
+    "stealth",
+    "perception",
+    "deception",
+    "sleight of hand"
+   ]
+  },
+  "fenwick": {
+   "name": "Fenwick Orrell",
+   "companion": true,
+   "cls": "wizard",
+   "race": "halfling",
+   "talk": "fenwick",
+   "bio": "Studies dead gods, from a distance.",
+   "look": {
+    "hair": "#8a8378",
+    "hairstyle": "curly",
+    "cloth": "#4a2f5e"
+   },
+   "skills": [
+    "arcana",
+    "history"
+   ]
+  },
+  "ruth": {
+   "name": "Ruth Calder",
+   "companion": true,
+   "cls": "cleric",
+   "race": "human",
+   "talk": "ruth",
+   "bio": "Battle chaplain, retired twice.",
+   "look": {
+    "female": 1,
+    "hair": "#9a9088",
+    "hairstyle": "short",
+    "cloth": "#7a6a4a",
+    "cloth2": "#4a3424"
+   },
+   "skills": [
+    "medicine",
+    "religion"
+   ]
+  }
+ },
+ "talks": {
+  "harrod": {
+   "open": [
+    {
+     "if": "elsbetfree",
+     "to": "home"
+    },
+    {
+     "if": "quest:girl",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Elsbet,\" says the farmer, before you can say anything. \"She is twenty, she has red hair, and she will be making somebody's life a misery. Please. I have four hundred gold. I have *pigs*.\"",
+     "say": [
+      {
+       "text": "\"How many goblins?\"",
+       "to": "many"
+      },
+      {
+       "text": "\"We will get her out.\"",
+       "to": "go",
+       "do": "quest:girl=find"
+      }
+     ],
+     "who": "harrod"
+    },
+    "many": {
+     "text": "\"Twenty? They move about. The two on the door are usually asleep. And there is a big one, chained up, that they are more scared of than I am.\"",
+     "say": [
+      {
+       "text": "\"We will get her out.\"",
+       "to": "go",
+       "do": "quest:girl=find"
+      }
+     ],
+     "who": "harrod"
+    },
+    "go": {
+     "text": "\"I brought everything out of the barn that looked like a weapon. Take what you need. I will have to charge you, or my wife will ask.\"",
+     "say": [
+      {
+       "text": "\"Let me see.\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Wait here.\""
+      }
+     ],
+     "who": "harrod"
+    },
+    "again": {
+     "text": "\"Is she...?\"",
+     "say": [
+      {
+       "text": "\"Not yet. What do you have?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Not yet.\""
+      }
+     ],
+     "who": "harrod"
+    },
+    "home": {
+     "text": "He has her by both shoulders and is not saying anything. Elsbet is telling him about the chanting. Behind the hill, the green light is a little brighter.",
+     "say": [
+      {
+       "text": "\"She is home. That is all we were asked to do.\"",
+       "do": "gold:400,end:home"
+      },
+      {
+       "text": "\"We are not finished in there.\"",
+       "do": "quest:girl=below"
+      }
+     ],
+     "who": "harrod"
+    }
+   }
+  },
+  "elsbet": {
+   "open": [
+    {
+     "if": "courtdone",
+     "to": "free"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Not now,\" says the red-haired woman tied to the pillar. \"He is about to offer me the cheese again. Deal with *him*.\"",
+     "say": [
+      {
+       "text": "\"Right.\""
+      }
+     ],
+     "who": "elsbet"
+    },
+    "free": {
+     "text": "\"Took your time.\" She is already untying her own ankles. \"Listen. At night there is chanting *under* the floor, and the goblins think it is rats. There is a cold draught through the wall in the black altar room, and another in the barrack with the dice. Somebody is going in and out behind those walls.\"",
+     "say": [
+      {
+       "text": "\"Go to your father. We will look.\"",
+       "do": "set:elsbetfree,set:coldwall,quest:girl=below,xp:150,remove:elsbet"
+      }
+     ],
+     "who": "elsbet"
+    }
+   }
+  },
+  "mizzik": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "A goblin in a blue hat looks up at you through the dark. \"You are not Redfoot tribe. Good. I am not Redfoot tribe. I am Mizzik, and this is a *misunderstanding*.\"",
+     "say": [
+      {
+       "text": "\"You can go. What do you know about this place?\"",
+       "to": "tell"
+      },
+      {
+       "text": "\"Stay there.\""
+      }
+     ],
+     "who": "mizzik"
+    },
+    "tell": {
+     "text": "\"Skragg is not brave. He is loud. Tell him about the people under the floor and he will wet himself. I hear them through this wall. They say the same thing, and the same thing, and it is nearly finished.\"",
+     "say": [
+      {
+       "text": "\"Go home, Mizzik.\"",
+       "do": "set:heard,set:coldwall,xp:75,remove:mizzik"
+      }
+     ],
+     "who": "mizzik"
+    }
+   }
+  },
+  "skragg": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "The Goblin Lord is sitting on an altar, in a crown made of forks. Next to him, a red-haired woman is refusing a piece of cheese. \"WHO,\" he roars, \"LET IN *MORE* OF THEM?\"",
+     "say": [
+      {
+       "text": "\"There are people under your floor, Skragg, and they are nearly finished.\"",
+       "to": "under",
+       "if": "heard"
+      },
+      {
+       "text": "\"We have your ransom.\" (Deception)",
+       "skill": "deception",
+       "dc": 14,
+       "fail": "fight",
+       "to": "cheese"
+      },
+      {
+       "text": "\"Let her go, and you can keep the forks.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "skragg"
+    },
+    "cheese": {
+     "text": "He leans forward. \"Is it the *soft* kind?\" For a moment the whole court is looking at your hands, and nobody is looking at the door.",
+     "say": [
+      {
+       "text": "\"There are people under your floor, you know.\"",
+       "to": "under"
+      },
+      {
+       "text": "Strike first.",
+       "to": "fight"
+      }
+     ],
+     "who": "skragg"
+    },
+    "under": {
+     "text": "Nobody speaks. Under the floor, quite clearly, something says a word, and forty voices say it back. Lord Skragg takes off his crown. \"We thought it was *rats*,\" he says, in a very small voice.",
+     "say": [
+      {
+       "text": "\"Leave. Tonight. Leave the girl, and that pendant.\"",
+       "do": "set:courtdone,set:deal,give:pendant,xp:300,remove:skragg"
+      },
+      {
+       "text": "\"It is worse than rats. Draw your sword.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "skragg"
+    },
+    "fight": {
+     "text": "\"EAT THEM,\" says Lord Skragg, and the curtains are suddenly full of goblins.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "set:courtdone,fight:skragg,spawn:court"
+      }
+     ],
+     "who": "skragg"
+    }
+   }
+  },
+  "osric": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "An old man sits inside a ring of blue light. \"Good, you are armed. They are opening a door for him. The one he was named for. You must stop it. There is a scroll that will shut it, drowned in the pool past the fountain. I drowned it.\"",
+     "say": [
+      {
+       "text": "\"There are two of you.\"",
+       "to": "two"
+      },
+      {
+       "text": "\"What about the man next to you?\"",
+       "to": "two"
+      }
+     ],
+     "who": "osric"
+    },
+    "two": {
+     "text": "\"Yes,\" he says. \"I have only ever been one person. So you may draw your own conclusions.\"",
+     "say": [
+      {
+       "text": "Break the ring and let him out.",
+       "do": "set:osricfree,xp:50,remove:osric"
+      },
+      {
+       "text": "Leave him there for now."
+      }
+     ],
+     "who": "osric"
+    }
+   }
+  },
+  "osric2": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "The same old man, in a second ring. \"Go back. It is far too strong for you. Leave now, quickly, and do not touch anything in the pool.\"",
+     "say": [
+      {
+       "text": "\"You have no shadow.\" (Insight)",
+       "skill": "insight",
+       "dc": 12,
+       "fail": "soft",
+       "to": "seen"
+      },
+      {
+       "text": "\"We are not leaving.\"",
+       "to": "turn"
+      }
+     ],
+     "who": "osric2"
+    },
+    "soft": {
+     "text": "\"Come closer. I will show you the way out.\" He smiles with slightly too much of his face.",
+     "say": [
+      {
+       "text": "Step back and draw.",
+       "to": "turn"
+      }
+     ],
+     "who": "osric2"
+    },
+    "seen": {
+     "text": "\"No,\" it agrees, in a different voice. \"I had hoped you would not look down.\"",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "fight:osric2,xp:50"
+      }
+     ],
+     "who": "osric2"
+    },
+    "turn": {
+     "text": "\"Then stay,\" it says, and stops bothering to look like him.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "fight:osric2"
+      }
+     ],
+     "who": "osric2"
+    }
+   }
+  },
+  "veshna": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "A woman in green stands before a ring of light, with blood on her hands to the wrist. All of it is hers. \"Do you know what they did to him? He was the god you prayed to when nobody else would listen. And they scratched out his name.\"",
+     "say": [
+      {
+       "text": "\"Then why does he need your blood?\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 15,
+       "fail": "fight",
+       "to": "doubt"
+      },
+      {
+       "text": "\"Close it.\"",
+       "to": "fight"
+      }
+     ],
+     "who": "veshna"
+    },
+    "doubt": {
+     "text": "She looks at her hands. \"He said... it would only be a little.\" The chanting falters. One by one the others take down their hoods. \"It has been eleven days,\" says Veshna. \"I am so tired.\" They go past you without looking back, and leave the ring burning.",
+     "say": [
+      {
+       "text": "Let them go.",
+       "do": "set:ritedone,xp:400,remove:veshna"
+      }
+     ],
+     "who": "veshna"
+    },
+    "fight": {
+     "text": "\"He is *listening*,\" says Veshna, and lifts both hands.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "fight:veshna,spawn:rite"
+      }
+     ],
+     "who": "veshna"
+    }
+   }
+  },
+  "gate": {
+   "open": [
+    {
+     "if": "killed:avatar,out",
+     "to": "dead"
+    },
+    {
+     "if": "ritedone,!out",
+     "to": "open"
+    }
+   ],
+   "nodes": {
+    "busy": {
+     "text": "You cannot get near it while they are chanting.",
+     "say": [
+      {
+       "text": "Step back."
+      }
+     ]
+    },
+    "open": {
+     "text": "A face is pressed against the green light from the other side. It is as large as the altar, and has no name. It is very pleased to see you.",
+     "say": [
+      {
+       "text": "Read the scroll of banishment.",
+       "do": "take:banish,xp:300,end:banished",
+       "if": "item:banish"
+      },
+      {
+       "text": "Hold up the void pendant.",
+       "do": "take:pendant,xp:300,end:bound",
+       "if": "item:pendant"
+      },
+      {
+       "text": "\"Come out, then.\"",
+       "to": "come"
+      },
+      {
+       "text": "Step back."
+      }
+     ]
+    },
+    "come": {
+     "text": "It does.",
+     "say": [
+      {
+       "text": "Fight.",
+       "do": "set:out,spawn:avatar"
+      }
+     ]
+    },
+    "dead": {
+     "text": "The ring is only a ring now. On the altar, where the name was scratched out, there is clean stone.",
+     "say": [
+      {
+       "text": "Put out the candles.",
+       "do": "end:slain"
+      }
+     ]
+    }
+   }
+  },
+  "nessa": {
+   "open": [
+    {
+     "if": "with:nessa",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"I carry ransoms. It is a respectable trade.\" She shows you a note in red crayon. \"Forty gold and a wheel of cheese. Professionals do not ask for cheese. Somebody up there is making this up as he goes.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:nessa"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "nessa"
+    },
+    "join": {
+     "text": "\"Half my fee, if she walks out on her own feet.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "nessa"
+    },
+    "along": {
+     "text": "\"Listen at the doors. Goblins talk all the time. If they stop, duck.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "nessa"
+    }
+   }
+  },
+  "fenwick": {
+   "open": [
+    {
+     "if": "with:fenwick",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Do you know whose temple that was? Nobody does. They scratched the name out. *From the inside*.\" The little wizard beams at you. \"Is that not exciting?\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:fenwick"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "fenwick"
+    },
+    "join": {
+     "text": "\"Splendid. I have packed sandwiches.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "fenwick"
+    },
+    "along": {
+     "text": "\"God of Vengeance. One does wonder what they did to him.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "fenwick"
+    }
+   }
+  },
+  "ruth": {
+   "open": [
+    {
+     "if": "with:ruth",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"I have retired twice,\" says the woman in the dented mail. \"Goblins do not worry me. But there has been green light coming out of the ground behind that hill, and goblins do not *do* green.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:ruth"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "ruth"
+    },
+    "join": {
+     "text": "\"Third time, then.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "ruth"
+    },
+    "along": {
+     "text": "\"Keep near me, and stay where I can reach you.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "ruth"
+    }
+   }
+  }
+ },
+ "quests": {
+  "girl": {
+   "name": "The pig farmer's daughter",
+   "stages": {
+    "find": "Goblins in the old temple are holding Elsbet Pike. Lord Skragg has her.",
+    "below": "Elsbet is free. Somebody is chanting under the temple. There are cold draughts through the wall of the black altar room, and of the barrack with the dice table."
+   }
+  }
+ },
+ "items": {
+  "cellkey": {
+   "name": "Cell key",
+   "type": "misc",
+   "value": 0,
+   "desc": "Somebody has been chewing it."
+  },
+  "ruby": {
+   "name": "Ruby eye",
+   "type": "misc",
+   "value": 100,
+   "desc": "It was winking."
+  },
+  "gem": {
+   "name": "Cut gem",
+   "type": "misc",
+   "value": 50,
+   "desc": "Worth fifty gold to the right person."
+  },
+  "pendant": {
+   "name": "Void pendant",
+   "type": "misc",
+   "value": 0,
+   "desc": "A hole, on a chain. It is heavier than it ought to be, and it is hungry."
+  },
+  "banish": {
+   "name": "Scroll of banishment",
+   "type": "misc",
+   "value": 0,
+   "desc": "It has been under water for years, and is perfectly dry. It will work once."
+  },
+  "godmace": {
+   "base": "mace",
+   "name": "Obsidian god-mace",
+   "bonus": 1,
+   "extra": "1d8 radiant",
+   "value": 900,
+   "desc": "+1 to attack and damage, and 1d8 radiant damage. Made for hitting one particular person."
+  }
+ },
+ "monsters": {
+  "gobarcher": {
+   "base": "goblin",
+   "name": "Goblin archer",
+   "gear": "shortbow",
+   "atks": [
+    {
+     "n": "Scimitar",
+     "hit": 4,
+     "dmg": "1d6+2",
+     "dt": "slashing"
+    },
+    {
+     "n": "Shortbow",
+     "hit": 4,
+     "dmg": "1d6+2",
+     "dt": "piercing",
+     "range": 80
+    }
+   ]
+  },
+  "bossgob": {
+   "base": "goblin",
+   "name": "Goblin lieutenant",
+   "hp": "4d6+4",
+   "cr": "1/2",
+   "xp": 100,
+   "gear": "mace",
+   "size": 1.1
+  },
+  "skragg": {
+   "base": "goblin",
+   "name": "Lord Skragg",
+   "hp": "8d8+8",
+   "ac": 15,
+   "cr": 2,
+   "xp": 450,
+   "multi": 2,
+   "gear": "longsword",
+   "wear": "chainshirt",
+   "slip": 0,
+   "size": 1.3,
+   "atks": [
+    {
+     "n": "Bastard sword",
+     "hit": 5,
+     "dmg": "1d10+2",
+     "dt": "slashing"
+    }
+   ]
+  },
+  "hollow": {
+   "base": "ghoul",
+   "name": "Hollow thing",
+   "kind": "aberration",
+   "tint": {
+    "skin": "#6f5a86",
+    "cloth": "#2a2438"
+   },
+   "atks": [
+    {
+     "n": "Too many fingers",
+     "hit": 4,
+     "dmg": "2d4+2",
+     "dt": "slashing"
+    }
+   ]
+  },
+  "hollowman": {
+   "base": "ghoul",
+   "name": "Hollow thing",
+   "kind": "aberration",
+   "hp": "6d8+6",
+   "tint": {
+    "skin": "#6f5a86",
+    "cloth": "#5a5346"
+   },
+   "atks": [
+    {
+     "n": "Too many fingers",
+     "hit": 4,
+     "dmg": "2d4+2",
+     "dt": "slashing"
+    }
+   ]
+  },
+  "crawler": {
+   "base": "rat",
+   "name": "Swamp crawler",
+   "look": "centipede",
+   "pack": 0,
+   "ac": 13,
+   "hp": "3d6+3",
+   "cr": "1/4",
+   "xp": 50,
+   "atks": [
+    {
+     "n": "Bite",
+     "hit": 4,
+     "dmg": "1d4+2",
+     "dt": "piercing",
+     "extra": "1d6",
+     "edt": "poison",
+     "save": [
+      "con",
+      11
+     ]
+    }
+   ],
+   "tint": {
+    "cloth": "#3f5a4a",
+    "scale": 1.2
+   }
+  },
+  "avatar": {
+   "base": "ogre",
+   "name": "The one with no name",
+   "kind": "fiend",
+   "look": "king",
+   "tint": {
+    "cloth": "#1f4a3a",
+    "crown": false
+   },
+   "gear": "greatsword",
+   "hp": "10d10+20",
+   "ac": 14,
+   "cr": 5,
+   "xp": 1800,
+   "multi": 2,
+   "size": 1.6,
+   "vuln": [
+    "radiant"
+   ],
+   "atks": [
+    {
+     "n": "What you are owed",
+     "hit": 6,
+     "dmg": "2d6+3",
+     "dt": "slashing"
+    }
+   ]
+  }
+ },
+ "endings": {
+  "banished": {
+   "title": "The door is shut",
+   "text": "The scroll burns from the bottom up, and the ring closes around something that is still talking. Lone Hill is only a hill. Elsbet Pike tells the story for forty years, and in her version you were taller. Somebody carves the god a new stone, outside, in the rain and the daylight. They leave the name blank, in case he would like to choose."
+  },
+  "bound": {
+   "title": "Something on a chain",
+   "text": "The pendant drinks the light, and the ring, and the face in it, and then hangs quite still. You have a god in your pocket. Everybody is very grateful. On quiet nights it tells you the names of people who have wronged you, and it is always right."
+  },
+  "slain": {
+   "title": "You hit it until it stopped",
+   "text": "Scholars will tell you that it cannot be done. You have met several since, and they have explained it to you at length. Harrod Pike names a pig after each of you. There is no higher honour in the valley, and they are very good pigs."
+  },
+  "home": {
+   "title": "Home before dark",
+   "text": "She is home. You were paid. It was, in every way, the job you were hired to do. Eleven nights later the green light goes out, all at once, and in the morning everybody in the valley wakes up remembering something that was done to them."
+  }
+ }
+}
