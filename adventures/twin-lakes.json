@@ -1,0 +1,5264 @@
+{
+ "format": 1,
+ "id": "twin-lakes",
+ "title": "Trouble in Twin Lakes",
+ "author": "Adapted for BG Minus 1",
+ "licence": "CC-BY-SA-4.0",
+ "credit": "From \"Trouble in Twin Lakes\" (Cairn Adventure Series 1) by Yochai Gal, edited by Derek B., CC BY-SA 4.0: cairnrpg.com. Changed for this game, and shared under the same licence: creativecommons.org/licenses/by-sa/4.0",
+ "level": 3,
+ "blurb": "The butcher is missing, a man has been swallowed by the grass, and somebody disappears every second night. A big adventure: a town, two mysteries, and not much time.",
+ "intro": [
+  "Isthmus Town stands on a strip of land between two lakes. The west lake is for fish. Nobody will tell you what the east lake is for.",
+  "Two weeks ago Aldra the butcher got up from his desk in the middle of a sum, and has not been seen since. A few days later, a boy saw the ground eat a man at Deadmill.",
+  "Everybody is sure that it is all the same thing. Every second night, somebody else goes missing. This is the morning after the last one."
+ ],
+ "start": {
+  "area": "town",
+  "x": 30,
+  "y": 24
+ },
+ "areas": {
+  "town": {
+   "name": "Isthmus Town",
+   "mood": "day",
+   "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "~~~~~~~,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,~~~~~~",
+    "~~~~~~,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,T,,,,~~~~~~",
+    "~~~~~~~,,,,,,,,,,,,,,,,,,,,,T,::,,,,,,,,,,,,,,,,,,,~~~~~~~",
+    "~~~~~~,,,,,,,,,TT,,,,,,,,,,,,,::,,,,,,,,,,,,,,TT,,,~~~~~~~",
+    "~~~~~~,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,~~~~~~~",
+    "~~~~~~~~,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,T,,,,~~~~~~~",
+    "~~~~~~~,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,~~~~~~~~",
+    "~~~~~~~~,,,,,,,,,,,,,,,,,,,,,,::,,,,::,,,,,,,T,,,,,,~~~~~~",
+    "~~~~~~~,,,,,,,,,,,,,,,,,,,,T,,::,,,,::,,,,,,,,,,,,,,~~~~~~",
+    "~~~~~~,,,,,,,,,,,,,,,,,,,,,,,,::,,,,::,,,,,,,,,,,,,~~~~~~~",
+    "~~~~~~~,,,,,,,,,,,,,,,,,,,,,,,::,,,T::,,,,,,,,,,,,,~~~~~~~",
+    "~~~~~~,,,,,,,,,,,,,,,,,,,,,,,,::,,,,::,,,,,,,,,,,,,,~~~~~~",
+    "~~~~~~~,,,,,,,,,,,,,,,,,,,,,,,::,,,,::,,,,,,,,,,,,,,~~~~~~",
+    "~~~~~~,,,,,,,,,,,,,,,,,,,,,,,,::,,,,::,,,,,,,,,,,,~~~~~~~~",
+    "~~~~~~,,,,,,,,,,,,,,,,,,,,,,,,::,,,,::,,,,,,,,,,,,,~~~~~~~",
+    "~~~~~~~,,,,,,,::,,,,,,,,::,,,,::,,,,::,,,,,,T,,,,,,~~~~~~~",
+    "~~~~~~~,,,,,,,::,,,,,,,,::,,,,::,,,,::,,,T,,,,,,,,,~~~~~~~",
+    "~~~~~~~~,,,,,,::,,,,,,,,::,,,,::,,,,::,T,,,,,,,,,,,~~~~~~~",
+    "~~~~~~~,,,,,:::::::::::::::::::::::::::::::::::,,,,,~~~~~~",
+    "~~~~~~~,,,,,:::::::::::::::::::::::::::::::::::,,,,,~~~~~~",
+    "~~~~~~~,,,,,,,,,::,,,,,,,,,,,,::,,,,,,::,,,,,,,,,,,~~~~~~~",
+    "~~~~~~,,,,,,,,,,::,,,,,,,,,,,,::,,,,,,::,,,,,,,,,,,,~~~~~~",
+    "~~~~~~~,,,,,,,,,::,,,,,,,,,,,,::,,,,,,::,,,,,,,,,,,~~~~~~~",
+    "~~~~~~,,,,,,,,,,::,,,,,,,,,,,,::,,,,,,::,,,,,,,,,,~~~~~~~~",
+    "~~~~~~,,,,,,,,,,::,,,,,,,,,,,,::,,,,,,::,,,,,,,,,,~~~~~~~~",
+    "~~~~~~~,,,,,,,,,::,,,,,,,,,,,,::,,,,,,::,,,,,,,,,,,,~~~~~~",
+    "~~~~~~,,,,,,,,,,::,,,,,,,,,,,,::,,,,,,::,,,,,,,,,,,,~~~~~~",
+    "~~~~~~~~,,,,,,,,::,,,,,,,,,,,,::,,,,,,::,,,,,,,,,,,~~~~~~~",
+    "~~~~~~~,,,,,,,,,::,,,,,,,,,,,,::,,,,,,::,,,,,,,,,,,,~~~~~~",
+    "~~~~~~~,,,,,,,,,::,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,~~~~~~",
+    "~~~~~~~~,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,~~~~~~~",
+    "~~~~~~,,,,,,,T,,,,,,,T,,,,T,,,::,,,,,,,,,,,,,,,,,,~~~~~~~~",
+    "~~~~~~~,,,,,,,,,,T,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,~~~~~~~",
+    "~~~~~~,,,,,,,,,,,,,,,,,,,,,,,,::,,,T,,,,,,,,,,,,,,,~~~~~~~",
+    "~~~~~~,,,,,,,,,,,,T,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,~~~~~~~",
+    "~~~~~~~,,,,,,,,,,,,,,,,,T,,,,T::,,,,,,,,,,,,,,,,,,,,~~~~~~",
+    "~~~~~~,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,T,,,,,,,,~~~~~~",
+    "~~~~~~~,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,~~~~~~~",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTTT"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 30,
+     "y": 0,
+     "w": 2,
+     "h": 1,
+     "n": "Old Mill Road",
+     "to": [
+      "mill",
+      23,
+      33
+     ],
+     "if": "!gate",
+     "say": "Old Mill Road goes as far as the trees and then stops at the edge of a hole. You cannot see the other side of it, or the bottom. Warm air is coming up."
+    },
+    {
+     "k": "exit",
+     "x": 30,
+     "y": 41,
+     "w": 2,
+     "h": 1,
+     "n": "The farming path",
+     "to": [
+      "dunston",
+      25,
+      4
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 12,
+     "p": "house",
+     "w": 10,
+     "h": 5
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 12,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 34,
+     "y": 5,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 36,
+     "y": 26,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 26,
+     "p": "house"
+    },
+    {
+     "k": "exit",
+     "x": 14,
+     "y": 16,
+     "w": 2,
+     "h": 1,
+     "n": "The Stuffed Inn",
+     "to": [
+      "inn",
+      12,
+      11
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 24,
+     "y": 15,
+     "w": 2,
+     "h": 1,
+     "n": "Aldra's butcher shop",
+     "to": [
+      "butcher",
+      7,
+      7
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 36,
+     "y": 8,
+     "w": 2,
+     "h": 1,
+     "n": "The purple door",
+     "to": [
+      "giva",
+      6,
+      7
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 38,
+     "y": 29,
+     "w": 2,
+     "h": 1,
+     "n": "Corsetta's loft",
+     "to": [
+      "weaver",
+      6,
+      7
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 16,
+     "y": 29,
+     "w": 2,
+     "h": 1,
+     "n": "Franz's candles",
+     "to": [
+      "chandler",
+      6,
+      7
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 14,
+     "p": "stairs",
+     "look": "A trapdoor under the inn, with a chain through it. The chain goes through from the *inside*. There are a great many footprints for a door that nobody uses."
+    },
+    {
+     "k": "prop",
+     "x": 28,
+     "y": 18,
+     "p": "well"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 24,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 33,
+     "y": 18,
+     "p": "sign",
+     "look": "ISTHMUS TOWN. Somebody has added: *mind the edges*."
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 20,
+     "p": "cart",
+     "look": "A good wagon in the livery of the Cities, and a good horse. The stable boy has been feeding it. Nobody has come for either of them."
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 18,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 18,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 18,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 18,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 30,
+     "p": "boat"
+    },
+    {
+     "k": "prop",
+     "x": 49,
+     "y": 26,
+     "p": "boat"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 16,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 47,
+     "y": 22,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 46,
+     "y": 23,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 21,
+     "y": 11,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 34,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 48,
+     "y": 33,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 49,
+     "y": 14,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 10,
+     "p": "reeds"
+    },
+    {
+     "k": "npc",
+     "x": 33,
+     "y": 23,
+     "id": "oxbow"
+    },
+    {
+     "k": "npc",
+     "x": 24,
+     "y": 25,
+     "id": "nicolas",
+     "if": "!nictaken"
+    },
+    {
+     "k": "npc",
+     "x": 40,
+     "y": 31,
+     "id": "corsetta",
+     "if": "!cortaken"
+    },
+    {
+     "k": "npc",
+     "x": 27,
+     "y": 29,
+     "id": "beju",
+     "if": "!bejtaken"
+    }
+   ]
+  },
+  "inn": {
+   "name": "The Stuffed Inn",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "W================W====W===W",
+    "W================W====W===W",
+    "W================W========W",
+    "W================W====W===W",
+    "W================W====W===W",
+    "W================WWW=WWWWWW",
+    "W=========================W",
+    "W=========================W",
+    "W=========================W",
+    "W=========================W",
+    "W=========================W",
+    "W=========================W",
+    "WWWWWWWWWWWW==WWWWWWWWWWWWW",
+    "           W==W            "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 12,
+     "y": 14,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "town",
+      14,
+      18
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 3,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 3,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 3,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 3,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 1,
+     "p": "barrel",
+     "look": "Weak beer. It apologises as it comes out."
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 6,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 6,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 6,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 8,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 8,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 8,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 4,
+     "p": "rug"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 12,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 10,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 10,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 9,
+     "p": "bed",
+     "look": "Jandy the scrivener's room. His spare shirt is folded on the bed. A man who had gone home would have taken his shirt."
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 8,
+     "p": "bookshelf",
+     "look": "Four years of inn accounts. Every page says things are about to improve."
+    },
+    {
+     "k": "npc",
+     "x": 15,
+     "y": 5,
+     "id": "trellis"
+    },
+    {
+     "k": "npc",
+     "x": 9,
+     "y": 5,
+     "id": "drum"
+    },
+    {
+     "k": "npc",
+     "x": 6,
+     "y": 9,
+     "id": "jandyhome",
+     "if": "jandysafe"
+    },
+    {
+     "k": "door",
+     "x": 20,
+     "y": 6,
+     "n": "Office door",
+     "lock": 13
+    },
+    {
+     "k": "door",
+     "x": 22,
+     "y": 3,
+     "n": "Cellar door",
+     "lock": 15,
+     "key": "cellarkey"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 2,
+     "p": "table",
+     "look": "The desk of a man who signs things. There is nothing on it, and it is very tidy."
+    },
+    {
+     "k": "chest",
+     "x": 20,
+     "y": 1,
+     "n": "Desk drawer",
+     "items": [
+      "blackbook"
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 2,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 24,
+     "y": 2,
+     "n": "Cellar stairs",
+     "to": [
+      "cellar",
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  "butcher": {
+   "name": "Aldra's butcher shop",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWWWW",
+    "W==============W",
+    "W==============W",
+    "W==============W",
+    "W==============W",
+    "W==============W",
+    "W==============W",
+    "W==============W",
+    "W==============W",
+    "WWWWWWW==WWWWWWW",
+    "      W==W      "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 7,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "town",
+      24,
+      17
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 3,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 3,
+     "p": "table",
+     "look": "The block. It has been scrubbed so hard, and so often, these last two weeks that it has a dip in it."
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 1,
+     "p": "barrel",
+     "look": "Salt. And a note in it: *more salt*."
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 1,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 1,
+     "p": "altar",
+     "look": "A little shrine to Rivulus, the god of rivers. Three wavy lines are cut into the front. Everything on it is slightly damp."
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 6,
+     "p": "table",
+     "look": "Aldra's desk. His pen is still lying where he dropped it, across an unfinished sum. Sit in his chair and look up, and you are looking straight down into the alley, at the chained trapdoor under the inn.",
+     "do": "set:alley"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 7,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 6,
+     "p": "candles"
+    },
+    {
+     "k": "npc",
+     "x": 7,
+     "y": 5,
+     "id": "flavia"
+    }
+   ]
+  },
+  "giva": {
+   "name": "The purple door",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "town",
+      36,
+      10
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 2,
+     "p": "table",
+     "look": "Two glasses and a very old bottle. One of the glasses has been polished more than the other."
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 1,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 1,
+     "p": "bookshelf",
+     "look": "Dried wolfsbane, garlic, a horseshoe, and a list headed THINGS IT WAS NOT."
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 7,
+     "p": "candles"
+    },
+    {
+     "k": "npc",
+     "x": 6,
+     "y": 4,
+     "id": "giva"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 3,
+     "p": "stool"
+    }
+   ]
+  },
+  "weaver": {
+   "name": "Corsetta's loft",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "town",
+      38,
+      31
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 2,
+     "p": "loom"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 2,
+     "p": "loom",
+     "look": "A half-finished blanket: two lakes and a strip of land between them. She has unpicked the east lake several times. The blue keeps coming out wrong."
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 6,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "chest",
+     "x": 1,
+     "y": 6,
+     "n": "Workbox",
+     "items": [
+      "tools"
+     ]
+    }
+   ]
+  },
+  "chandler": {
+   "name": "Franz's candles",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "town",
+      16,
+      31
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 4,
+     "p": "table",
+     "look": "Forty candles, all for the same customer: *Reeve T., cellar*. Nobody needs forty candles for a cellar with nothing in it."
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 6,
+     "p": "barrel"
+    },
+    {
+     "k": "npc",
+     "x": 6,
+     "y": 6,
+     "id": "franz",
+     "if": "!franztaken"
+    }
+   ]
+  },
+  "fasha": {
+   "name": "Fasha's farmhouse",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "dunston",
+      9,
+      12
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 1,
+     "p": "bed",
+     "look": "The sheets are stiff with sweat and full of long, coarse hairs. Something has been shed here. It is the shape of an arm."
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 5,
+     "p": "reeds",
+     "look": "Reeds, trodden into the floor in armfuls. They do not grow at Dunston. They grow in the Downs, over by the fens.",
+     "do": "set:reeds"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 6,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 3,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "crate",
+     "look": "An ice-box. It is empty, and has been for months. Whatever he eats, he does not keep it here."
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "chest",
+     "x": 9,
+     "y": 1,
+     "n": "Box under the ashes",
+     "items": [
+      "pendant"
+     ],
+     "gold": 130
+    }
+   ]
+  },
+  "empty": {
+   "name": "The Crawko place",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "dunston",
+      38,
+      29
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 3,
+     "p": "table",
+     "look": "New boards, good ones, in a house with half a roof. The workmen's bill is made out to *a philanthropist*."
+    },
+    {
+     "k": "npc",
+     "x": 6,
+     "y": 5,
+     "id": "berk"
+    },
+    {
+     "k": "chest",
+     "x": 1,
+     "y": 7,
+     "n": "Loose floorboards",
+     "items": [
+      "silverplate*2"
+     ],
+     "gold": 60
+    }
+   ]
+  },
+  "cellar": {
+   "name": "Under the inn",
+   "mood": "crypt",
+   "rows": [
+    "##################",
+    "#................#",
+    "#................#",
+    "#................#",
+    "#................#",
+    "#................#",
+    "#................#",
+    "#................#",
+    "#................#",
+    "#................#",
+    "#................#",
+    "#................#",
+    "##################"
+   ],
+   "things": [
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 2,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 4,
+     "y": 2,
+     "n": "Up to the office",
+     "to": [
+      "inn",
+      24,
+      4
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 11,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 2,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 4,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 4,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 5,
+     "p": "crate",
+     "look": "Blankets, flour, good boots. Each one is marked for the tithe, and each has been opened, and made lighter, and nailed shut again by somebody who took his time."
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 2,
+     "p": "stairs",
+     "look": "The underside of the trapdoor. The chain is on this side. The lock on it is new. So are the scratches where something heavy, wearing a butcher's belt buckle, was not quite seen in time."
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 8,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 9,
+     "p": "barrel"
+    },
+    {
+     "k": "chest",
+     "x": 6,
+     "y": 11,
+     "n": "Workbench with a false drawer",
+     "items": [
+      "trueledger"
+     ],
+     "gold": 40
+    }
+   ]
+  },
+  "dunston": {
+   "name": "Dunston",
+   "mood": "day",
+   "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,T,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,T,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,T,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,T,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,T,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,T,,,,T,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,::::::::::,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,::::::::::::::::,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,:::::,,,,,,,,,,:::::,,,,,,,,,,,,,,TT",
+    "TT,,,-------,,,:::,,,,T,,,,,,,,,,,:::,,,,,,,,,,,,,TT",
+    "TT,,,-------,,:::,,,,,,,,,,,,,,,,,,:::,,,,T,,,,,,,TT",
+    "TT,T,-------,:::,,,,,,,,,,,,,,,,,,,,:::,,,,,,,,,,,TT",
+    "TT,,,-------,::,,,,,,,,,,,,,,,,,,,,,,:::::::::::::::",
+    "TT,,,-------,::,,,,,,,,,,,,,,,,,T,,,,:::::::::::::::",
+    "TT,,,-------T::,,,,,,,,,,,,,,,,,,,,,T::,,,T,,,,,,,TT",
+    "TT,,,-------,:::,,,,,,,,,,,,,,,,,,,,:::,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,:::,,,,,,,,,,,,,,,,,,:::,,,,,,,,,,,,TT",
+    "TT,,,,,T,,,,,,,:::,,,,,,,T,T,,,,,,:::,,,,,,,,,,T,,TT",
+    "TT,,,,,,,,,,,,,,:::::TT,,,,,,,,:::::,,,,,,,,,,,,,,TT",
+    "TT,,,,,T,,,,T,,,T,::::::::::::::::,,,,,,,,,,,,,,,,TT",
+    "TT,,T,,,,,,,,,,,,,,,,::::::::::,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,T,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,T,,,T,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,T,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,T,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 25,
+     "y": 0,
+     "w": 2,
+     "h": 1,
+     "n": "Back to Isthmus Town",
+     "to": [
+      "town",
+      30,
+      38
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 51,
+     "y": 17,
+     "w": 1,
+     "h": 2,
+     "n": "East Lake Pass",
+     "to": [
+      "fens",
+      4,
+      21
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 7,
+     "y": 7,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 36,
+     "y": 24,
+     "p": "house"
+    },
+    {
+     "k": "exit",
+     "x": 9,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Fasha's farmhouse",
+     "to": [
+      "fasha",
+      6,
+      7
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 38,
+     "y": 27,
+     "w": 2,
+     "h": 1,
+     "n": "The Crawko place",
+     "to": [
+      "empty",
+      6,
+      7
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 8,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 8,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 8,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 12,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 12,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 12,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 12,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 18,
+     "p": "well"
+    },
+    {
+     "k": "prop",
+     "x": 30,
+     "y": 14,
+     "p": "cart"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 17,
+     "p": "effigy",
+     "look": "A scarecrow. It has been given a heart: a beetroot, on a nail. This is probably a joke."
+    },
+    {
+     "k": "prop",
+     "x": 40,
+     "y": 31,
+     "p": "boat",
+     "look": "A fishing boat, a long way from any fish."
+    },
+    {
+     "k": "prop",
+     "x": 28,
+     "y": 3,
+     "p": "sign",
+     "look": "DUNSTON. Fish. Somebody has crossed out *Fish*."
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 22,
+     "p": "campfire"
+    },
+    {
+     "k": "npc",
+     "x": 17,
+     "y": 15,
+     "id": "fasha",
+     "if": "!fashafled,!fashadead"
+    },
+    {
+     "k": "npc",
+     "x": 27,
+     "y": 31,
+     "id": "carter",
+     "if": "!carterdone"
+    },
+    {
+     "k": "mon",
+     "x": 30,
+     "y": 29,
+     "m": "bandit",
+     "group": "ambush",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 22,
+     "y": 33,
+     "m": "bandit",
+     "group": "ambush",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 23,
+     "y": 29,
+     "m": "thug",
+     "n": "Bandit leader",
+     "group": "ambush",
+     "hidden": true
+    }
+   ]
+  },
+  "mill": {
+   "name": "Deadmill",
+   "mood": "dusk",
+   "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTT----------------------------------TTTTTTT",
+    "TTTTTTT----------------------------------TTTTTTT",
+    "TTTTTTT----------------------------------TTTTTTT",
+    "TTTTTTTTTTT,,,,,,,,,,,,,,,,,,,,,,,,,,TTTTTTTTTTT",
+    "TTTTTTTTTT,,,,,,WWWWWWWWWWWWWWWW,,,,,,TTTTTTTTTT",
+    "TTTTTTTTT,,,,,,,W==============W,,,,,,,TTTTTTTTT",
+    "TTTTTTTT,,,,,,,,W==============W,,,,,,,,TTTTTTTT",
+    "TTTTTTTT,,,,,,,,===============W,,,,,,,,TTTTTTTT",
+    "TTTTTTT,,,,,,,,,===============W,,,,,,,,,TTTTTTT",
+    "TTTTTTT,,,,,,,,,W==============W,,,,::::::::::::",
+    "TTTTTTT,,,,,,,,,W==============W,,,,::::::::::::",
+    "TTTTTTT,,,,,,,,,W==============W,,,,::::::::::::",
+    "TTTTTTT,,,,,,,,,WWWWWWW==WWWWWWW,,,,,,,,,TTTTTTT",
+    "TTTTTTTT,,,,,,,,,,,,,\"\"\"\"\"\",,,,,,,,,,,,,TTTTTTTT",
+    "TTTTTTTT,,,,,,,,,,,,,\"\"\"\"\"\",,,,,,,,,,,,,TTTTTTTT",
+    "TTTTTTTTT,,,,,,,,,,,,\"\"\"\"\"\",,,,,,,,,,,,TTTTTTTTT",
+    "TTTTTTTTTT,,,,,,,,,,,,,::,,,,,,,,,,,,,TTTTTTTTTT",
+    "TTTTTTTTTTT,,,,,,,,,,,,::,,,,,,,,,,,,TTTTTTTTTTT",
+    "TTTTTTTTTTTT,,,,,,,,,,,::,,,,,,,,,,,TTTTTTTTTTTT",
+    "TTTTTTTTTTTTTT,,,,,,,,,::,,,,,,,,,TTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTT,,,,,,::,,,,,,TTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTT,,,::,,,TTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTT,,,::,,,TTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTT,,,::,,,TTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTT,,,::,,,TTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTT,,,::,,,TTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTT,,,::,,,TTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTT,,,::,,,TTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTT,,,::,,,TTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTT,,,::,,,TTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTT"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 23,
+     "y": 37,
+     "w": 2,
+     "h": 1,
+     "n": "Back to Isthmus Town",
+     "to": [
+      "town",
+      30,
+      3
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 47,
+     "y": 14,
+     "w": 1,
+     "h": 3,
+     "n": "Round the lake to the fens",
+     "to": [
+      "fens",
+      30,
+      4
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 12,
+     "p": "millstone",
+     "look": "The stone weighs as much as a house. Something under it is glowing, and clicking, like a clock being wound. It would take the wheel outside to shift it."
+    },
+    {
+     "k": "chest",
+     "x": 19,
+     "y": 16,
+     "n": "A scrivener's satchel",
+     "items": [
+      "jandyrecord",
+      "potion"
+     ],
+     "gold": 23
+    },
+    {
+     "k": "prop",
+     "x": 29,
+     "y": 10,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 30,
+     "y": 10,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 10,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 28,
+     "y": 15,
+     "p": "table",
+     "look": "Jandy's notes: *The Lumber Trade, a History*. There is a page of interviews with a Mrs G., and in the margin, in a different ink, *wine on Thursday*."
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 8,
+     "p": "waterwheel",
+     "talk": "wheel"
+    },
+    {
+     "k": "prop",
+     "x": 32,
+     "y": 7,
+     "p": "cage",
+     "talk": "wisp",
+     "if": "!wispfree"
+    },
+    {
+     "k": "prop",
+     "x": 30,
+     "y": 7,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 34,
+     "y": 6,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 6,
+     "p": "reeds"
+    },
+    {
+     "k": "npc",
+     "x": 23,
+     "y": 17,
+     "id": "jandy",
+     "if": "!jandysafe,!gate"
+    },
+    {
+     "k": "npc",
+     "x": 31,
+     "y": 21,
+     "id": "anna",
+     "if": "nights>=2,!gatesafe,!gate"
+    },
+    {
+     "k": "zone",
+     "x": 20,
+     "y": 21,
+     "w": 8,
+     "h": 3,
+     "once": true,
+     "if": "!jandysafe",
+     "say": "The mill door opens. A plump man steps out, looks back as if he has heard something, shrugs, walks forward, and the grass closes over his head. There is a *click* from inside the mill. The door opens. A plump man steps out.",
+     "do": "set:sawloop,quest:tithe=mill"
+    },
+    {
+     "k": "zone",
+     "x": 20,
+     "y": 29,
+     "w": 8,
+     "h": 2,
+     "once": true,
+     "say": "*Tick.* It comes from the branches. *Tick, tick.* Whatever is up there, it is counting you.",
+     "do": "spawn:cats"
+    },
+    {
+     "k": "mon",
+     "x": 21,
+     "y": 27,
+     "m": "nightcat",
+     "group": "cats",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 27,
+     "y": 28,
+     "m": "nightcat",
+     "group": "cats",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 26,
+     "y": 33,
+     "m": "nightcat",
+     "group": "cats",
+     "hidden": true
+    }
+   ]
+  },
+  "fens": {
+   "name": "White Tower Fens",
+   "mood": "dusk",
+   "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,~~,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,~,,,,,,,,T,,,T,,,,,,,::,,,,,~~,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,~~~~~~~,,,,,,,,,,,,,,,,,::,,,,,~~,,,,,,,#####,,,,,,,,,,,,TT",
+    "TT,,~~~~~~~~~,,,TT,,,,,,,,,,,::,,,,,~~,,,,,,#######,,,,,,,,,,,TT",
+    "TT,~~~~~~~~~~~,,,,,,,,,,,,,,T::,,,,,~~,,,,,###~~~###,,,,,,,,,,TT",
+    "TT,~~~~~~~~~~~,T,,,,,,,,,,,,,::,TT,,~~,,,,###~~~~~###,,,,,,,,,TT",
+    "TT~~~~~~~~~~~~~,,,T,,,,,,,,,,::,,,,,~~,,,,##~~~~~~~##,,,,,,,,,TT",
+    "TT,~~~~~~~~~~~T,,,,,,,,,,,,,,::,,,,,~~,,,,##~~~~~~~##,,,,,,,,,TT",
+    "TT,~~~~~~~~~~~,,,,,,,,,,,,,,,::,,,,,~~,,,,##~~~~~~~##,,,,,,,,,TT",
+    "TT,,~~~~~~~~~,,,,,,,TT,T,,,,,::,,,,,~~,,,,###~~~~~###,,,,,,,,,TT",
+    "TT,,,~~~~~~~,,,,,T,,,,,TT,,T,::,,,,,~~,,,,,###~~~###,,,,,,,,,,TT",
+    "TT,,,,,,~,,,,,,,,,,,,,,,,T,,,::,,,,,~~,,,,,,#######,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,~~,,,,,,::####,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,~~,,,,,,::,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,~~,,,,,,::,,,,,,,,,,,,,T,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,~~,,,,,,::,,,,T,,,,,,,,TT,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,~~,,,,,,::T,,,T,,,,,,T,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,~~,,,,,,::,T,,TT,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,~~,,,,,,::,,,,,,,,,,,,,,,,TT",
+    "::::::::::::::::::::::::::::::::::::==::::::::,,,,,,,,T,TT,,T,TT",
+    "::::::::::::::::::::::::::::::::::::==::::::::,,TT,,,T,T,,,,,,TT",
+    "TT,,,,,,,,,,,,,,\",,,,,,,,,,,,,,,,,,,~~,,,,,,::,,,,,T,,,,,,,,,,TT",
+    "TT,,,,,,,,,\"\"\"\"\"\"\"\"\"\"\",T,,,,,,,,,,,,~~,,,,,,::,,,,T,,,,,,,,,,,TT",
+    "TT,,,,,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,T,,,,,,,,~~,,,,,,::,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,T,,,~~,,,,,,::,,,,,,,,,,,,,,,,TT",
+    "TT,,,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,,,,~~,,,,,,::,,,,,,,,,,,,,,,,TT",
+    "TT,,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"T,,T,,,,~~,,,,,,::\"\"\"\"\"\"\",,,,,,,,,TT",
+    "TT,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,T,~~T,,\"\"\"::\"\"\"\"\"\"\"\"\"\",,,,,,TT",
+    "TT,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,,~~,,\"\"\"\"::\"\"\"\"\"\"\"\"\"\"\",,,,,TT",
+    "TT,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,,~~\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,TT",
+    "TT,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,T,~~\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,TT",
+    "TT,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,,~~\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,TT",
+    "TT,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,,~~\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,TT",
+    "TT,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,,~~\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",TT",
+    "TT,,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,,,~~\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,TT",
+    "TT,,,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,,,,~~\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,TT",
+    "TT,,,,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,T,,,,,~~\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,TT",
+    "TT,T,,TT\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,,,,,,~~\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,TT",
+    "TT,,,,,,,,,\"\"\"\"\"D\"\"\"\"\",,,,,,,,,,T,T,~~,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,TT",
+    "TT,,,,,,,,,,,,,,\",,,,,,,TT,,,,,,,,,,~~,,,\"\"\"\"\"\"\"\"\"\"\"\"\"\"\",,,,,,TT",
+    "TT,,,,T,,,,,,,,,T,,,,,,,,,T,,,,,,,,,~~,,,,,,\"\"\"\"\"\"\"\"\",,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,~~,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 0,
+     "y": 21,
+     "w": 1,
+     "h": 2,
+     "n": "Back to Dunston",
+     "to": [
+      "dunston",
+      47,
+      17
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 29,
+     "y": 0,
+     "w": 2,
+     "h": 1,
+     "n": "The path to Deadmill",
+     "to": [
+      "mill",
+      43,
+      15
+     ],
+     "if": "!gate",
+     "say": "The path to Deadmill ends at the edge of a hole."
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 17,
+     "p": "campfire"
+    },
+    {
+     "k": "npc",
+     "x": 12,
+     "y": 18,
+     "id": "frogger"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 16,
+     "p": "cart"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 19,
+     "p": "stone",
+     "look": "A milestone. It has sunk, so that the last thing it tells you is that there are 3 miles to go to nowhere."
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 30,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 28,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 35,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 34,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 42,
+     "y": 33,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 53,
+     "y": 31,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 55,
+     "y": 38,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 45,
+     "y": 39,
+     "p": "reeds"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 33,
+     "p": "bones",
+     "look": "Something that came for a drink. The Downs keep everything, and use none of it."
+    },
+    {
+     "k": "zone",
+     "x": 32,
+     "y": 21,
+     "w": 2,
+     "h": 2,
+     "once": true,
+     "if": "!fashadead",
+     "talk": "wire"
+    },
+    {
+     "k": "trap",
+     "x": 40,
+     "y": 21,
+     "w": 2,
+     "h": 2,
+     "n": "Leaves over a pit of stakes",
+     "dc": 13,
+     "save": "dex",
+     "dmg": "2d6",
+     "dt": "piercing"
+    },
+    {
+     "k": "trap",
+     "x": 36,
+     "y": 21,
+     "w": 1,
+     "h": 2,
+     "n": "A log that turns over when you step on it",
+     "dc": 12,
+     "save": "dex",
+     "dmg": "1d6",
+     "dt": "poison"
+    },
+    {
+     "k": "prop",
+     "x": 44,
+     "y": 13,
+     "p": "stairs",
+     "talk": "tower"
+    },
+    {
+     "k": "prop",
+     "x": 50,
+     "y": 33,
+     "p": "bones",
+     "talk": "aldra"
+    },
+    {
+     "k": "prop",
+     "x": 54,
+     "y": 33,
+     "p": "boulder"
+    },
+    {
+     "k": "prop",
+     "x": 57,
+     "y": 35,
+     "p": "boulder"
+    },
+    {
+     "k": "prop",
+     "x": 56,
+     "y": 32,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 56,
+     "y": 32,
+     "n": "Steps under the mound",
+     "to": [
+      "temple",
+      23,
+      40
+     ],
+     "if": "aldrafound",
+     "say": "A mound of cut grass at the edge of the bog. It is fresher than it ought to be. Look round first: something in the water is floating face down."
+    },
+    {
+     "k": "npc",
+     "x": 53,
+     "y": 28,
+     "id": "fashabog",
+     "hidden": true,
+     "group": "walker"
+    },
+    {
+     "k": "zone",
+     "x": 46,
+     "y": 29,
+     "w": 14,
+     "h": 9,
+     "once": true,
+     "if": "!fashadead",
+     "do": "remove:fasha,set:fashafled,spawn:walker",
+     "say": "\"You walk very loudly,\" says somebody behind you. The farmer from Dunston is standing in the reeds with his sleeves rolled up. The skin of his arms is coming off in long grey strips, and what is under it is green."
+    },
+    {
+     "k": "mon",
+     "x": 39,
+     "y": 18,
+     "m": "suraru",
+     "group": "heard",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 39,
+     "y": 25,
+     "m": "suraru",
+     "group": "heard",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 42,
+     "y": 18,
+     "m": "suraru",
+     "group": "heard",
+     "hidden": true
+    }
+   ]
+  },
+  "temple": {
+   "name": "The Temple of the Fungal Lizards",
+   "mood": "crypt",
+   "rows": [
+    "####################################################",
+    "####################################################",
+    "####################################################",
+    "##########################.........#################",
+    "##########################.........###...........###",
+    "##########################.......................###",
+    "##########################.......................###",
+    "##########################.........###...........###",
+    "##########################.........###...........###",
+    "######################################...........###",
+    "##################............#.....##...........###",
+    "##################............#.....##...........###",
+    "##################...............................###",
+    "##################...............................###",
+    "##################............#.....##...........###",
+    "##################............#.....##...........###",
+    "##################............########...........###",
+    "########..........#####..#############...........###",
+    "########..........###......###########...........###",
+    "########..........###......###########...........###",
+    "########..........###......###########...........###",
+    "########...................#########################",
+    "########...................#########################",
+    "########..........###......#########################",
+    "########..........###......#########################",
+    "###########..########......#########################",
+    "###########..########......#########..........######",
+    "###########..##########..###########..........######",
+    "###########..###................####..........######",
+    "##########.....#................####..........######",
+    "##########....................................######",
+    "##########.....#..............................######",
+    "################................####..........######",
+    "################................####..........######",
+    "#######################..###########..........######",
+    "#######################..###########################",
+    "#######################..###########################",
+    "###################..........#######################",
+    "###################..........#######################",
+    "###################..........#######################",
+    "###################..........#######################",
+    "###################..........#######################",
+    "###################..........#######################",
+    "####################################################",
+    "####################################################",
+    "####################################################"
+   ],
+   "things": [
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 42,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 23,
+     "y": 42,
+     "w": 2,
+     "h": 1,
+     "n": "Up to the bog",
+     "to": [
+      "fens",
+      54,
+      30
+     ]
+    },
+    {
+     "k": "chest",
+     "x": 20,
+     "y": 41,
+     "n": "Diamond lamps in the wall",
+     "items": [
+      "lamp*2"
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 39,
+     "p": "altar",
+     "talk": "statues"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 37,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 27,
+     "y": 37,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 27,
+     "y": 42,
+     "p": "pillar"
+    },
+    {
+     "k": "door",
+     "x": 23,
+     "y": 34,
+     "w": 2,
+     "n": "Ribbed door"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 28,
+     "p": "bookshelf",
+     "look": "Scrolls made of something like eggshell. They fall to bits as you breathe on them."
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 28,
+     "p": "bookshelf",
+     "look": "Scrolls made of something like eggshell. They fall to bits as you breathe on them."
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 28,
+     "p": "bookshelf",
+     "look": "Scrolls made of something like eggshell. They fall to bits as you breathe on them."
+    },
+    {
+     "k": "chest",
+     "x": 30,
+     "y": 28,
+     "n": "Tube of scaled leather",
+     "items": [
+      "watersnatch"
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 32,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 32,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 27,
+     "y": 32,
+     "p": "tomb"
+    },
+    {
+     "k": "chest",
+     "x": 29,
+     "y": 33,
+     "n": "Row of urns",
+     "items": [
+      "mummybird"
+     ]
+    },
+    {
+     "k": "door",
+     "x": 15,
+     "y": 30,
+     "n": "Seam in the wall",
+     "secret": 14,
+     "known": "seams"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 30,
+     "p": "bones",
+     "look": "A tall skeleton with a beak and a red crest. Its throat has been torn out. It died with its knife in its hand, running *away* from its pets."
+    },
+    {
+     "k": "chest",
+     "x": 11,
+     "y": 31,
+     "n": "Under the rubble",
+     "items": [
+      "curveddagger",
+      "mooncloth"
+     ]
+    },
+    {
+     "k": "door",
+     "x": 11,
+     "y": 25,
+     "w": 2,
+     "n": "Seam in the wall",
+     "secret": 14,
+     "known": "seams"
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 27,
+     "p": "sac",
+     "look": "The sac has burst. From the inside. Weeks ago."
+    },
+    {
+     "k": "prop",
+     "x": 43,
+     "y": 28,
+     "p": "sac",
+     "look": "The sac has burst. From the inside. Weeks ago."
+    },
+    {
+     "k": "prop",
+     "x": 41,
+     "y": 32,
+     "p": "sac",
+     "talk": "nodule"
+    },
+    {
+     "k": "mon",
+     "x": 42,
+     "y": 31,
+     "m": "suraru",
+     "n": "Hatchling",
+     "group": "hatch",
+     "hidden": true
+    },
+    {
+     "k": "chest",
+     "x": 45,
+     "y": 34,
+     "n": "A dead man's pack",
+     "items": [
+      "potion2",
+      "antitoxin"
+     ],
+     "gold": 35
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 20,
+     "p": "stone",
+     "look": "Carvings. Something like a beetle falls out of the sky. Tall people with beaks climb out of it, with lizards on leads. In the last picture everybody else is kneeling. In the *very* last picture, scratched in later and by a worse artist, the lizards are not on leads.",
+     "do": "set:seams"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 23,
+     "p": "stone",
+     "look": "Carvings. Something like a beetle falls out of the sky. Tall people with beaks climb out of it, with lizards on leads. In the last picture everybody else is kneeling. In the *very* last picture, scratched in later and by a worse artist, the lizards are not on leads.",
+     "do": "set:seams"
+    },
+    {
+     "k": "mon",
+     "x": 24,
+     "y": 22,
+     "m": "suraru",
+     "group": "hall"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 20,
+     "p": "well",
+     "look": "Hundreds of feet deep. Two thousand years of rubbish look back at you."
+    },
+    {
+     "k": "trap",
+     "x": 15,
+     "y": 18,
+     "w": 2,
+     "h": 2,
+     "n": "A grating under a nozzle",
+     "dc": 14,
+     "save": "dex",
+     "dmg": "2d6",
+     "dt": "fire"
+    },
+    {
+     "k": "chest",
+     "x": 9,
+     "y": 18,
+     "n": "Behind the grating",
+     "items": [
+      "garnet*2",
+      "potion"
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 10,
+     "p": "altar",
+     "talk": "board"
+    },
+    {
+     "k": "prop",
+     "x": 28,
+     "y": 11,
+     "p": "pillar",
+     "talk": "pad"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 11,
+     "p": "pillar"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 15,
+     "p": "pillar"
+    },
+    {
+     "k": "door",
+     "x": 30,
+     "y": 12,
+     "w": 1,
+     "h": 2,
+     "n": "Humming air",
+     "if": "fieldoff",
+     "say": "There is nothing there. There is nothing there, and it throws you back into the room, and your teeth ache. Something in here must turn it off."
+    },
+    {
+     "k": "mon",
+     "x": 20,
+     "y": 14,
+     "m": "suraru",
+     "group": "drawn",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 27,
+     "y": 15,
+     "m": "suraru",
+     "group": "drawn",
+     "hidden": true
+    },
+    {
+     "k": "trap",
+     "x": 33,
+     "y": 12,
+     "w": 2,
+     "h": 2,
+     "n": "A nozzle in the ceiling",
+     "dc": 14,
+     "save": "dex",
+     "dmg": "3d6",
+     "dt": "fire"
+    },
+    {
+     "k": "zone",
+     "x": 38,
+     "y": 11,
+     "w": 4,
+     "h": 4,
+     "once": true,
+     "if": "!reborn",
+     "talk": "brood"
+    },
+    {
+     "k": "zone",
+     "x": 38,
+     "y": 11,
+     "w": 5,
+     "h": 5,
+     "once": true,
+     "if": "reborn",
+     "talk": "queen"
+    },
+    {
+     "k": "npc",
+     "x": 43,
+     "y": 10,
+     "id": "sa",
+     "if": "!reborn"
+    },
+    {
+     "k": "npc",
+     "x": 44,
+     "y": 15,
+     "id": "sb",
+     "if": "!reborn"
+    },
+    {
+     "k": "prop",
+     "x": 41,
+     "y": 18,
+     "p": "sac",
+     "look": "It is twice as big as the others, and it has a pulse."
+    },
+    {
+     "k": "mon",
+     "x": 42,
+     "y": 17,
+     "m": "imperator",
+     "group": "imp",
+     "hidden": true
+    },
+    {
+     "k": "prop",
+     "x": 46,
+     "y": 6,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 45,
+     "y": 18,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 47,
+     "y": 13,
+     "p": "bones"
+    },
+    {
+     "k": "npc",
+     "x": 47,
+     "y": 8,
+     "id": "nicolas",
+     "if": "nictaken,!heart2"
+    },
+    {
+     "k": "npc",
+     "x": 47,
+     "y": 8,
+     "id": "franz",
+     "if": "franztaken,!heart2"
+    },
+    {
+     "k": "npc",
+     "x": 43,
+     "y": 9,
+     "id": "queen",
+     "if": "reborn"
+    },
+    {
+     "k": "mon",
+     "x": 41,
+     "y": 7,
+     "m": "suraru",
+     "group": "guard",
+     "if": "reborn"
+    },
+    {
+     "k": "mon",
+     "x": 45,
+     "y": 12,
+     "m": "suraru",
+     "group": "guard",
+     "if": "reborn"
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 7,
+     "p": "pillar",
+     "talk": "window",
+     "if": "!reborn"
+    },
+    {
+     "k": "door",
+     "x": 36,
+     "y": 5,
+     "w": 1,
+     "h": 2,
+     "n": "Metal door with a hooked slot",
+     "lock": 19,
+     "key": "curveddagger"
+    },
+    {
+     "k": "zone",
+     "x": 31,
+     "y": 3,
+     "w": 4,
+     "h": 6,
+     "once": true,
+     "if": "!reborn,!vukdead",
+     "talk": "vuk"
+    },
+    {
+     "k": "npc",
+     "x": 28,
+     "y": 5,
+     "id": "vuk",
+     "if": "!reborn"
+    },
+    {
+     "k": "npc",
+     "x": 29,
+     "y": 6,
+     "id": "vukw",
+     "hidden": true,
+     "group": "fading"
+    },
+    {
+     "k": "prop",
+     "x": 27,
+     "y": 7,
+     "p": "prism",
+     "talk": "prism"
+    }
+   ]
+  }
+ },
+ "people": {
+  "trellis": {
+   "name": "Reeve Trellis",
+   "talk": "trellis",
+   "shop": [
+    "potion",
+    "antitoxin",
+    "longsword",
+    "mace",
+    "shield",
+    "chainshirt",
+    "scalemail",
+    "studded",
+    "longbow",
+    "lightcrossbow",
+    "dagger",
+    "scrollsleep",
+    "scrollbless",
+    "potion2"
+   ],
+   "look": {
+    "hair": "#4a3322",
+    "cloth": "#7a2a3f",
+    "cloak": "#2f2530"
+   }
+  },
+  "drum": {
+   "name": "Drum",
+   "talk": "drum",
+   "look": {
+    "hair": "#6b4023",
+    "hairstyle": "curly",
+    "cloth": "#5a6a4a"
+   }
+  },
+  "flavia": {
+   "name": "Flavia",
+   "talk": "flavia",
+   "look": {
+    "female": 1,
+    "stout": 1,
+    "hair": "#2c211c",
+    "hairstyle": "bun",
+    "cloth": "#c9bd97",
+    "cloth2": "#7a3038"
+   }
+  },
+  "giva": {
+   "name": "Giva",
+   "talk": "giva",
+   "look": {
+    "female": 1,
+    "hair": "#d9dcd8",
+    "hairstyle": "bun",
+    "cloth": "#5b3f73",
+    "cloak": "#3a2a4a"
+   }
+  },
+  "franz": {
+   "name": "Franz the chandler",
+   "talk": "franz",
+   "look": {
+    "hair": "#d3a653",
+    "cloth": "#8a6a2c"
+   }
+  },
+  "jandy": {
+   "name": "A plump man",
+   "talk": "jandy",
+   "look": {
+    "stout": 1,
+    "hair": "#9a9088",
+    "hairstyle": "bald",
+    "cloth": "#35566b",
+    "cloth2": "#223644"
+   }
+  },
+  "jandyhome": {
+   "name": "Jandy",
+   "talk": "jandyhome",
+   "look": {
+    "stout": 1,
+    "hair": "#9a9088",
+    "hairstyle": "bald",
+    "cloth": "#35566b",
+    "cloth2": "#223644"
+   }
+  },
+  "berk": {
+   "name": "Berk",
+   "talk": "berk",
+   "look": {
+    "hair": "#a5522a",
+    "beard": 1,
+    "cloth": "#6a5a3a"
+   }
+  },
+  "carter": {
+   "name": "A woman with a cart",
+   "talk": "carter",
+   "mon": "bandit",
+   "look": {
+    "female": 1,
+    "hair": "#3a2a20",
+    "hairstyle": "long",
+    "cloth": "#8a9a8a",
+    "gear": null
+   },
+   "dies": "set:carterdone"
+  },
+  "frogger": {
+   "name": "Tam the frog-catcher",
+   "talk": "frogger",
+   "shop": [
+    "potion",
+    "antitoxin"
+   ],
+   "look": {
+    "hair": "#6b4023",
+    "beard": 1,
+    "cloth": "#4f5f3a",
+    "cloak": "#3a4a2c"
+   }
+  },
+  "fasha": {
+   "name": "Fasha",
+   "talk": "fasha",
+   "mon": "fasham",
+   "look": {
+    "hair": "#5a4a30",
+    "cloth": "#5a4a34",
+    "skin": "#a9a878"
+   },
+   "dies": "set:fashadead,give:eye,quest:butcher=sump",
+   "purse": 40
+  },
+  "fashabog": {
+   "name": "Fasha",
+   "talk": "fasha",
+   "mon": "fasham",
+   "look": {
+    "hair": "#5a4a30",
+    "cloth": "#5a4a34",
+    "skin": "#7f9160"
+   },
+   "dies": "set:fashadead,give:eye",
+   "purse": 40
+  },
+  "anna": {
+   "name": "Annafranax",
+   "talk": "anna",
+   "mon": "witch",
+   "look": {
+    "female": 1,
+    "hair": "#8a3a1c",
+    "hairstyle": "long",
+    "cloth": "#2f4a34",
+    "cloak": "#1f3324",
+    "skin": "#b5b98a"
+   },
+   "dies": "set:gatesafe,set:witchdead,xp:150"
+  },
+  "sa": {
+   "name": "Suraru",
+   "mon": "suraru",
+   "talk": "brood",
+   "dies": "spawn:imp"
+  },
+  "sb": {
+   "name": "Suraru",
+   "mon": "suraru",
+   "talk": "brood"
+  },
+  "vuk": {
+   "name": "Vuk",
+   "talk": "vuk",
+   "mon": "ash",
+   "dies": "set:vukdown,xp:200"
+  },
+  "vukw": {
+   "name": "Vuk, coming apart",
+   "mon": "ashweak",
+   "dies": "set:vukdead,xp:400,quest:butcher=done"
+  },
+  "queen": {
+   "name": "Vuk, the Queen Reborn",
+   "talk": "queen",
+   "mon": "vukqueen",
+   "dies": "set:vukdown,xp:400"
+  },
+  "nicolas": {
+   "name": "Nicolas Wray",
+   "companion": true,
+   "cls": "fighter",
+   "race": "human",
+   "talk": "nicolas",
+   "bio": "A traveller who was only stopping for one night.",
+   "look": {
+    "hair": "#3a2a20",
+    "beard": 1,
+    "cloth": "#3f5f7a",
+    "cloak": "#2b3a30"
+   },
+   "skills": [
+    "athletics",
+    "perception"
+   ]
+  },
+  "corsetta": {
+   "name": "Corsetta Finn",
+   "companion": true,
+   "cls": "rogue",
+   "race": "halfling",
+   "talk": "corsetta",
+   "bio": "The town weaver, who notices threads.",
+   "look": {
+    "female": 1,
+    "hair": "#a5522a",
+    "hairstyle": "bun",
+    "cloth": "#7a3d4a"
+   },
+   "skills": [
+    "stealth",
+    "investigation",
+    "perception",
+    "sleight of hand"
+   ]
+  },
+  "oxbow": {
+   "name": "Oxbow",
+   "companion": true,
+   "cls": "cleric",
+   "race": "hilldwarf",
+   "talk": "oxbow",
+   "bio": "Acolyte of Rivulus. She has drowned once, and recommends it.",
+   "look": {
+    "female": 1,
+    "hair": "#35545a",
+    "hairstyle": "braids",
+    "cloth": "#dfe5e0",
+    "cloth2": "#3f7a86"
+   },
+   "skills": [
+    "religion",
+    "insight",
+    "medicine"
+   ]
+  },
+  "beju": {
+   "name": "Beju",
+   "companion": true,
+   "cls": "wizard",
+   "race": "highelf",
+   "talk": "beju",
+   "bio": "A widower. He has a great many books, and nobody to read bits out to.",
+   "look": {
+    "hair": "#d9dcd8",
+    "hairstyle": "long",
+    "cloth": "#35566b",
+    "cloth2": "#1f3340"
+   },
+   "skills": [
+    "arcana",
+    "history",
+    "investigation"
+   ]
+  }
+ },
+ "talks": {
+  "flavia": {
+   "open": [
+    {
+     "if": "vukdead",
+     "to": "over"
+    },
+    {
+     "if": "quest:butcher",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Shop is open,\" says the butcher's wife, to the wall behind you. Then she looks at you properly. \"You are not from here. Good. People from here keep bringing me *pies*. My husband has been gone two weeks, and I am a butcher, and they bring me pies.\"",
+     "say": [
+      {
+       "text": "\"Tell us about the night he went.\"",
+       "to": "night"
+      },
+      {
+       "text": "\"We will find him.\"",
+       "to": "job"
+      }
+     ],
+     "who": "flavia"
+    },
+    "night": {
+     "text": "\"He was at his desk, doing the accounts. I went up to bed. In the morning his candle was burnt down and his sum was not finished. Aldra *never* left a sum.\" She touches her own collarbone. \"And his pendant is gone. Three waves, in silver. He always took it off to sleep. So he did not sleep.\"",
+     "say": [
+      {
+       "text": "\"We will find him.\"",
+       "to": "job"
+      },
+      {
+       "text": "\"Who would want to hurt him?\"",
+       "to": "who"
+      }
+     ],
+     "who": "flavia"
+    },
+    "who": {
+     "text": "\"Nobody! He gave people the good end of the ham!\" She thinks. \"There is a man at Dunston, Fasha. He used to be nothing, you would not notice him in a chair. Now he walks about at night. But Aldra never so much as spoke to him.\"",
+     "say": [
+      {
+       "text": "\"We will find him.\"",
+       "to": "job"
+      }
+     ],
+     "who": "flavia"
+    },
+    "job": {
+     "text": "\"The Tideborn will give you four hundred gold, and so will I, in sausages. Sit at his desk. See what he saw.\" She picks up the cleaver, and puts it down again. \"And be *quick*. Others have gone since. It is always the second night. Everybody knows it, and nobody will say it.\"",
+     "say": [
+      {
+       "text": "\"We will start at the desk.\"",
+       "do": "quest:butcher=look"
+      }
+     ],
+     "who": "flavia"
+    },
+    "again": {
+     "text": "\"Have you found him?\"",
+     "say": [
+      {
+       "text": "\"Is this his pendant?\"",
+       "to": "pendant",
+       "do": "set:pendantshown",
+       "if": "item:pendant,!pendantshown"
+      },
+      {
+       "text": "\"We found him, Flavia. He is in the bog, by the fens.\"",
+       "to": "body",
+       "do": "set:toldbody",
+       "if": "aldrafound,!toldbody"
+      },
+      {
+       "text": "\"It is over. The thing that did it is dead.\"",
+       "to": "over",
+       "if": "vukdead"
+      },
+      {
+       "text": "\"Somebody has been using that trapdoor.\"",
+       "to": "trap",
+       "if": "alley"
+      },
+      {
+       "text": "\"Not yet.\""
+      }
+     ],
+     "who": "flavia"
+    },
+    "trap": {
+     "text": "\"Under the inn? That is the Reeve's. He said it was rusted shut.\" She says it slowly, and you can watch it reach her. \"He said so to *Aldra*. Aldra was going to oil it for him.\"",
+     "say": [
+      {
+       "text": "\"We will be back.\""
+      }
+     ],
+     "who": "flavia"
+    },
+    "pendant": {
+     "text": "She takes it and holds it in her shut hand. \"Where,\" she says. You tell her: a stove, in a farmhouse in Dunston. \"Then you do not need *me* to tell you what to do,\" says Flavia.",
+     "say": [
+      {
+       "text": "\"We will be back.\""
+      }
+     ],
+     "who": "flavia"
+    },
+    "body": {
+     "text": "She does not sit down. \"In the water,\" she says. \"He would have liked that. He would have liked that bit.\" And, after a while: \"Who *needs* a heart?\"",
+     "say": [
+      {
+       "text": "\"We are going to go and ask it.\""
+      }
+     ],
+     "who": "flavia"
+    },
+    "over": {
+     "text": "You tell her all of it. The stairs, the beetle, the queen made of ash. \"So it was nothing he *did*,\" says Flavia. \"He looked up from his sums.\" She finds the page, and picks up his pen, and finishes the addition. Then she looks at the window. \"And that poor tithe man? They say he is at the mill.\"",
+     "say": [
+      {
+       "text": "\"He is home. He is at the inn, asking for soup.\"",
+       "do": "gold:400,xp:400,end:calm",
+       "if": "jandysafe,!prismtaken"
+      },
+      {
+       "text": "\"The mill is safe. That is over as well.\"",
+       "do": "gold:400,xp:400,end:calm",
+       "if": "gatesafe,!jandysafe,!prismtaken"
+      },
+      {
+       "text": "\"All safe.\" You do not mention the blue stone in your pack.",
+       "do": "gold:400,xp:300,end:keepsake",
+       "if": "gatesafe,prismtaken"
+      },
+      {
+       "text": "\"The mill has gone. We were too late for that one.\"",
+       "do": "gold:400,xp:300,end:gate",
+       "if": "gate,!prismtaken"
+      },
+      {
+       "text": "\"The mill has gone.\" You do not mention the blue stone in your pack.",
+       "do": "gold:400,xp:200,end:keepsake",
+       "if": "gate,prismtaken"
+      },
+      {
+       "text": "\"We are going there now.\"",
+       "if": "!gate,!gatesafe"
+      },
+      {
+       "text": "\"That was never our job. We are finished here.\"",
+       "do": "gold:400,xp:200,end:gate",
+       "if": "!gate,!gatesafe"
+      }
+     ],
+     "who": "flavia"
+    }
+   }
+  },
+  "trellis": {
+   "open": [
+    {
+     "if": "owned",
+     "to": "sorry"
+    },
+    {
+     "if": "bribed",
+     "to": "quiet"
+    },
+    {
+     "if": "quest:butcher",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Welcome, welcome, welcome, ah,\" says the handsome man behind the bar, and waits for you to tell him your name, and forgets it. \"Trellis. Reeve, landlord, and general dogsbody. Terrible business, all this. We are *all* praying for, ah. The butcher.\"",
+     "say": [
+      {
+       "text": "\"We are looking for Aldra.\"",
+       "to": "aldra"
+      },
+      {
+       "text": "\"Who else is missing?\"",
+       "to": "jandy"
+      },
+      {
+       "text": "\"What do you sell?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Later.\""
+      }
+     ],
+     "who": "trellis"
+    },
+    "aldra": {
+     "text": "\"Gone to the Tideborn, I should think. They drown people, you know. For *fun*.\" He polishes a clean spot. \"I would leave it alone. Widows, and so on.\"",
+     "say": [
+      {
+       "text": "\"And the trapdoor in the alley?\"",
+       "to": "trap",
+       "if": "alley"
+      },
+      {
+       "text": "He is frightened. Of what? (Insight)",
+       "skill": "insight",
+       "dc": 12,
+       "fail": "smooth",
+       "to": "fear"
+      },
+      {
+       "text": "\"Who else is missing?\"",
+       "to": "jandy"
+      }
+     ],
+     "who": "trellis"
+    },
+    "smooth": {
+     "text": "He has a lovely smile. It tells you nothing at all.",
+     "say": [
+      {
+       "text": "\"Later.\""
+      }
+     ],
+     "who": "trellis"
+    },
+    "fear": {
+     "text": "Not of you. When you said *Aldra* he looked at the cellar door, and when he looked back his hands were shaking. He has done something small and mean. And somebody standing next to him, at the time, did something else.",
+     "say": [
+      {
+       "text": "\"Later.\"",
+       "do": "set:fearful"
+      }
+     ],
+     "who": "trellis"
+    },
+    "trap": {
+     "text": "\"Rusted shut,\" says Trellis. \"For years.\" There is fresh grease on his cuff.",
+     "say": [
+      {
+       "text": "\"Later.\""
+      }
+     ],
+     "who": "trellis"
+    },
+    "jandy": {
+     "text": "\"The tithe man. Jumpy, or Jandal. He did not come for the tithe. Now, *that* matters! The Cities pay two hundred in gold to whoever finds him, and if the tithe is late it is *I* who... Ask the boy. He did his room.\"",
+     "say": [
+      {
+       "text": "\"We will find him.\"",
+       "do": "quest:tithe=look"
+      },
+      {
+       "text": "\"Later.\""
+      }
+     ],
+     "who": "trellis"
+    },
+    "again": {
+     "text": "\"Ah! It is, ah. *You*.\"",
+     "say": [
+      {
+       "text": "Put both ledgers on the bar. \"These do not match.\"",
+       "to": "caught",
+       "if": "item:blackbook,item:trueledger"
+      },
+      {
+       "text": "Put the scrivener's record next to his black book. \"These do not match.\"",
+       "to": "caught",
+       "if": "item:blackbook,item:jandyrecord"
+      },
+      {
+       "text": "\"We are still looking for Aldra.\"",
+       "to": "aldra"
+      },
+      {
+       "text": "\"What do you sell?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Later.\""
+      }
+     ],
+     "who": "trellis"
+    },
+    "caught": {
+     "text": "He turns the pages, and the charm goes out of him like water out of a boot. \"A bit off the top,\" he says. \"Everybody does it. It was only ever *blankets*. Fasha carried the sacks. I never touched the butcher. He followed us, that night. I heard Fasha go back for him. I have a daughter in the Cities. What would *you* have done?\"",
+     "say": [
+      {
+       "text": "\"Where does Fasha take them?\"",
+       "to": "where",
+       "do": "set:trellisknows,xp:150,quest:butcher=fasha"
+      }
+     ],
+     "who": "trellis"
+    },
+    "where": {
+     "text": "\"I do not *know*! He comes back wet, with reeds on him. He says that she is nearly finished. I have not asked who.\" He puts a purse on the bar. His hand stays on it. \"A hundred and fifty. And nobody need read anything aloud. Please.\"",
+     "say": [
+      {
+       "text": "Take the purse. \"Nobody will hear it from us.\"",
+       "to": "paid",
+       "do": "gold:150,set:bribed,like:corsetta-2,like:oxbow-1"
+      },
+      {
+       "text": "\"You will tell Flavia yourself. Tonight.\"",
+       "to": "tell",
+       "do": "set:owned,xp:100,like:corsetta+2,like:oxbow+1,like:nicolas+1"
+      }
+     ],
+     "who": "trellis"
+    },
+    "paid": {
+     "text": "\"You are a *gentleman*,\" says Reeve Trellis, \"or whatever it is you are.\"",
+     "say": [
+      {
+       "text": "Leave him."
+      }
+     ],
+     "who": "trellis"
+    },
+    "tell": {
+     "text": "He looks at the door for a long time. It is only twenty steps across the alley. \"She will have the cleaver,\" he says. \"Yes,\" you say. He goes and gets his hat.",
+     "say": [
+      {
+       "text": "Watch him go."
+      }
+     ],
+     "who": "trellis"
+    },
+    "sorry": {
+     "text": "\"She did not use the cleaver,\" says Trellis. He looks ten years older, and he has remembered your name. \"She gave me a *pie*. I do not know what to do with it.\"",
+     "say": [
+      {
+       "text": "\"Eat it.\""
+      },
+      {
+       "text": "\"What do you sell?\"",
+       "do": "shop"
+      }
+     ],
+     "who": "trellis"
+    },
+    "quiet": {
+     "text": "\"We understand one another,\" says Trellis, and pours you something.",
+     "say": [
+      {
+       "text": "\"What do you sell?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Later.\""
+      }
+     ],
+     "who": "trellis"
+    }
+   }
+  },
+  "drum": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"We open at three,\" says the boy, who is open. \"Is it about the ghost, or the butcher, or are you just *like* that?\"",
+     "say": [
+      {
+       "text": "\"Whose wagon is that outside?\"",
+       "to": "wagon"
+      },
+      {
+       "text": "\"What ghost?\"",
+       "to": "ghost"
+      },
+      {
+       "text": "\"We need the key to the cellar.\"",
+       "to": "key",
+       "if": "alley,!item:cellarkey"
+      },
+      {
+       "text": "\"Nothing.\""
+      }
+     ],
+     "who": "drum"
+    },
+    "wagon": {
+     "text": "\"Jandy's. The tithe man. Supposed to have left a week ago. His horse is still here. I do not think he would leave his *horse*. He talks to it.\" He shrugs, not very well. \"My aunt Giva is laying out the good glasses for him every night. It is horrible.\"",
+     "say": [
+      {
+       "text": "\"What ghost?\"",
+       "to": "ghost",
+       "do": "quest:tithe=look"
+      },
+      {
+       "text": "\"Thank you.\"",
+       "do": "quest:tithe=look"
+      }
+     ],
+     "who": "drum"
+    },
+    "ghost": {
+     "text": "\"That is fifteen gold.\" He holds your eye. \"I am saving up to *leave*.\"",
+     "say": [
+      {
+       "text": "Give him fifteen gold.",
+       "to": "told",
+       "do": "gold:-15,set:paiddrum",
+       "if": "gold>=15"
+      },
+      {
+       "text": "\"Somebody may be dying, Drum.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 12,
+       "fail": "no",
+       "to": "told"
+      },
+      {
+       "text": "\"Another time.\""
+      }
+     ],
+     "who": "drum"
+    },
+    "no": {
+     "text": "\"Somebody is *always* dying. It is still fifteen.\"",
+     "say": [
+      {
+       "text": "Give him fifteen gold.",
+       "to": "told",
+       "do": "gold:-15",
+       "if": "gold>=15"
+      },
+      {
+       "text": "\"Another time.\""
+      }
+     ],
+     "who": "drum"
+    },
+    "told": {
+     "text": "\"There is a game. You stand on Old Mill Road with your back to Deadmill, and whoever runs last wins. I won. I heard a *pop*. I turned round, and a man walked out of the mill, and the ground ate him.\" He has stopped being sarcastic. \"And then I heard the door open again.\"",
+     "say": [
+      {
+       "text": "\"We will go and look.\"",
+       "do": "quest:tithe=mill,xp:50"
+      }
+     ],
+     "who": "drum"
+    },
+    "key": {
+     "text": "\"The Reeve would skin me.\" He looks at the office, and at the six good shirts drying by the fire, and at his own. \"It is on the nail. I am going to go and look at that wall over there for a bit.\"",
+     "say": [
+      {
+       "text": "Take it off the nail.",
+       "do": "give:cellarkey"
+      }
+     ],
+     "who": "drum"
+    }
+   }
+  },
+  "giva": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"You are not him,\" says the old woman, and nearly shuts the purple door on you. \"Well, you are in now. Do not sit there. That is *his* glass.\"",
+     "say": [
+      {
+       "text": "\"Whose?\"",
+       "to": "his"
+      },
+      {
+       "text": "\"Do you know anything about the fens?\"",
+       "to": "fens"
+      },
+      {
+       "text": "\"There was writing on the mill wheel.\" Draw it for her.",
+       "to": "script",
+       "if": "sawscript"
+      },
+      {
+       "text": "\"We found Jandy.\"",
+       "to": "found",
+       "if": "jandysafe"
+      },
+      {
+       "text": "\"Sorry to bother you.\""
+      }
+     ],
+     "who": "giva"
+    },
+    "his": {
+     "text": "\"Jandy. He writes down what I say. *I* have been saying it for eighty years, and he is the first one who brought a pencil. He was going to look at the old mills, and then come to say goodbye. A week ago.\" She straightens the glass. \"I expect that he was busy.\"",
+     "say": [
+      {
+       "text": "\"We will look at the mills.\"",
+       "do": "quest:tithe=mill"
+      },
+      {
+       "text": "\"Do you know anything about the fens?\"",
+       "to": "fens"
+      }
+     ],
+     "who": "giva"
+    },
+    "fens": {
+     "text": "\"White Tower. Nobody goes. My gran said that it was the last thing we built before the beetle came down, and she would not say what beetle. South of it there is a sump where the creek goes to die. Animals go in. They *keep*.\" She sniffs. \"That Fasha asked me about it, last spring. He did not use to ask about things.\"",
+     "say": [
+      {
+       "text": "\"Thank you.\"",
+       "do": "set:givaknows"
+      }
+     ],
+     "who": "giva"
+    },
+    "script": {
+     "text": "She does not need her spectacles. \"*To prime, turn against the clock.* That is miller's cant. Two of you to push. If you turn it the *other* way, you will bring the roof down, so I would not.\"",
+     "say": [
+      {
+       "text": "\"Thank you.\"",
+       "do": "set:script"
+      }
+     ],
+     "who": "giva"
+    },
+    "found": {
+     "text": "\"Did you,\" says Giva. She has put a shawl on. The bottle is open. \"Well, he is *late*,\" she says, and shuts the purple door, and you can hear her laughing.",
+     "say": [
+      {
+       "text": "Leave them to it."
+      }
+     ],
+     "who": "giva"
+    }
+   }
+  },
+  "franz": {
+   "open": [
+    {
+     "if": "franztaken",
+     "to": "tied"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Candles,\" says the chandler. \"Everybody wants them now. Nobody wants to be in the dark. It has been my best month, and I cannot sleep.\"",
+     "say": [
+      {
+       "text": "\"Who buys the most?\"",
+       "to": "most"
+      },
+      {
+       "text": "\"Lock your door.\""
+      }
+     ],
+     "who": "franz"
+    },
+    "most": {
+     "text": "\"The Reeve. Forty at a time, for his cellar. I asked what he reads down there. He said *poetry*.\" Franz thinks about that. \"He does not look like poetry.\"",
+     "say": [
+      {
+       "text": "\"No. He does not.\""
+      }
+     ],
+     "who": "franz"
+    },
+    "tied": {
+     "text": "The chandler has been hung on a hook, like one of his own candles. \"It is dark,\" he says. \"It has been dark the whole time.\"",
+     "say": [
+      {
+       "text": "Cut him down, and give him a light.",
+       "to": "up",
+       "do": "set:saved,xp:150"
+      }
+     ],
+     "who": "franz"
+    },
+    "up": {
+     "text": "He holds the torch in both hands, like a cup. \"I can find the way out,\" he says. \"I can find it if I have *this*.\"",
+     "say": [
+      {
+       "text": "\"Go. Do not stop until you get home.\"",
+       "do": "remove:franz"
+      }
+     ],
+     "who": "franz"
+    }
+   }
+  },
+  "jandy": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "He steps out of the door, and looks over his shoulder. \"How odd,\" he says. \"I could have sworn...\" He shrugs, and turns towards the soft green grass.",
+     "say": [
+      {
+       "text": "Grab him! (Athletics)",
+       "skill": "athletics",
+       "dc": 13,
+       "fail": "gone",
+       "to": "got"
+      },
+      {
+       "text": "\"Jandy! Giva is waiting for you!\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 12,
+       "fail": "gone",
+       "to": "stop"
+      },
+      {
+       "text": "Do nothing, and watch.",
+       "to": "gone"
+      }
+     ],
+     "who": "jandy"
+    },
+    "gone": {
+     "text": "You are not quick enough. He goes down without a sound, still looking puzzled. *Click*, says something in the mill. The door opens. \"How odd,\" says the plump man, looking over his shoulder.",
+     "say": [
+      {
+       "text": "Grab him! (Athletics)",
+       "skill": "athletics",
+       "dc": 12,
+       "fail": "gone2",
+       "to": "got"
+      },
+      {
+       "text": "\"Jandy! Giva is waiting for you!\"",
+       "to": "stop"
+      },
+      {
+       "text": "Step away. You need to think about this."
+      }
+     ],
+     "who": "jandy"
+    },
+    "gone2": {
+     "text": "You get his sleeve. He goes down without it. *Click*. The door opens. He has both sleeves. \"How odd,\" he says.",
+     "say": [
+      {
+       "text": "\"Jandy! Giva is waiting for you!\"",
+       "to": "stop"
+      },
+      {
+       "text": "Step away. You need to think about this."
+      }
+     ],
+     "who": "jandy"
+    },
+    "got": {
+     "text": "You pull him over backwards on to the step. Under the mill something winds itself up, and up, and finds it has nobody to spend it on, and *stops*. \"I beg your pardon!\" says the plump man. \"I was only going to look at the...\" He sees your faces. \"How long,\" he says, \"have I been looking at it?\"",
+     "say": [
+      {
+       "text": "\"A week. Come away from the grass.\"",
+       "to": "safe",
+       "do": "set:jandysafe,set:gatesafe,xp:250,quest:tithe=home"
+      }
+     ],
+     "who": "jandy"
+    },
+    "stop": {
+     "text": "He stops, with one foot in the air. \"Is it *Thursday*?\" says Jandy. Under the mill something winds itself up, and up, and finds it has nobody to spend it on, and stops.",
+     "say": [
+      {
+       "text": "\"It is well past Thursday. Come away from the grass.\"",
+       "to": "safe",
+       "do": "set:jandysafe,set:gatesafe,xp:250,quest:tithe=home"
+      }
+     ],
+     "who": "jandy"
+    },
+    "safe": {
+     "text": "He will not let you help him. He picks his way round the edge of the soft ground, holding his hat, and then he begins to run. \"The *wine* will be open,\" you hear him say.",
+     "say": [
+      {
+       "text": "Let him go.",
+       "do": "remove:jandy"
+      }
+     ],
+     "who": "jandy"
+    }
+   }
+  },
+  "jandyhome": {
+   "open": [
+    {
+     "if": "jandypaid",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"I am told that I drowned some twenty thousand times,\" says the scrivener. \"I have written that down. I do not know what to put *next*.\" He is having soup. \"The Cities owe you two hundred, and I owe you rather more.\"",
+     "say": [
+      {
+       "text": "\"We have the Reeve's true ledger. You should see it.\"",
+       "to": "book",
+       "do": "take:trueledger,set:booked,gold:200,xp:150",
+       "if": "item:trueledger,!booked"
+      },
+      {
+       "text": "\"Go and see Giva.\"",
+       "to": "giva",
+       "do": "gold:200"
+      }
+     ],
+     "who": "jandyhome"
+    },
+    "book": {
+     "text": "He reads it the way other people eat. \"Oh, the *stupid* man,\" he says at last, sadly. \"He has carried the one wrongly as well. He stole less than he thinks.\"",
+     "say": [
+      {
+       "text": "\"Go and see Giva.\"",
+       "to": "giva",
+       "do": "gold:200"
+      }
+     ],
+     "who": "jandyhome"
+    },
+    "giva": {
+     "text": "\"I *have* been,\" says Jandy, and goes red to the top of his head.",
+     "say": [
+      {
+       "text": "Leave him to his soup.",
+       "do": "set:jandypaid"
+      }
+     ],
+     "who": "jandyhome"
+    },
+    "done": {
+     "text": "\"*Thursday*,\" says Jandy to his soup, very quietly, and smiles.",
+     "say": [
+      {
+       "text": "\"We have the Reeve's true ledger.\"",
+       "to": "book2",
+       "do": "take:trueledger,set:booked,gold:100,xp:150",
+       "if": "item:trueledger,!booked"
+      },
+      {
+       "text": "Leave him to it."
+      }
+     ],
+     "who": "jandyhome"
+    },
+    "book2": {
+     "text": "He reads it the way other people eat. \"He has carried the one wrongly,\" he says. \"He stole *less* than he thinks.\"",
+     "say": [
+      {
+       "text": "Leave him to it."
+      }
+     ],
+     "who": "jandyhome"
+    }
+   }
+  },
+  "berk": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Me and my brother got hired to do up the old Crawko place,\" says the carpenter. \"Fell down ten years back. Nobody lives here. Nobody is *going* to live here. Reeve says it is a philanthropist.\" He taps a board with his toe. \"And we are not to do that corner.\"",
+     "say": [
+      {
+       "text": "\"Which corner?\"",
+       "to": "corner"
+      },
+      {
+       "text": "\"What do you know about Fasha?\"",
+       "to": "fasha"
+      }
+     ],
+     "who": "berk"
+    },
+    "corner": {
+     "text": "He looks at the corner. He looks at you. \"I am going for my dinner,\" he says, without moving. \"I eat very *slowly*, with my eyes shut.\"",
+     "say": [
+      {
+       "text": "\"Enjoy it.\""
+      }
+     ],
+     "who": "berk"
+    },
+    "fasha": {
+     "text": "\"Used to borrow my spade and say sorry. Now he looks at you like you are on a *plate*. Goes off east at dusk, by the lake. Comes home with reeds on him.\"",
+     "say": [
+      {
+       "text": "\"Thank you.\"",
+       "do": "set:reeds"
+      }
+     ],
+     "who": "berk"
+    }
+   }
+  },
+  "carter": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Oh, thank goodness,\" says the woman. Her cart is up to its axles in the mud. \"If a few of you could just get down there and *push*?\"",
+     "say": [
+      {
+       "text": "Put your weapons down and push.",
+       "to": "trap",
+       "do": "set:carterdone"
+      },
+      {
+       "text": "Look at the cart properly. (Perception)",
+       "skill": "perception",
+       "dc": 12,
+       "fail": "trap2",
+       "to": "see"
+      },
+      {
+       "text": "\"Sorry. We are in a hurry.\""
+      }
+     ],
+     "who": "carter"
+    },
+    "see": {
+     "text": "Her hem is clean. The crates are empty. Three people are breathing in the hedge. She sees you seeing it, and stops smiling.",
+     "say": [
+      {
+       "text": "\"We know about the hedge. Leave the purse, and walk.\" (Intimidation)",
+       "skill": "intimidation",
+       "dc": 12,
+       "fail": "trap3",
+       "to": "walk"
+      },
+      {
+       "text": "Draw.",
+       "do": "set:carterdone,spawn:ambush,fight:carter"
+      }
+     ],
+     "who": "carter"
+    },
+    "walk": {
+     "text": "She thinks about it for as long as it takes to count you. \"It is a *living*,\" she says, and whistles, and four sets of footsteps go away across the field.",
+     "say": [
+      {
+       "text": "Pick up the purse.",
+       "do": "set:carterdone,gold:45,xp:100,remove:carter"
+      }
+     ],
+     "who": "carter"
+    },
+    "trap": {
+     "text": "You get your shoulder to the wheel. Behind you, the hedge stands up.",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "hurt:6,spawn:ambush,fight:carter"
+      }
+     ],
+     "who": "carter"
+    },
+    "trap2": {
+     "text": "It looks like a cart. It is only when you bend to look at the wheel that the hedge stands up.",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "set:carterdone,spawn:ambush,fight:carter"
+      }
+     ],
+     "who": "carter"
+    },
+    "trap3": {
+     "text": "\"There are four of us,\" she says, \"and you have such nice *boots*.\"",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "set:carterdone,spawn:ambush,fight:carter"
+      }
+     ],
+     "who": "carter"
+    }
+   }
+  },
+  "frogger": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Sit down, sit down, there is plenty,\" says the man at the fire. He is frying something with a great many legs. \"My wife is out with the net. You can sleep here if you want. Nothing comes near the fire. It does not like the *smell*.\"",
+     "say": [
+      {
+       "text": "\"What does not?\"",
+       "to": "what"
+      },
+      {
+       "text": "\"Have you seen a farmer go by, at night?\"",
+       "to": "farmer"
+      },
+      {
+       "text": "\"What have you got?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"We will sit a minute.\""
+      }
+     ],
+     "who": "frogger"
+    },
+    "what": {
+     "text": "\"Something with a tail,\" says Tam. \"I catch frogs. I do not ask the *big* ones questions.\"",
+     "say": [
+      {
+       "text": "\"Have you seen a farmer go by, at night?\"",
+       "to": "farmer"
+      }
+     ],
+     "who": "frogger"
+    },
+    "farmer": {
+     "text": "\"The peeling fellow? Every second night, with a sack. It used to be that the sack was quiet.\" He turns the legs over. \"East, past the white tower, and then down to the sump. He has put wires up, and a pit. Mind the log. It *rolls*.\"",
+     "say": [
+      {
+       "text": "\"Thank you.\"",
+       "do": "set:wires,quest:butcher=sump,xp:50"
+      }
+     ],
+     "who": "frogger"
+    }
+   }
+  },
+  "wire": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "The path goes between two trees. A wire as thin as a hair has been stretched across it, at the height of your shin.",
+     "say": [
+      {
+       "text": "\"Tam said there would be wires.\" Step over it.",
+       "to": "over",
+       "if": "wires"
+      },
+      {
+       "text": "Follow it with your fingers. (Perception)",
+       "skill": "perception",
+       "dc": 12,
+       "fail": "sing",
+       "to": "over"
+      },
+      {
+       "text": "Cut it.",
+       "to": "sing"
+      }
+     ]
+    },
+    "over": {
+     "text": "One after another, you step over it, breathing in. It hums a little as you go by. Nothing comes.",
+     "say": [
+      {
+       "text": "Go on.",
+       "do": "xp:50"
+      }
+     ]
+    },
+    "sing": {
+     "text": "It parts without a sound. That is to say, *you* do not hear one. Every bird in the wood goes up at once. Something in the trees ahead lifts its head.",
+     "say": [
+      {
+       "text": "Here they come!",
+       "do": "spawn:heard"
+      }
+     ]
+    }
+   }
+  },
+  "tower": {
+   "open": [
+    {
+     "if": "burnt",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "A broken white tower, as smooth as a tooth. Somebody has left a ladder against it. From the top you look down into a pool the colour of honey. A man in armour is lying at the bottom with his hands folded. There is not a mark on him, except that he has no *flesh*.",
+     "say": [
+      {
+       "text": "Drop a lit torch in.",
+       "to": "burn"
+      },
+      {
+       "text": "Reach in for the purse on his belt.",
+       "to": "reach"
+      },
+      {
+       "text": "What is it? (Nature)",
+       "skill": "nature",
+       "dc": 12,
+       "fail": "dunno",
+       "to": "know"
+      },
+      {
+       "text": "Climb down again."
+      }
+     ]
+    },
+    "know": {
+     "text": "It eats meat, and leaves everything else as good as new. It also *burns*. You can smell it.",
+     "say": [
+      {
+       "text": "Drop a lit torch in.",
+       "to": "burn"
+      },
+      {
+       "text": "Climb down again."
+      }
+     ]
+    },
+    "dunno": {
+     "text": "It is honey-coloured. It smells like a headache. A moth lands on it, and there is no moth.",
+     "say": [
+      {
+       "text": "Drop a lit torch in.",
+       "to": "burn"
+      },
+      {
+       "text": "Reach in for the purse on his belt.",
+       "to": "reach"
+      },
+      {
+       "text": "Climb down again."
+      }
+     ]
+    },
+    "reach": {
+     "text": "You have it out again almost before you know that you are shouting. The skin is off two fingers.",
+     "do": "hurt:8",
+     "say": [
+      {
+       "text": "Drop a lit torch in.",
+       "to": "burn"
+      },
+      {
+       "text": "Climb down again."
+      }
+     ]
+    },
+    "burn": {
+     "text": "It goes up with a *whump*, and a light that you can see through your eyelids. When you look again the pool is gone. The knight is lying on clean white stone in mail that has been waiting for someone for a very long time.",
+     "say": [
+      {
+       "text": "\"Thank you,\" you tell him, and take it.",
+       "do": "set:burnt,give:knightmail,gold:82,xp:100"
+      }
+     ]
+    },
+    "done": {
+     "text": "A clean white floor, and a man with his hands folded.",
+     "say": [
+      {
+       "text": "Leave him in peace."
+      }
+     ]
+    }
+   }
+  },
+  "aldra": {
+   "open": [
+    {
+     "if": "aldrafound",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "There are sheep in the sump, and a deer, and a dog, and they are all perfect. The water here does not let go of things. The man among them is big, and wears a butcher's apron. He looks surprised. His chest has been opened from top to bottom, and there is nothing in it.",
+     "say": [
+      {
+       "text": "Say a few words for him.",
+       "to": "words",
+       "do": "set:aldrafound,xp:100,quest:butcher=temple"
+      },
+      {
+       "text": "\"This is Aldra.\"",
+       "to": "words",
+       "do": "set:aldrafound,xp:100,quest:butcher=temple"
+      }
+     ]
+    },
+    "words": {
+     "text": "\"Go easy with him,\" says somebody, and you lay him on the bank and close his eyes. From down here you can see that the big mound of cut grass has an edge to it. It is a *doorway*.",
+     "say": [
+      {
+       "text": "Pull the grass away."
+      }
+     ]
+    },
+    "done": {
+     "text": "Somebody has put reeds over his face. It was one of you.",
+     "say": [
+      {
+       "text": "Go on."
+      }
+     ]
+    }
+   }
+  },
+  "fasha": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "The farmer does not look up. His field has died, and he does not seem to mind. \"Nothing to sell,\" he says. There is a flake of something on his neck the size of a hand. It moves when he breathes.",
+     "say": [
+      {
+       "text": "\"Where do you go at night?\"",
+       "to": "night"
+      },
+      {
+       "text": "\"We are looking for the butcher.\"",
+       "to": "butcher"
+      },
+      {
+       "text": "Hold out the pendant. \"This was in your stove.\"",
+       "to": "stove",
+       "if": "item:pendant"
+      },
+      {
+       "text": "\"The Reeve has told us everything.\"",
+       "to": "stove",
+       "if": "trellisknows"
+      },
+      {
+       "text": "\"Good day.\""
+      }
+     ],
+     "who": "fasha"
+    },
+    "night": {
+     "text": "\"Walking,\" says Fasha. \"I never used to walk anywhere. I was *tired* all the time.\" He smiles, and has too many teeth on one side. \"I am not tired now.\"",
+     "say": [
+      {
+       "text": "\"We are looking for the butcher.\"",
+       "to": "butcher"
+      },
+      {
+       "text": "\"Good day.\""
+      }
+     ],
+     "who": "fasha"
+    },
+    "butcher": {
+     "text": "\"He had a big one,\" says Fasha, and then, as if he had said something quite ordinary, \"a big heart. Everybody said so.\"",
+     "say": [
+      {
+       "text": "Hold out the pendant. \"This was in your stove.\"",
+       "to": "stove",
+       "if": "item:pendant"
+      },
+      {
+       "text": "\"Good day.\""
+      }
+     ],
+     "who": "fasha"
+    },
+    "stove": {
+     "text": "\"I was going to throw that away,\" says Fasha. \"I kept it because it was *shiny*. She says that will pass.\" He stands up, and goes on standing up, for longer than he should. His sleeve splits.",
+     "say": [
+      {
+       "text": "Hold him! (Athletics)",
+       "skill": "athletics",
+       "dc": 14,
+       "fail": "run",
+       "to": "hold"
+      },
+      {
+       "text": "Draw.",
+       "to": "run"
+      }
+     ],
+     "who": "fasha"
+    },
+    "hold": {
+     "text": "You get both arms round him. It is like holding a sack of snakes. He stops trying to run, and turns round *inside* his skin.",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "fight:fasha"
+      }
+     ],
+     "who": "fasha"
+    },
+    "run": {
+     "text": "He goes over the fence without touching it, and across the dead field on his hands and feet. East, along the lake, towards the fens. He leaves most of an arm behind. It is empty.",
+     "say": [
+      {
+       "text": "\"After him.\"",
+       "do": "set:fashafled,remove:fasha,quest:butcher=sump"
+      }
+     ],
+     "who": "fasha"
+    }
+   }
+  },
+  "wheel": {
+   "open": [
+    {
+     "if": "spark",
+     "to": "done"
+    },
+    {
+     "if": "jandysafe",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "Two of the paddles are as white as on the day they were painted. There is writing cut into them, in letters nobody uses. The wheel is stiff, but it *is* a wheel. Two strong people might shift it.",
+     "say": [
+      {
+       "text": "Copy the writing down.",
+       "to": "copy",
+       "do": "set:sawscript"
+      },
+      {
+       "text": "Read it. (History)",
+       "skill": "history",
+       "dc": 14,
+       "fail": "copy",
+       "to": "read"
+      },
+      {
+       "text": "Turn it against the clock.",
+       "to": "turn",
+       "if": "script"
+      },
+      {
+       "text": "Heave, and hope.",
+       "to": "wrong",
+       "if": "!script"
+      },
+      {
+       "text": "Leave it."
+      }
+     ]
+    },
+    "copy": {
+     "text": "You cannot read it. Somebody old might.",
+     "say": [
+      {
+       "text": "Leave it.",
+       "do": "set:sawscript"
+      }
+     ]
+    },
+    "read": {
+     "text": "*To prime, turn against the clock.* Miller's cant. You are quite pleased with yourself.",
+     "say": [
+      {
+       "text": "Turn it against the clock.",
+       "to": "turn",
+       "do": "set:script,set:sawscript"
+      },
+      {
+       "text": "Leave it.",
+       "do": "set:script"
+      }
+     ]
+    },
+    "wrong": {
+     "text": "It goes round with the clock, a foot, and every beam in the mill groans. A piece of roof as big as a door comes down and takes you on the shoulder. Perhaps the writing is *instructions*.",
+     "say": [
+      {
+       "text": "Copy the writing down.",
+       "to": "copy",
+       "do": "hurt:9,set:sawscript"
+      }
+     ]
+    },
+    "turn": {
+     "text": "Two of you put your backs into it. The wheel turns, the millstone lifts as if it weighed nothing, and out rolls a thing like a silver walnut, clicking. It goes quiet in your hand. In the doorway, a plump man stops with one foot in the air and looks down at the grass. \"Good *heavens*,\" he says.",
+     "say": [
+      {
+       "text": "\"Jandy? Come away from there. Giva is waiting.\"",
+       "do": "set:spark,give:echospark,set:jandysafe,set:gatesafe,remove:jandy,xp:350,quest:tithe=home"
+      }
+     ]
+    },
+    "done": {
+     "text": "The wheel has done what it was for.",
+     "say": [
+      {
+       "text": "Leave it."
+      }
+     ]
+    }
+   }
+  },
+  "wisp": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "Under the leaves in the dry river is an iron cage, no bigger than a lantern. What is inside it is far too big for it. It is light, and it is *screaming*, so high up that you feel it in your fillings. Every time the mill door opens, it grows.",
+     "say": [
+      {
+       "text": "Open the cage.",
+       "to": "free"
+      },
+      {
+       "text": "What is it? (Arcana)",
+       "skill": "arcana",
+       "dc": 13,
+       "fail": "dunno",
+       "to": "know"
+      },
+      {
+       "text": "Leave it alone."
+      }
+     ]
+    },
+    "know": {
+     "text": "A wisp, in iron, which burns it. Somebody is feeding it on a man's deaths, over and over, to make it strong enough to break something. A *gate*, you think. And on a night quite soon.",
+     "say": [
+      {
+       "text": "Open the cage.",
+       "to": "free",
+       "do": "xp:50"
+      },
+      {
+       "text": "Leave it alone."
+      }
+     ]
+    },
+    "dunno": {
+     "text": "You do not know. It knows that you are there, though. It has stopped screaming, to *listen*.",
+     "say": [
+      {
+       "text": "Open the cage.",
+       "to": "free"
+      },
+      {
+       "text": "Leave it alone."
+      }
+     ]
+    },
+    "free": {
+     "text": "It comes out like a cork. For a moment it hangs in front of you, the height of a house, and you are quite sure that it is going to kill you. Then it turns north, towards the deep forest, and goes, and everything it passes over catches fire. Somebody up there is going to have a *very* bad evening.",
+     "say": [
+      {
+       "text": "Watch it go.",
+       "do": "set:wispfree,set:gatesafe,xp:250"
+      }
+     ]
+    }
+   }
+  },
+  "anna": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "A woman with long red hair is sitting on the river bank with her feet in water that is not there. When you look at her sideways she is much wider, and wetter. \"You are in my light,\" says Annafranax. \"Tonight the lamp is full. I put it in the soft ground, and the ground opens, and I go *down*. You may watch.\"",
+     "say": [
+      {
+       "text": "\"There is a man dying in that doorway.\"",
+       "to": "man"
+      },
+      {
+       "text": "\"What happens to the town?\"",
+       "to": "town"
+      },
+      {
+       "text": "\"We cannot let you do it.\" Draw.",
+       "to": "fight"
+      }
+     ],
+     "who": "anna"
+    },
+    "man": {
+     "text": "\"Twenty thousand times,\" she agrees. \"He does not remember one of them. I have had *dinner parties* that were worse.\"",
+     "say": [
+      {
+       "text": "\"Giva has been laying out a glass for him.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 14,
+       "fail": "no",
+       "to": "giva"
+      },
+      {
+       "text": "\"What happens to the town?\"",
+       "to": "town"
+      },
+      {
+       "text": "Draw.",
+       "to": "fight"
+      }
+     ],
+     "who": "anna"
+    },
+    "town": {
+     "text": "\"It gets a hole next to it. Things come up. People come to look at the things.\" She shrugs. It goes all the way down. \"I *live* here. I do not owe it anything.\"",
+     "say": [
+      {
+       "text": "\"Then trade. What would you take for the lamp?\"",
+       "to": "trade"
+      },
+      {
+       "text": "Draw.",
+       "to": "fight"
+      }
+     ],
+     "who": "anna"
+    },
+    "trade": {
+     "text": "\"A door has to be paid for. If not with him, then with something *old*.\" She looks at your packs. \"And heavy. And not yours.\"",
+     "say": [
+      {
+       "text": "Give her the curved dagger from the temple.",
+       "to": "deal",
+       "do": "take:curveddagger",
+       "if": "item:curveddagger"
+      },
+      {
+       "text": "Give her two diamond lamps.",
+       "to": "deal",
+       "do": "take:lamp*2",
+       "if": "item:lamp"
+      },
+      {
+       "text": "\"We have nothing like that. Yet.\""
+      }
+     ],
+     "who": "anna"
+    },
+    "giva": {
+     "text": "She takes her feet out of the water. \"Little Giva? With the *teeth*? She brought me a cake, once. She was six. She was the only one who was not rude about the frogs.\" There is a long silence. \"I had forgotten about the cake,\" says the witch.",
+     "say": [
+      {
+       "text": "\"Let him go.\"",
+       "to": "deal",
+       "do": "xp:150"
+      }
+     ],
+     "who": "anna"
+    },
+    "no": {
+     "text": "\"Everybody is waiting for somebody,\" says Annafranax. \"It is not a reason.\"",
+     "say": [
+      {
+       "text": "\"Then trade. What would you take for the lamp?\"",
+       "to": "trade"
+      },
+      {
+       "text": "Draw.",
+       "to": "fight"
+      }
+     ],
+     "who": "anna"
+    },
+    "deal": {
+     "text": "She snaps her fingers. Across the grass, a plump man puts his foot down on solid ground, and looks at it in surprise. \"I always keep my word,\" she says. \"It is the only thing that makes them *stop*.\" And then there is only a large green frog, going away.",
+     "say": [
+      {
+       "text": "Let her go.",
+       "do": "set:gatesafe,set:jandysafe,remove:jandy,remove:anna,xp:250,quest:tithe=home"
+      }
+     ],
+     "who": "anna"
+    },
+    "fight": {
+     "text": "\"Oh, *must* we?\" says the witch, and every bird in the forest stops singing at once.",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "fight:anna"
+      }
+     ],
+     "who": "anna"
+    }
+   }
+  },
+  "statues": {
+   "open": [
+    {
+     "if": "gotstatues",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "Three little statues, stuck to the walls: a clutch of eggs in a scaled hand, a pillar of spores, and an egg with somebody in it. They are silver. They would twist off. They would probably make a *noise*.",
+     "say": [
+      {
+       "text": "Twist them off.",
+       "to": "take"
+      },
+      {
+       "text": "Ease them off. (Sleight of hand)",
+       "skill": "sleight of hand",
+       "dc": 14,
+       "fail": "take",
+       "to": "ease"
+      },
+      {
+       "text": "Leave them."
+      }
+     ]
+    },
+    "take": {
+     "text": "They come away with a shriek like a gate. It goes off down the corridors, and turns a corner, and something down there answers it.",
+     "say": [
+      {
+       "text": "Put them in the bag.",
+       "do": "give:statue*3,set:gotstatues,spawn:drawn"
+      }
+     ]
+    },
+    "ease": {
+     "text": "They come away with a sigh. You have stopped breathing some time ago, and now you start again.",
+     "say": [
+      {
+       "text": "Put them in the bag.",
+       "do": "give:statue*3,set:gotstatues,xp:50"
+      }
+     ]
+    },
+    "done": {
+     "text": "Four rings of metal, where something used to be.",
+     "say": [
+      {
+       "text": "Go on."
+      }
+     ]
+    }
+   }
+  },
+  "nodule": {
+   "open": [
+    {
+     "if": "hatched",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The last sac has not burst. It is warm. Somebody is curled up in there, and when you lean over it, they turn towards you.",
+     "say": [
+      {
+       "text": "Put a blade through it, quickly.",
+       "to": "kill"
+      },
+      {
+       "text": "Back away, quietly. (Stealth)",
+       "skill": "stealth",
+       "dc": 12,
+       "fail": "hatch",
+       "to": "quiet"
+      }
+     ]
+    },
+    "kill": {
+     "text": "You are quick. It is not quick *enough*.",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "set:hatched,hurt:4,spawn:hatch"
+      }
+     ]
+    },
+    "quiet": {
+     "text": "It settles. You have the feeling that it is dreaming about you.",
+     "say": [
+      {
+       "text": "Go on."
+      }
+     ]
+    },
+    "hatch": {
+     "text": "Your heel comes down on something that crunches.",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "set:hatched,spawn:hatch"
+      }
+     ]
+    },
+    "done": {
+     "text": "Empty.",
+     "say": [
+      {
+       "text": "Go on."
+      }
+     ]
+    }
+   }
+  },
+  "board": {
+   "open": [
+    {
+     "if": "boardgone",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "A diamond-shaped board, with a dial. The dial goes from *dark* to *much too bright*. Whoever made this had three fingers, and wanted everybody to be able to see what they were doing.",
+     "say": [
+      {
+       "text": "Turn it up a little.",
+       "to": "light"
+      },
+      {
+       "text": "Turn it all the way.",
+       "to": "blow"
+      },
+      {
+       "text": "Take the whole board off the wall. (Arcana)",
+       "skill": "arcana",
+       "dc": 13,
+       "fail": "shock",
+       "to": "take"
+      },
+      {
+       "text": "Leave it."
+      }
+     ]
+    },
+    "light": {
+     "text": "The diamonds in the walls wake up, one room after another. For a moment you can see right through the next two rooms to the end. There is a great deal of red. Two of the things in it have *tails*.",
+     "say": [
+      {
+       "text": "Look away.",
+       "do": "set:lit,xp:50"
+      }
+     ]
+    },
+    "blow": {
+     "text": "Three chirps, like a very small bird. Then every lamp in the temple bursts. The humming stops. Everything in here that hates the light is coming to find out who did that.",
+     "say": [
+      {
+       "text": "Here they come!",
+       "do": "set:boardgone,set:fieldoff,hurt:6,spawn:drawn,xp:100"
+      }
+     ]
+    },
+    "take": {
+     "text": "You find the three screws. The humming in the air stops, and the board comes off in your hands, as light as a biscuit.",
+     "say": [
+      {
+       "text": "Put it in the bag.",
+       "do": "give:board,set:boardgone,set:fieldoff,xp:100"
+      }
+     ]
+    },
+    "shock": {
+     "text": "It throws you across the room. The humming in the air stops, though, so that is *something*.",
+     "say": [
+      {
+       "text": "Get up.",
+       "do": "hurt:8,set:fieldoff"
+      }
+     ]
+    },
+    "done": {
+     "text": "A hole in the wall, with three screws in it.",
+     "say": [
+      {
+       "text": "Leave it."
+      }
+     ]
+    }
+   }
+  },
+  "pad": {
+   "open": [
+    {
+     "if": "fieldoff",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "A pad by the eastern arch, at the height of a tall person's shoulder. The air in the arch is humming.",
+     "say": [
+      {
+       "text": "Press it.",
+       "to": "press",
+       "do": "set:fieldoff"
+      },
+      {
+       "text": "Leave it."
+      }
+     ]
+    },
+    "press": {
+     "text": "The humming stops. You had not noticed how much it was hurting until now.",
+     "say": [
+      {
+       "text": "Go on."
+      }
+     ]
+    },
+    "done": {
+     "text": "The pad has gone dark.",
+     "say": [
+      {
+       "text": "Go on."
+      }
+     ]
+    }
+   }
+  },
+  "brood": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "The floor is red to the walls. Two of them are crouched over something, working, with great care, like women shelling peas. They have put the hearts on one side. They look up. They look at your *necks*.",
+     "say": [
+      {
+       "text": "Hold up the Eye of Vuk.",
+       "to": "eye",
+       "if": "item:eye"
+      },
+      {
+       "text": "Draw.",
+       "do": "fight:sa,fight:sb"
+      }
+     ]
+    },
+    "eye": {
+     "text": "They see the iron eye, and go down flat on the floor with their arms spread out. They stay there until you step over them. Then they get up, without looking at you, and leave, in a hurry, like servants who have been told at last that they may go.",
+     "say": [
+      {
+       "text": "Let them go.",
+       "do": "set:calm,remove:sa,remove:sb,xp:250"
+      }
+     ]
+    }
+   }
+  },
+  "window": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "There is a thick little window in the metal door, and a drawer, like the one at a bank. Beyond it is a small room, a stone block, and two chains. The ash on the floor gets up. \"*You are not my farmer,*\" it says, very politely. \"*Have you brought it?*\"",
+     "say": [
+      {
+       "text": "\"Brought what?\"",
+       "to": "what"
+      },
+      {
+       "text": "\"Aldra had a wife.\"",
+       "to": "wife"
+      },
+      {
+       "text": "Step back from the glass."
+      }
+     ]
+    },
+    "what": {
+     "text": "\"*Two more. Then I shall have hands, and open my own doors.*\" The ash presses itself against the glass in the shape of a face with a beak. \"*I was a queen here. They hung me up in this room, and asked me questions, and a great light came, and everybody left. I have been thinking about what to say to them ever since.*\"",
+     "say": [
+      {
+       "text": "\"Aldra had a wife.\"",
+       "to": "wife"
+      },
+      {
+       "text": "Step back from the glass.",
+       "do": "set:metvuk"
+      }
+     ]
+    },
+    "wife": {
+     "text": "\"*So did I,*\" says the ash. \"*You see? It does not* help.*\"",
+     "say": [
+      {
+       "text": "Step back from the glass.",
+       "do": "set:metvuk"
+      }
+     ]
+    }
+   }
+  },
+  "vuk": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"*An open door,*\" says Vuk. The ash goes round the room once, slowly, feeling the walls. \"*Do you know, I had forgotten that they did that. Now. One of you will be my hands. I do not mind which. The rest may kneel.*\" In the corner, something blue is shining through a crack in the stone.",
+     "say": [
+      {
+       "text": "Open the Watersnatch.",
+       "to": "water",
+       "if": "item:watersnatch"
+      },
+      {
+       "text": "Go for the blue light. Smash the stone! (Athletics)",
+       "skill": "athletics",
+       "dc": 14,
+       "fail": "miss",
+       "to": "crack"
+      },
+      {
+       "text": "\"We will serve you.\"",
+       "to": "serve"
+      },
+      {
+       "text": "Draw.",
+       "do": "fight:vuk"
+      }
+     ],
+     "who": "vuk"
+    },
+    "water": {
+     "text": "A thousand gallons of somebody else's river come out of a tube the size of a flute. When you have all stopped coughing, there is mud on the walls, and a beak-shaped mark on the floor, going down the drain. \"*Oh,*\" says the mud, quite softly. \"*Is* that *all?*\"",
+     "say": [
+      {
+       "text": "\"That is all.\"",
+       "do": "set:vukdead,take:watersnatch,remove:vuk,xp:600,quest:butcher=done"
+      }
+     ],
+     "who": "vuk"
+    },
+    "crack": {
+     "text": "The stone splits, and the prism splits with it. For one moment all of you are hanging by your wrists in the dark, and somebody you loved has just walked out and shut the door. Then you are yourselves again. And Vuk is screaming, and bits of her are falling *off*.",
+     "say": [
+      {
+       "text": "Finish it!",
+       "do": "set:broke,remove:vuk,spawn:fading"
+      }
+     ],
+     "who": "vuk"
+    },
+    "miss": {
+     "text": "\"*That,*\" says the ash, pouring itself between you and the stone, \"*is* mine.*\"",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "fight:vuk"
+      }
+     ],
+     "who": "vuk"
+    },
+    "serve": {
+     "text": "\"*Good,*\" says Vuk. \"*I have been so bored. Say it again, on your knees, and then go and fetch me the man who forgets names.*\"",
+     "say": [
+      {
+       "text": "Kneel.",
+       "do": "end:queen"
+      },
+      {
+       "text": "\"On second thoughts.\" Draw.",
+       "do": "fight:vuk"
+      }
+     ],
+     "who": "vuk"
+    }
+   }
+  },
+  "queen": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "She has hands now. She is seven feet tall, with a crest like a brass fan, and she is trying the fingers out, one at a time. \"*You were too slow,*\" says the Queen Reborn, with great kindness. \"*It is quite all right. People generally are. I am going upstairs, now, to see what they have done with the place.*\"",
+     "say": [
+      {
+       "text": "\"No, you are not.\" Draw.",
+       "do": "fight:queen"
+      },
+      {
+       "text": "\"We will serve you.\"",
+       "to": "serve"
+      }
+     ],
+     "who": "queen"
+    },
+    "serve": {
+     "text": "\"*Of course you will,*\" she says.",
+     "say": [
+      {
+       "text": "Kneel.",
+       "do": "end:queen"
+      },
+      {
+       "text": "\"On second thoughts.\" Draw.",
+       "do": "fight:queen"
+      }
+     ],
+     "who": "queen"
+    }
+   }
+  },
+  "prism": {
+   "open": [
+    {
+     "if": "broke",
+     "to": "done"
+    },
+    {
+     "if": "prismtaken",
+     "to": "done"
+    },
+    {
+     "if": "prismclean",
+     "to": "done"
+    },
+    {
+     "if": "vukdead",
+     "to": "clean"
+    },
+    {
+     "if": "vukdown",
+     "to": "down"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "There is a crack in the stone, and a blue light in the crack.",
+     "say": [
+      {
+       "text": "Leave it."
+      }
+     ]
+    },
+    "down": {
+     "text": "The ash has stopped moving. Most of it. In the cracked stone is a blue prism as long as your arm, and while you look at it a little of the ash creeps an inch towards it, like iron to a magnet. It is the finest thing you have ever seen. It is worth a *fortune*.",
+     "say": [
+      {
+       "text": "Smash it.",
+       "to": "smash",
+       "do": "set:vukdead,set:broke,xp:400,quest:butcher=done"
+      },
+      {
+       "text": "Wrap it in a blanket, and say nothing about it.",
+       "to": "keep",
+       "do": "set:vukdead,set:prismtaken,give:prism,xp:100,quest:butcher=done"
+      }
+     ]
+    },
+    "smash": {
+     "text": "It takes four blows. On the last one, all over the temple, something that you had taken for silence *stops*.",
+     "say": [
+      {
+       "text": "Go home."
+      }
+     ]
+    },
+    "keep": {
+     "text": "It is heavier than it looks, and warm. All the way up the stairs you have the feeling that somebody is counting the steps.",
+     "say": [
+      {
+       "text": "Go home."
+      }
+     ]
+    },
+    "clean": {
+     "text": "The water has washed the stone clean, and there is nobody left in it. It is only a very large blue jewel.",
+     "say": [
+      {
+       "text": "Take it.",
+       "to": "got",
+       "do": "give:prism,set:prismclean"
+      }
+     ]
+    },
+    "got": {
+     "text": "It is quite cold. You find that you are glad of that.",
+     "say": [
+      {
+       "text": "Go home."
+      }
+     ]
+    },
+    "done": {
+     "text": "A cracked stone block, under two chains.",
+     "say": [
+      {
+       "text": "Leave it."
+      }
+     ]
+    }
+   }
+  },
+  "nicolas": {
+   "open": [
+    {
+     "if": "nictaken,!saved",
+     "to": "tied"
+    },
+    {
+     "if": "with:nicolas",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"I was stopping for one night,\" says the traveller. \"Then my landlord asked me twice whether anybody knew I was here. I have been sitting in the open, by a fire, with my back to a wall, ever since.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:nicolas,set:nicsafe"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "nicolas"
+    },
+    "join": {
+     "text": "\"With people. Yes. That was the plan.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "nicolas"
+    },
+    "along": {
+     "text": "\"Nobody knows I am here. I keep thinking about why he *asked*.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "nicolas"
+    },
+    "tied": {
+     "text": "The traveller is tied to a hook, in the dark, with his eyes shut, saying the names of his children over and over in a whisper. He stops when you touch the rope. \"One night,\" he says. \"I was stopping for *one night*.\"",
+     "say": [
+      {
+       "text": "Cut him down. \"Can you hold a sword?\"",
+       "to": "up",
+       "do": "set:saved,set:nicsafe,xp:150,join:nicolas"
+      }
+     ],
+     "who": "nicolas"
+    },
+    "up": {
+     "text": "\"Give me one,\" he says, \"and show me *any* of them.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "nicolas"
+    }
+   }
+  },
+  "corsetta": {
+   "open": [
+    {
+     "if": "with:corsetta",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"The Reeve has bought six shirts since spring,\" says the weaver. \"On a reeve's pay. I sew them. I can count.\" She bites off a thread. \"Nobody has asked me. It is always the same with weavers. You are furniture.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:corsetta,set:corsafe"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "corsetta"
+    },
+    "join": {
+     "text": "\"Finally.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "corsetta"
+    },
+    "along": {
+     "text": "\"Pull one thread. That is all you ever have to do. Just do not stop pulling.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "corsetta"
+    }
+   }
+  },
+  "oxbow": {
+   "open": [
+    {
+     "if": "with:oxbow",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"We drown, and some of us come back, and then we get a better name,\" says the acolyte cheerfully. \"I was Mildred. People say *we* took Aldra. He was one of ours! If he had drowned, we would have been the first to congratulate him.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:oxbow"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "oxbow"
+    },
+    "join": {
+     "text": "\"I shall bring a towel.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "oxbow"
+    },
+    "along": {
+     "text": "\"He is in the water somewhere. I can tell. We always end up in the water.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "oxbow"
+    }
+   }
+  },
+  "beju": {
+   "open": [
+    {
+     "if": "with:beju",
+     "to": "along"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"My wife used to say that I could not see a thing unless it was written down,\" says the old elf. \"So I have written it down. *Every second night.* Then I underlined it, and came outside to look for somebody to show.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "to": "join",
+       "do": "join:beju,set:bejsafe"
+      },
+      {
+       "text": "\"Not now.\""
+      }
+     ],
+     "who": "beju"
+    },
+    "join": {
+     "text": "\"I will get my other spectacles.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "beju"
+    },
+    "along": {
+     "text": "\"Every second night. It is a *feeding* pattern. I did not like to say so in front of the baker.\"",
+     "say": [
+      {
+       "text": "\"Let us go on.\""
+      }
+     ],
+     "who": "beju"
+    }
+   }
+  }
+ },
+ "quests": {
+  "butcher": {
+   "name": "The second night",
+   "stages": {
+    "look": "Aldra the butcher has been gone two weeks. Sit at his desk, in the shop, and see what he saw. Somebody else goes missing every second night, so long rests cost lives.",
+    "fasha": "Reeve Trellis was stealing from the tithe, and Aldra saw him. Fasha, at Dunston, went back for Aldra. He comes home wet, with reeds on him.",
+    "sump": "Fasha goes east by the lake at night, to the sump south of the White Tower, in the fens. That is where he takes them.",
+    "temple": "Aldra is dead. His heart was taken. There is a door under the mound by the sump.",
+    "done": "The thing under the bog is finished. Somebody has to tell Flavia."
+   }
+  },
+  "tithe": {
+   "name": "The tithe man",
+   "stages": {
+    "look": "Jandy, who collects the tithe, never came back for his horse. Drum at the inn, or old Giva behind the purple door, may know where he went.",
+    "mill": "Jandy went to look at Deadmill, up Old Mill Road. A man walks out of the mill and drowns in the grass, over and over. Something in there is making it happen.",
+    "home": "Jandy is alive, and has run all the way back to Isthmus Town.",
+    "gone": "You left it too long. Deadmill has gone, and there is a hole there now."
+   }
+  }
+ },
+ "items": {
+  "blackbook": {
+   "name": "The Reeve's black book",
+   "type": "misc",
+   "value": 0,
+   "desc": "A tithing record, in a neat hand. It adds up perfectly."
+  },
+  "trueledger": {
+   "name": "A hidden ledger",
+   "type": "misc",
+   "value": 0,
+   "desc": "A tithing record, in the same hand, for the same months. It does not say the same things."
+  },
+  "jandyrecord": {
+   "name": "Jandy's tithing record",
+   "type": "misc",
+   "value": 0,
+   "desc": "What the Cities think they are owed."
+  },
+  "cellarkey": {
+   "name": "Cellar key",
+   "type": "misc",
+   "value": 0,
+   "desc": "Off a nail."
+  },
+  "pendant": {
+   "name": "Silver pendant",
+   "type": "misc",
+   "value": 0,
+   "desc": "Three wavy lines. The chain is broken."
+  },
+  "eye": {
+   "name": "The Eye of Vuk",
+   "type": "misc",
+   "value": 0,
+   "desc": "A heavy iron eye on a silver chain. It is warm, and your neck itches to have it on. Lizards bow to it."
+  },
+  "watersnatch": {
+   "name": "Watersnatch",
+   "type": "misc",
+   "value": 0,
+   "desc": "A tube the size of a flute. It sloshes, and weighs as much as an ox when you think about it."
+  },
+  "curveddagger": {
+   "base": "dagger",
+   "name": "Curved dagger",
+   "bonus": 1,
+   "extra": "1d4 fire",
+   "value": 500,
+   "desc": "An overseer's knife, with a red jewel. The hook at the end would fit a slot."
+  },
+  "mooncloth": {
+   "base": "cloakprotection",
+   "name": "Moon cloth",
+   "desc": "It grows a little whenever you leave it in the moonlight."
+  },
+  "knightmail": {
+   "base": "chainmail",
+   "name": "The white knight's mail",
+   "bonus": 1,
+   "value": 500,
+   "desc": "Not a link of it is scratched."
+  },
+  "echospark": {
+   "name": "Echo Spark",
+   "type": "misc",
+   "value": 400,
+   "desc": "A silver walnut. It has stopped clicking. You rather hope it stays that way."
+  },
+  "lamp": {
+   "name": "Diamond lamp",
+   "type": "misc",
+   "value": 90,
+   "desc": "It gives no light, but it looks as if it is about to."
+  },
+  "statue": {
+   "name": "Silver statue",
+   "type": "misc",
+   "value": 50
+  },
+  "mummybird": {
+   "name": "Mummified bird",
+   "type": "misc",
+   "value": 120,
+   "desc": "It is wearing a very small crown."
+  },
+  "board": {
+   "name": "Diamond light board",
+   "type": "misc",
+   "value": 300,
+   "desc": "Somebody in the Cities would give a great deal to know how this works."
+  },
+  "silverplate": {
+   "name": "Tithe silver",
+   "type": "misc",
+   "value": 80
+  },
+  "prism": {
+   "name": "Blue prism",
+   "type": "misc",
+   "value": 800,
+   "desc": "If you hold it, you can nearly hear somebody."
+  }
+ },
+ "monsters": {
+  "suraru": {
+   "base": "goblin",
+   "name": "Suraru",
+   "look": "suraru",
+   "kind": "monstrosity",
+   "gear": null,
+   "wear": null,
+   "slip": 0,
+   "ac": 13,
+   "hp": "4d8+4",
+   "cr": "1",
+   "multi": 2,
+   "tint": {
+    "cloth": "#4a3a2a"
+   },
+   "abil": {
+    "str": 14,
+    "dex": 14,
+    "con": 12,
+    "int": 6,
+    "wis": 10,
+    "cha": 5
+   },
+   "atks": [
+    {
+     "n": "Claws",
+     "hit": 4,
+     "dmg": "1d6+2",
+     "dt": "slashing"
+    }
+   ]
+  },
+  "imperator": {
+   "base": "goblin",
+   "name": "Suraru Imperator",
+   "look": "suraru",
+   "kind": "monstrosity",
+   "gear": null,
+   "wear": null,
+   "slip": 0,
+   "ac": 14,
+   "hp": "8d10+16",
+   "cr": "4",
+   "multi": 2,
+   "size": 1.5,
+   "tint": {
+    "skin": "#7a4a5c",
+    "cloth": "#3a2030"
+   },
+   "abil": {
+    "str": 18,
+    "dex": 12,
+    "con": 15,
+    "int": 8,
+    "wis": 12,
+    "cha": 10
+   },
+   "atks": [
+    {
+     "n": "Claws",
+     "hit": 6,
+     "dmg": "1d8+4",
+     "dt": "slashing"
+    },
+    {
+     "n": "Venom",
+     "hit": 5,
+     "dmg": "2d6",
+     "dt": "acid",
+     "range": 30,
+     "recharge": 5
+    }
+   ]
+  },
+  "nightcat": {
+   "base": "wolf",
+   "name": "Night cat",
+   "ac": 13,
+   "hp": "3d6+3",
+   "cr": "1/4",
+   "tint": {
+    "cloth": "#23262e",
+    "scale": 0.85
+   },
+   "atks": [
+    {
+     "n": "Claws",
+     "hit": 4,
+     "dmg": "1d6+2",
+     "dt": "slashing"
+    }
+   ]
+  },
+  "fasham": {
+   "base": "thug",
+   "name": "Fasha",
+   "ac": 14,
+   "hp": "8d8+16",
+   "cr": "3",
+   "multi": 2,
+   "gear": null,
+   "abil": {
+    "str": 17,
+    "dex": 15,
+    "con": 14,
+    "int": 10,
+    "wis": 8,
+    "cha": 9
+   },
+   "atks": [
+    {
+     "n": "Claws that were hands",
+     "hit": 5,
+     "dmg": "1d8+3",
+     "dt": "slashing"
+    }
+   ]
+  },
+  "witch": {
+   "base": "cultfanatic",
+   "name": "Annafranax",
+   "ac": 14,
+   "hp": "9d8+9",
+   "cr": "3",
+   "hood": 0,
+   "spells": {
+    "scorchingray": 2,
+    "holdperson": 2,
+    "mistystep": 1
+   },
+   "dc": 13,
+   "sp": 5
+  },
+  "ash": {
+   "base": "specter",
+   "name": "Vuk",
+   "ac": 13,
+   "hp": "9d8+18",
+   "cr": "4",
+   "multi": 1,
+   "dc": 13,
+   "atks": [
+    {
+     "n": "Choking ash",
+     "hit": 6,
+     "dmg": "3d6",
+     "dt": "necrotic",
+     "save": [
+      "con",
+      13
+     ],
+     "cond": "restrained",
+     "dur": 6
+    }
+   ]
+  },
+  "ashweak": {
+   "base": "specter",
+   "name": "Vuk",
+   "ac": 11,
+   "hp": "5d8+5",
+   "cr": "2",
+   "atks": [
+    {
+     "n": "Choking ash",
+     "hit": 4,
+     "dmg": "2d6",
+     "dt": "necrotic"
+    }
+   ]
+  },
+  "vukqueen": {
+   "base": "wight",
+   "name": "The Queen Reborn",
+   "look": "queen",
+   "gear": null,
+   "wear": null,
+   "ac": 15,
+   "hp": "12d8+36",
+   "cr": "6",
+   "multi": 2,
+   "size": 1.25,
+   "tint": {
+    "cloth": "#2a3a6a",
+    "cloth2": "#1a2244"
+   },
+   "atks": [
+    {
+     "n": "Talons",
+     "hit": 7,
+     "dmg": "2d6+4",
+     "dt": "slashing"
+    },
+    {
+     "n": "Blue fire",
+     "hit": 6,
+     "dmg": "2d8",
+     "dt": "necrotic",
+     "range": 60
+    }
+   ]
+  }
+ },
+ "endings": {
+  "calm": {
+   "title": "Two coincidences",
+   "text": "They had nothing to do with each other. Giva tells people so all winter: a greedy man, a lonely one, and a witch, and all in the same week. Flavia paints a second chicken on the sign. Jandy's history of the region comes out in the spring, and the last chapter is one page long. It says: *I am told that I was there.* On Thursdays there are two glasses on the table behind the purple door, and both of them are used."
+  },
+  "gate": {
+   "title": "The hole in the north",
+   "text": "Nobody is taken on the second night, or ever again. But in the spring the first soldiers come up from the Cities to stand round the hole, and then a wall, and then a fort. Isthmus Town does very well out of it, and there is hardly anybody left there who remembers what it was called. Giva still sets out the glasses. Sometimes, when the wind is from the north, you can hear a door open, a long way down, and somebody say *how odd*."
+  },
+  "keepsake": {
+   "title": "Something blue",
+   "text": "They give you a dinner, and Flavia makes a speech. You sell a good many things in the next town, but not the prism. You keep meaning to. You find that you like to have it by the bed. It is company. It asks very little: only what you dreamed about, and who you love, and whether you have ever noticed how *loud* their hearts are."
+  },
+  "queen": {
+   "title": "The Queen Reborn",
+   "text": "Reeve Trellis forgets your name right up until the end. By midwinter there is nobody at Isthmus Town who has not knelt, or who can. She is fair, and very patient, and never raises her voice. She has given you a house with a view of both lakes. It is always the second night. It is your turn to go and knock."
+  }
+ },
+ "nights": [
+  {
+   "n": 1,
+   "if": "!fashadead",
+   "say": "You sleep badly. Somewhere out on the lake road, somebody is walking about and whistling."
+  },
+  {
+   "n": 2,
+   "if": "!nicsafe,!fashadead,!vukdead",
+   "do": "set:nictaken,set:heart1,remove:nicolas",
+   "say": "It is the second night. In the morning there is a ring of warm ashes in Isthmus Town where the traveller Nicolas had been sitting. His boots are there. He is not."
+  },
+  {
+   "n": 2,
+   "if": "nicsafe,!nictaken,!fashadead,!vukdead",
+   "do": "set:franztaken,set:heart1,remove:franz",
+   "say": "It is the second night. In the morning every candle in the chandler's shop has burned right down, and Franz is gone."
+  },
+  {
+   "n": 2,
+   "if": "!gatesafe",
+   "say": "Just before dawn you see a red-haired woman walking up Old Mill Road with no shoes on. She is humming."
+  },
+  {
+   "n": 3,
+   "if": "!gatesafe",
+   "do": "set:gate,remove:jandy,remove:anna,quest:tithe=gone",
+   "say": "In the middle of the night the ground *jumps*. When it gets light, there is a hole to the north of Isthmus Town where Deadmill used to be. You can hear the trees still falling into it."
+  },
+  {
+   "n": 4,
+   "if": "!corsafe,!fashadead,!vukdead",
+   "do": "set:cortaken,set:heart2,remove:corsetta,remove:franz",
+   "say": "It is the fourth night. The loom in the weaver's loft is still moving when they break the door down. There is nobody at it."
+  },
+  {
+   "n": 4,
+   "if": "corsafe,!cortaken,!bejsafe,!fashadead,!vukdead",
+   "do": "set:bejtaken,set:heart2,remove:beju,remove:franz",
+   "say": "It is the fourth night. Old Beju has left his spectacles on the step, and a page with one line on it: *Every second night.* He had underlined it again."
+  },
+  {
+   "n": 4,
+   "if": "corsafe,bejsafe,!fashadead,!vukdead",
+   "do": "set:heart2,remove:franz",
+   "say": "It is the fourth night. This time it is somebody whom nobody knew: a pedlar, they think. He had a donkey."
+  },
+  {
+   "n": 4,
+   "if": "heart2,nictaken,!saved",
+   "do": "remove:nicolas",
+   "say": "Somewhere under the bog, a man has stopped saying the names of his children."
+  },
+  {
+   "n": 5,
+   "if": "heart1,heart2,!saved,!vukdead,!vukdown",
+   "do": "set:reborn,remove:vuk,remove:sa,remove:sb",
+   "say": "At sunset on the fifth day, all the frogs in the Downs stop at once. In the silence, a long way down, somebody *laughs*. She has three hearts now."
+  }
+ ]
+}

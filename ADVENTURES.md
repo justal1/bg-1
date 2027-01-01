@@ -18,7 +18,7 @@ An adventure is one JSON file, so it can also be written by hand, by a script or
 | mon | `m` monster, `n` name, `group`, `hidden` (until `spawn:group`) |
 | chest | `n`, `items` (`["potion*2"]`), `gold`, `lock`, `key`, `trap: {dc, save, dmg, dt}` |
 | door | `n`, `w`, `h`, `lock`, `key`, `do`, `secret` (difficulty to notice: it looks like wall until then), `known` (a condition: found at once if true) |
-| exit | `n`, `w`, `h`, `to: [area, x, y]`, `say` if closed |
+| exit | `n`, `w`, `h`, `to: [area, x, y]`, `say` if closed. A door or prop whose `if` is false also shows its `say` |
 | trap | `n`, `w`, `h`, `dc`, `save`, `dmg`, `dt` |
 | (a building) | prop `house` with `w` and `h`. It is solid. To let people in, put an `exit` on its front wall, leading to an indoor area: a click anywhere on the building then uses it |
 | zone | `w`, `h`, `once`, `say`, `talk`, `do` |
@@ -28,14 +28,16 @@ An adventure is one JSON file, so it can also be written by hand, by a script or
 
 **talks**: `{ open: [{if, to}], nodes: { id: { text, who, do, say: [{ text, to, if, do, skill, dc, fail }] } } }`. A reply with no `to` ends the talk.
 
-**Conditions**, joined by commas, all must hold, `!` means not: `flag`, `item:bell`, `quest:id`, `quest:id=stage`, `with:person`, `liked:person>=2`, `killed:group`, `class:rogue`, `race:highelf`, `gold>=50`, `level>=4`.
+**Conditions**, joined by commas, all must hold, `!` means not: `flag`, `item:bell`, `quest:id`, `quest:id=stage`, `with:person`, `liked:person>=2`, `killed:group`, `class:rogue`, `race:highelf`, `gold>=50`, `level>=4`, `nights>=2`.
 
-**Effects**, joined by commas: `set:flag`, `clear:flag`, `give:item*2`, `take:item`, `gold:50`, `gold:-50`, `xp:100`, `quest:id=stage`, `join:person`, `leave:person`, `like:person+1`, `like:person-1`, `fight:person`, `spawn:group`, `remove:person`, `go:area/x/y`, `heal`, `rest`, `shop`, `end:ending`.
+**Effects**, joined by commas: `set:flag`, `clear:flag`, `give:item*2`, `take:item`, `gold:50`, `gold:-50`, `xp:100`, `quest:id=stage`, `join:person`, `leave:person`, `like:person+1`, `like:person-1`, `fight:person`, `spawn:group`, `remove:person`, `go:area/x/y`, `heal`, `hurt:5` (whoever is talking, never to death), `rest`, `shop`, `end:ending`.
+
+**nights**: `[{ n, if, do, say }]`: what happens while the party sleeps through the nth long rest. `say` is shown in the morning. Days spent away on the Journey count as nights, and the game warns people about that when they leave. `remove:person` works even if they are in another area. Say early on that time matters: nobody likes a hidden deadline.
 
 **items** and **monsters** may have a `base` from `srd.js`, and override any of its fields: `{ "base": "longsword", "name": "Heron", "bonus": 1, "extra": "1d4 cold" }`.
 
 Experience needed: level 2 at 300, 3 at 900, 4 at 2,700, 5 at 6,500. Monster experience is shared out; `xp:` goes to each character in full.
 Enemies leave their weapon, some coin and sometimes more on their own. To choose, give a monster or a person `"loot": ["potion", "garnet*2"]` and `"purse": 30`: those are always there. Put `fine_` before a weapon, armour or shield for a +1 version (`fine_longsword`), or `worn_` for one that is hard to sell. A person's `dies: give:` still goes straight to the party, which is safest for keys.
-Monster `look` can be any body in `world.js`, including `centipede` and `slug`. Add `"credit"` to show a line of credit on the title screen and at the ending; adaptations of other people's work need one.
+Monster `look` can be any body in `world.js`, including `centipede`, `slug`, `suraru` (a lizard that walks upright) and `queen` (a beak and a crest). Add `"credit"` to show a line of credit on the title screen and at the ending; adaptations of other people's work need one.
 On the Journey, your adventure appears on the map for anyone who has it, and parties arrive with their own people and gear, often above your `level`. Anything worth gold leaves with them; give keys and quest objects a `value` of 0 and they stay. Put an exit back to the starting area, because that is where people may leave for the map.
 Keep the SRD credit from the README if you publish, and do not use names belonging to Wizards of the Coast.

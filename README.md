@@ -14,7 +14,7 @@ Three.js r147, plain scripts, no build step. Run `./play.sh`, then open http://l
 | `road.js` | The journey: the world map, travel, and what a party keeps between adventures |
 | `ui.js`, `main.js` | Panels and conversations; title screen, mouse, touch and keys |
 | `editor.html/.js/.css` | The adventure editor |
-| `adventures/` | `drowned-bell.json`, the starter adventure, and six adapted from other people's (see the end). Format guide: `ADVENTURES.md` |
+| `adventures/` | `drowned-bell.json`, the starter adventure, and seven adapted from other people's (see the end). Format guide: `ADVENTURES.md` |
 
 ## The Journey
 One party of up to six walks between every adventure on a map. Gear, gold, valuables and experience go with them; keys and quest papers stay behind. You can leave an adventure from where you came in and go back later. Anyone who does not fit waits at the Crossways, which also has a market and raises the dead. Travelling rests everybody. For each level a party is above an adventure's, its enemies get 35% more hit points, +1 to hit and a fifth more damage. Adventures made in the editor appear in the east of the map. A new built-in adventure needs a spot and a road in `ROAD`, at the top of `road.js`.
@@ -41,6 +41,7 @@ Core is comfortable, Hard knocks one person down in most fights, Brutal loses so
     python3 test/cdp.py test/glitch.py                    # share of pixels that flicker as the view slides
     python3 test/cdp.py test/glitch2.py things            # the same for every prop and creature (or: walk)
     python3 test/cdp.py test/crowd.py                     # parties of six must not jam
+    python3 test/cdp.py test/nights.py                    # the clock in Twin Lakes, and days spent away
     python3 test/cdp.py test/tactics.py                   # tactics, orders, pausing, difficulty
     python3 test/cdp.py test/road.py                      # the journey: travel, leaving halfway, gear, saving
     python3 test/cdp.py test/solid.py                     # nobody walks through a building, and every door works
@@ -63,5 +64,8 @@ Six adventures come from the One Page Dungeon Contest (2010 and 2011) and are sh
 - `swamp-chaos.json`: "Swamp Chaos" by Dennis Filipiak (2011)
 - `smugglers-chantry.json`: "Smuggler's Chantry" by DeForest Piper (2010)
 
-Sources: archive.org/details/1pdc2011 and archive.org/details/1pdc2010. `tools/modules.py` writes the first three files and `tools/modules2.py` the other three, so change those, not the JSON. Anyone sharing a changed version must keep the credit and the licence.
-Test them with `python3 test/cdp.py test/modules.py ROUTE 1 core`, where ROUTE is one of vh-clean, vh-fight, lc-quiet, lc-fight, lc-share, gh-banish, gh-bound, gh-slay, gh-home, hs-laid, hs-deep, hs-spared, hs-square, sc-saved, sc-pact, sc-clean, ch-quiet, ch-loud, ch-away. `test/shots.py` takes pictures of the new maps.
+One comes from the Cairn Adventure Series and is shared under CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), as the original is. Maps, people, words and endings were changed for this game.
+- `twin-lakes.json`: "Trouble in Twin Lakes" by Yochai Gal, edited by Derek B. (cairnrpg.com; text at github.com/yochaigal/cairn). Written by `tools/twinlakes.py`.
+
+Sources for the first six: archive.org/details/1pdc2011 and archive.org/details/1pdc2010. `tools/modules.py` writes the first three files and `tools/modules2.py` the other three, so change those, not the JSON. Anyone sharing a changed version must keep the credit and the licence.
+Test them with `python3 test/cdp.py test/modules.py ROUTE 1 core`, where ROUTE is one of vh-clean, vh-fight, lc-quiet, lc-fight, lc-share, gh-banish, gh-bound, gh-slay, gh-home, hs-laid, hs-deep, hs-spared, hs-square, sc-saved, sc-pact, sc-clean, ch-quiet, ch-loud, ch-away, tl-calm, tl-wheel, tl-gate, tl-queen, tl-late. tl-witch fights the witch and stops there. `test/nights.py` checks the clock in Twin Lakes. `test/shots.py` takes pictures of the new maps.

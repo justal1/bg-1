@@ -1,11 +1,13 @@
 """python3 tools/modules.py : writes the three adventures adapted from the One Page Dungeon Contest 2011 (CC BY-SA 3.0)."""
 import json, os
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'adventures')
-def room(out, outer, hx, hy, key, n, *things, size=(14, 11)): # the inside of a 6 by 4 house at hx, hy on the map `out`. things: (prop or kind, x, y, fields)
-    w, h = size; m = Map(w, h, ' '); m.rect(0, 0, w - 1, h - 2, 'W'); m.rect(1, 1, w - 2, h - 3, '='); d = w // 2 - 1; m.rect(d - 1, h - 2, d + 2, h - 1, 'W'); m.rect(d, h - 2, d + 1, h - 1, '=')
-    out.add('exit', hx + 2, hy + 3, w=2, h=1, n=n, to=[key, d, h - 4]); m.add('exit', d, h - 1, w=2, h=1, n='Outside', to=[outer, hx + 2, hy + 5])
+def room(out, outer, hx, hy, key, n, *things, size=(14, 11), house=(6, 4), walls=()): # the inside of a house at hx, hy on the map `out`. things: (prop or kind, x, y, fields). walls: inner ones, as x0, y0, x1, y1
+    w, h = size; m = Map(w, h, ' '); m.rect(0, 0, w - 1, h - 2, 'W'); m.rect(1, 1, w - 2, h - 3, '='); d = w // 2 - 1; m.rect(d - 1, h - 2, d + 2, h - 1, 'W'); m.rect(d, h - 2, d + 1, h - 1, '='); ex, ey = hx + house[0] // 2 - 1, hy + house[1] - 1
+    for r in walls: m.rect(*r, 'W')
+    out.add('exit', ex, ey, w=2, h=1, n=n, to=[key, d, h - 4]); m.add('exit', d, h - 1, w=2, h=1, n='Outside', to=[outer, ex, ey + 2])
     for k, x, y, *f in things:
-        if k in ('npc', 'chest'): m.add(k, x, y, **(f[0] if f else {}))
+        if k == 'gap': m.g[y][x] = '='
+        elif k in ('npc', 'chest', 'door', 'exit', 'zone', 'mon'): m.add(k, x, y, **(f[0] if f else {}))
         else: m.add('prop', x, y, p=k, **(f[0] if f else {}))
     return m.area(n, 'indoors')
 class Map:
@@ -34,12 +36,12 @@ def talk(nodes, *opening): return {'open': [{'if': c, 'to': t} for c, t in openi
 def friend(name, cls, race, bio, look, hello, join, along, skills):
     i = name.replace('Sister ', '').replace('Brother ', '').split()[0].lower()
     return i, {'name': name, 'companion': True, 'cls': cls, 'race': race, 'talk': i, 'bio': bio, 'look': look, 'skills': skills}, talk({'hello': N(hello, S('"Come with us."', 'join', f'join:{i}'), S('"Not now."')), 'join': N(join, S('"Good."')), 'along': N(along, S('"Let us go on."'))}, (f'with:{i}', 'along'))
-def write(slug, title, credit, level, blurb, intro, start, areas, friends, people, talks, quests, items, monsters, endings):
+def write(slug, title, credit, level, blurb, intro, start, areas, friends, people, talks, quests, items, monsters, endings, sa='3.0', **more):
     for i, p, t in friends: people[i], talks[i] = p, t
     for i, t in talks.items():
         if i in people:
             for n in t['nodes'].values(): n.setdefault('who', i)
-    a = {'format': 1, 'id': slug, 'title': title, 'author': 'Adapted for BG Minus 1', 'licence': 'CC-BY-SA-3.0', 'credit': credit + ' Changed for this game, and shared under the same licence: creativecommons.org/licenses/by-sa/3.0', 'level': level, 'blurb': blurb, 'intro': intro, 'start': dict(zip(('area', 'x', 'y'), start)), 'areas': areas, 'people': people, 'talks': talks, 'quests': quests, 'items': items, 'monsters': monsters, 'endings': endings}
+    a = {'format': 1, 'id': slug, 'title': title, 'author': 'Adapted for BG Minus 1', 'licence': 'CC-BY-SA-' + sa, 'credit': credit + ' Changed for this game, and shared under the same licence: creativecommons.org/licenses/by-sa/' + sa, 'level': level, 'blurb': blurb, 'intro': intro, 'start': dict(zip(('area', 'x', 'y'), start)), 'areas': areas, 'people': people, 'talks': talks, 'quests': quests, 'items': items, 'monsters': monsters, 'endings': endings, **more}
     json.dump(a, open(f'{OUT}/{slug}.json', 'w'), indent=1, ensure_ascii=False); print(slug, sum(len(x['things']) for x in areas.values()), 'things', len(talks), 'talks')
 CENTI = {'base': 'rat', 'name': 'Giant centipede', 'look': 'centipede', 'pack': 0, 'ac': 13, 'hp': '1d6+1', 'cr': '1/4', 'xp': 50, 'atks': [{'n': 'Bite', 'hit': 4, 'dmg': '1d4+2', 'dt': 'piercing', 'extra': '1d6', 'edt': 'poison', 'save': ['con', 11]}]}
 MISC = lambda n, d: {'name': n, 'type': 'misc', 'value': 0, 'desc': d}

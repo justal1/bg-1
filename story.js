@@ -7,20 +7,23 @@
      class:rogue     anyone in the party is one       race:highelf         likewise
      gold>=50        enough coin                      level>=4             main character's level
      killed:group    every monster in the group is dead
+     nights>=2       long rests taken (or days away) since this adventure began
    Effects, joined with ",":
      set:flag  clear:flag  give:item*2  take:item  gold:50  gold:-50  xp:100 (each)  quest:id=stage
      join:id  leave:id  like:id+1  like:id-1  fight:id (person turns hostile)  spawn:group  remove:id
-     go:area/x/y  heal  rest  shop  end:ending */
+     go:area/x/y  heal  hurt:5 (whoever is talking)  rest  shop  end:ending
+
+   adv.nights is a list of { n, if, do, say }: what happens while the party sleeps through the nth night. */
 const Story = { TILES: {
   ' ': { n: 'Nothing', solid: 1, dark: 1, c: '#000000' }, '#': { n: 'Stone wall', solid: 1, dark: 1, c: '#5d625f' }, W: { n: 'Timber wall', solid: 1, dark: 1, c: '#6b4a30' }, R: { n: 'Rock', solid: 1, dark: 1, c: '#474f4c' },
   '.': { n: 'Flagstones', c: '#7e837c' }, '=': { n: 'Floorboards', c: '#94683f' }, ',': { n: 'Grass', c: '#5c7a3c' }, ':': { n: 'Path', c: '#9c8560' }, '"': { n: 'Bog (slow)', slow: 1, c: '#4a5436' }, '~': { n: 'Deep water', solid: 1, c: '#274f56' }, '-': { n: 'Bare earth', c: '#5f4c3a' }, T: { n: 'Tree', solid: 1, dark: 1, c: '#2f5230', under: ',' }, D: { n: 'Dead tree', solid: 1, c: '#6f6353', under: '"' } },
-PROPS: { table: ['Table', 1], roundtable: ['Round table', 1], stool: ['Stool', 0], bed: ['Bed', 1], barrel: ['Barrel', 1], crate: ['Crate', 1], bookshelf: ['Bookshelf', 1], hearth: ['Hearth', 1, 1], torch: ['Standing torch', 0, 1], candles: ['Candles', 0, 1], campfire: ['Campfire', 1, 1], pillar: ['Pillar', 1], altar: ['Altar', 1], tomb: ['Tomb', 1], gravestone: ['Gravestone', 1], stone: ['Standing stone', 1], boulder: ['Boulder', 1], well: ['Well', 1], fence: ['Fence', 1], reeds: ['Reeds', 0], boat: ['Boat', 1], effigy: ['Straw effigy', 1], bell: ['Bell', 1], throne: ['Throne', 1], bones: ['Bones', 0], rug: ['Rug', 0], sign: ['Signpost', 1], cart: ['Cart', 1], stairs: ['Stairs', 0], house: ['House (give it a width and height, over timber wall)', 0, 1] },
+PROPS: { table: ['Table', 1], roundtable: ['Round table', 1], stool: ['Stool', 0], bed: ['Bed', 1], barrel: ['Barrel', 1], crate: ['Crate', 1], bookshelf: ['Bookshelf', 1], hearth: ['Hearth', 1, 1], torch: ['Standing torch', 0, 1], candles: ['Candles', 0, 1], campfire: ['Campfire', 1, 1], pillar: ['Pillar', 1], altar: ['Altar', 1], tomb: ['Tomb', 1], gravestone: ['Gravestone', 1], stone: ['Standing stone', 1], boulder: ['Boulder', 1], well: ['Well', 1], fence: ['Fence', 1], reeds: ['Reeds', 0], boat: ['Boat', 1], effigy: ['Straw effigy', 1], bell: ['Bell', 1], throne: ['Throne', 1], bones: ['Bones', 0], rug: ['Rug', 0], sign: ['Signpost', 1], cart: ['Cart', 1], stairs: ['Stairs', 0], waterwheel: ['Water wheel', 1], millstone: ['Millstone', 1], cage: ['Iron cage', 1, 1], sac: ['Fungal sac', 1], prism: ['Blue prism', 1, 1], loom: ['Loom', 1], house: ['House (give it a width and height, over timber wall)', 0, 1] },
 MOODS: { day: 'Daylight', dusk: 'Dusk', night: 'Moonlit night', indoors: 'Indoors, warm', crypt: 'Underground, dark' } };
 Story.split = s => Array.isArray(s) ? s : String(s || '').split(/[,;\n]/).map(x => x.trim()).filter(Boolean);
 /* G is the running game: { flags, quests, bag, gold, likes, party (units), killed(group) } */
 Story.test = (cond, G) => Story.split(cond).every(c => {
-  let not = false; if (c[0] == '!') { not = true; c = c.slice(1).trim(); } let v; const m = /^(gold|level|liked:([\w-]+))\s*(>=|<=|=|>|<)\s*(-?\d+)$/.exec(c);
-  if (m) { const a = m[1] == 'gold' ? G.gold : m[1] == 'level' ? G.party[0]?.level || 1 : G.likes[m[2]] || 0, b = +m[4]; v = { '>=': a >= b, '<=': a <= b, '=': a == b, '>': a > b, '<': a < b }[m[3]]; }
+  let not = false; if (c[0] == '!') { not = true; c = c.slice(1).trim(); } let v; const m = /^(gold|level|nights|liked:([\w-]+))\s*(>=|<=|=|>|<)\s*(-?\d+)$/.exec(c);
+  if (m) { const a = m[1] == 'gold' ? G.gold : m[1] == 'level' ? G.party[0]?.level || 1 : m[1] == 'nights' ? G.nights || 0 : G.likes[m[2]] || 0, b = +m[4]; v = { '>=': a >= b, '<=': a <= b, '=': a == b, '>': a > b, '<': a < b }[m[3]]; }
   else {
     const i = c.indexOf(':'), k = i < 0 ? '' : c.slice(0, i), x = i < 0 ? c : c.slice(i + 1);
     if (!k) v = !!G.flags[x]; else if (k == 'item') v = (G.bag[x] || 0) > 0 || G.party.some(u => Object.values(u.eq).includes(x)); else if (k == 'with') v = G.party.some(u => u.person == x && !u.dead);
@@ -32,9 +35,9 @@ Story.test = (cond, G) => Story.split(cond).every(c => {
 Story.effects = s => Story.split(s).map(e => {
   const i = e.indexOf(':'), k = i < 0 ? e : e.slice(0, i), x = i < 0 ? '' : e.slice(i + 1); let m;
   if (k == 'like' && (m = /^([\w-]+)\s*([+-]\d+)$/.exec(x))) return [k, m[1], +m[2]]; if (k == 'give' || k == 'take') { m = x.split('*'); return [k, m[0], +(m[1] || 1)]; }
-  if (k == 'quest') { m = x.split('='); return [k, m[0], m[1] ?? '1']; } if (k == 'gold' || k == 'xp') return [k, '', +x || 0]; return [k, x, 1];
+  if (k == 'quest') { m = x.split('='); return [k, m[0], m[1] ?? '1']; } if (k == 'gold' || k == 'xp' || k == 'hurt') return [k, '', +x || 0]; return [k, x, 1];
 });
-const VERBS = 'set clear give take gold xp quest join leave like fight spawn remove go heal rest shop end'.split(' ');
+const VERBS = 'set clear give take gold xp quest join leave like fight spawn remove go heal hurt rest shop end'.split(' ');
 Story.opening = (talk, G) => (talk.open || []).find(o => Story.test(o.if, G))?.to || Object.keys(talk.nodes)[0];
 Story.tile = (area, x, y) => Story.TILES[area.rows[y]?.[x]] || Story.TILES[' '];
 
@@ -44,7 +47,7 @@ Story.check = adv => {
   if (adv.format !== 1) bad('Adventure', 'This is not a version 1 adventure file.'); if (!adv.title) warn('Adventure', 'It has no title.');
   const groups = new Set(), set = new Set(), asked = [], stage = (w, q, st) => { if (!adv.quests?.[q]) bad(w, `There is no quest called "${q}".`); else if (st !== undefined && !(st in (adv.quests[q].stages || {}))) bad(w, `Quest "${q}" has no stage "${st}".`); };
   for (const a of Object.values(areas)) for (const t of a.things || []) { if (t.group) groups.add(t.group); if (t.k == 'npc' && t.group) groups.add(t.group); }
-  const cond = (w, s) => { for (let c of Story.split(s)) { c = c.replace(/^!\s*/, ''); if (/^(gold|level|liked:[\w-]+)\s*(>=|<=|=|>|<)\s*-?\d+$/.test(c)) continue; const [k, ...r] = c.split(':'), x = r.join(':'); if (!r.length) { if (/[<>=]/.test(k)) bad(w, `I do not understand the condition "${c}".`); else asked.push([w, k]); }
+  const cond = (w, s) => { for (let c of Story.split(s)) { c = c.replace(/^!\s*/, ''); if (/^(gold|level|nights|liked:[\w-]+)\s*(>=|<=|=|>|<)\s*-?\d+$/.test(c)) continue; const [k, ...r] = c.split(':'), x = r.join(':'); if (!r.length) { if (/[<>=]/.test(k)) bad(w, `I do not understand the condition "${c}".`); else asked.push([w, k]); }
     else if (k == 'item') { if (!items(x)) bad(w, `There is no item called "${x}".`); } else if (k == 'with') { if (!people[x]) bad(w, `There is no person called "${x}".`); } else if (k == 'class') { if (!SRD.CLASSES[x]) bad(w, `There is no class called "${x}".`); } else if (k == 'race') { if (!SRD.RACES[x]) bad(w, `There is no race called "${x}".`); } else if (k == 'killed') { if (!groups.has(x)) bad(w, `No monsters belong to a group called "${x}".`); } else if (k == 'quest') { const [q, st] = x.split('='); stage(w, q, st); } else bad(w, `I do not understand the condition "${c}".`); } };
   const spot = (w, area, x, y) => { const a = areas[area]; if (!a) bad(w, `There is no area called "${area}".`); else if (Story.tile(a, x, y).solid) bad(w, `It leads to ${area} ${x},${y}, which is blocked.`); else if ((a.things || []).some(t => t.k == 'exit' && Math.hypot(x - Math.max(t.x, Math.min(x, t.x + (t.w || 1) - 1)), y - Math.max(t.y, Math.min(y, t.y + (t.h || 1) - 1))) < 2)) warn(w, `It leads to ${area} ${x},${y}, which is so close to a way out that the party may walk straight back. Leave two tiles.`); };
   const eff = (w, s) => { for (const [k, x, n] of Story.effects(s)) { if (!VERBS.includes(k)) bad(w, `I do not understand the effect "${k}${x && ':' + x}".`); else if (k == 'set') set.add(x); else if ((k == 'give' || k == 'take') && !items(x)) bad(w, `There is no item called "${x}".`); else if (k == 'quest') stage(w, x, n); else if (['join', 'leave', 'like', 'fight', 'remove'].includes(k) && !people[x]) bad(w, `There is no person called "${x}".`); else if (k == 'spawn' && !groups.has(x)) bad(w, `No monsters belong to a group called "${x}".`); else if (k == 'end' && !adv.endings?.[x]) bad(w, `There is no ending called "${x}".`); else if (k == 'go') { const [a, X, Y] = x.split('/'); spot(w, a, +X, +Y); } } };
@@ -61,6 +64,7 @@ Story.check = adv => {
       for (const it of t.items || []) if (!items(String(it).split('*')[0])) bad(w, `There is no item called "${it}".`); cond(w, t.if); eff(w, t.do); if (t.secret) cond(w, t.known);
     }
   }
+  for (const q of adv.nights || []) { const w = `Night ${q.n}`; if (!(q.n > 0)) bad('Nights', 'A night needs a number, counting from 1.'); cond(w, q.if); eff(w, q.do); }
   for (const [id, p] of Object.entries(people)) { const w = p.name || id; if (p.talk && !talks[p.talk]) bad(w, `There is no conversation called "${p.talk}".`); if (p.cls && !SRD.CLASSES[p.cls]) bad(w, `There is no class called "${p.cls}".`); if (p.companion && !p.cls) bad(w, 'Companions need a class.'); for (const it of p.shop || []) if (!items(it)) bad(w, `There is no item called "${it}".`); if (p.mon && !mons(p.mon)) bad(w, `There is no monster called "${p.mon}".`); if (p.dies) eff(w, p.dies); }
   for (const [id, t] of Object.entries(talks)) {
     const seen = new Set(), go = n => { if (!n || seen.has(n)) return; seen.add(n); for (const c of t.nodes?.[n]?.say || []) { go(c.to); go(c.fail); } }; if (!Object.keys(t.nodes || {}).length) { bad(`Talk: ${id}`, 'It has no lines.'); continue; }

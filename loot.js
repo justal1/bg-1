@@ -3,7 +3,7 @@
 const LUCK = { small: ['potion', 'potion', 'antitoxin', 'garnet', 'garnet', 'scrollsleep', 'scrollbless', 'dagger'], good: ['potion2', 'potion', 'potion', 'pearl', 'scrollweb', 'scrollshatter', 'scrollbless', 'garnet*3'], deep: ['potion2', 'potion2', 'pearl', 'pearl*2', 'scrollfireball', 'scrollrevivify', 'scrollshatter'] };
 G.cr = u => { const c = R.monster(u.mon)?.cr ?? 0, [a, b] = String(c).split('/'); return b ? a / b : +c; };
 /* A captain or a named villain, rather than one of a crowd */
-G.boss = u => { const p = G.adv.people[u.person]; return !u.pc && (p ? G.cr(u) >= 3 || !!G.adv.monsters?.[u.mon] : G.cr(u) >= 3 && !G.units.some(q => q != u && q.mon == u.mon)); };
+G.boss = u => { const p = G.adv.people[u.person]; return !u.pc && (p ? G.cr(u) >= 3 || (!!G.adv.monsters?.[u.mon] && !G.units.some(q => q != u && q.mon == u.mon)) : G.cr(u) >= 3 && !G.units.some(q => q != u && q.mon == u.mon)); };
 /* Something somebody in the party would be glad of: a +1 version of what they use, or a charm */
 G.prize = () => {
   const wants = []; for (const u of G.party) for (const s of ['main', 'ranged', 'armour', 'off']) { const it = R.item(u.eq?.[s]); if (it && !it.bonus && SRD.ITEMS[it.base || it.id] && ['weapon', 'armour', 'shield'].includes(it.type)) { const id = 'fine_' + (it.base || it.id).replace(/^worn_/, ''); if (!G.bag[id] && !G.party.some(p => Object.values(p.eq).includes(id))) wants.push(id, ...(s == 'main' ? [id] : [])); } }
