@@ -11,9 +11,14 @@ Three.js r147, plain scripts, no build step. Run `./play.sh`, then open http://l
 | `game.js` | The running game: orders, paths, rounds, monster minds, saving |
 | `tactics.js` | Difficulty settings, companions' tactics, monsters' minds |
 | `loot.js` | What the fallen carry, and searching them |
+| `road.js` | The journey: the world map, travel, and what a party keeps between adventures |
 | `ui.js`, `main.js` | Panels and conversations; title screen, mouse, touch and keys |
 | `editor.html/.js/.css` | The adventure editor |
 | `adventures/` | `drowned-bell.json`, the starter adventure, and six adapted from other people's (see the end). Format guide: `ADVENTURES.md` |
+
+## The Journey
+One party of up to six walks between every adventure on a map. Gear, gold, valuables and experience go with them; keys and quest papers stay behind. You can leave an adventure from where you came in and go back later. Anyone who does not fit waits at the Crossways, which also has a market and raises the dead. Travelling rests everybody. For each level a party is above an adventure's, its enemies get 35% more hit points, +1 to hit and a fifth more damage. Adventures made in the editor appear in the east of the map. A new built-in adventure needs a spot and a road in `ROAD`, at the top of `road.js`.
+The journey has its own saves (`barrow-save-camp-*`), so playing one adventure alone never disturbs it.
 
 ## Where it departs from the tabletop
 - Time is real, with pause. Everyone has their own 6-second round: one action, bonus action and reaction. Initiative decides who starts sooner.
@@ -37,6 +42,8 @@ Core is comfortable, Hard knocks one person down in most fights, Brutal loses so
     python3 test/cdp.py test/glitch2.py things            # the same for every prop and creature (or: walk)
     python3 test/cdp.py test/crowd.py                     # parties of six must not jam
     python3 test/cdp.py test/tactics.py                   # tactics, orders, pausing, difficulty
+    python3 test/cdp.py test/road.py                      # the journey: travel, leaving halfway, gear, saving
+    python3 test/cdp.py test/rise.py 5 4                  # does a level 1 place stay worth fighting in at level 5
     python3 test/cdp.py test/phone.py                     # the opening of an adventure, with taps alone
     python3 test/cdp.py test/loot.py                      # searching bodies, and what enemies are worth
     python3 test/cdp.py test/arena.py hard 20             # win rates in set fights: story | core | hard | brutal

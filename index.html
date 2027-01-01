@@ -11,8 +11,9 @@
 <canvas id="c" aria-label="Game view"></canvas><div id="shade"></div><div id="floats" aria-hidden="true"></div><div id="boxsel" hidden></div>
 <p id="loading">Lighting the candles...</p>
 <main id="menu"><h1>BG Minus 1</h1><p class="tag">Six adventurers, one pause button, and the rules you already know.</p><div id="mods"></div>
-  <nav><button id="m_cont" class="go" hidden>Continue</button><a class="btn" href="editor.html">Make an adventure</a><label class="btn" for="m_file">Open an adventure file</label><input type="file" id="m_file" accept=".json,application/json" hidden><button id="m_help">How to play</button></nav>
+  <nav><button id="m_cont" class="go" hidden>Continue the last one</button><a class="btn" href="editor.html">Make an adventure</a><label class="btn" for="m_file">Open an adventure file</label><input type="file" id="m_file" accept=".json,application/json" hidden><button id="m_help">How to play</button></nav>
   <p class="small">Uses the System Reference Document 5.1 by Wizards of the Coast LLC, under CC-BY-4.0. Not affiliated with or endorsed by Wizards of the Coast.</p></main>
+<section id="map"></section>
 <section id="hud">
   <div id="place"></div><div id="paused" aria-live="polite"><b>Paused</b><span></span></div>
   <div id="side"></div>
@@ -23,5 +24,5 @@
 <section id="talk" hidden><img alt=""><div><h2></h2><p></p><ol></ol></div></section>
 <div id="panel" hidden><div class="sheet"><button class="x" aria-label="Close">Close</button><div id="body"></div></div></div>
 <div id="fade"><span></span></div>
-<script src="vendor/three.min.js"></script><script src="srd.js"></script><script src="rules.js"></script><script src="story.js"></script><script src="audio.js"></script><script src="world.js"></script><script src="game.js"></script><script src="tactics.js"></script><script src="ui.js"></script><script src="loot.js"></script><script src="main.js"></script>
+<script src="vendor/three.min.js"></script><script src="srd.js"></script><script src="rules.js"></script><script src="story.js"></script><script src="audio.js"></script><script src="world.js"></script><script src="game.js"></script><script src="tactics.js"></script><script src="ui.js"></script><script src="loot.js"></script><script src="road.js"></script><script src="main.js"></script>
 </body></html>

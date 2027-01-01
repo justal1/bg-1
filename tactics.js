@@ -1,7 +1,7 @@
 /* How everyone decides what to do: difficulty, companions' tactics, and monsters' minds. Loaded after game.js. */
 const DIFF = { // hurt: damage your party takes. hit: bonus to enemy attack rolls. hp: enemy hit points. dull: enemies only ever go for the nearest
   story: { n: 'Story', d: 'You take half damage, and enemies are simple-minded.', hurt: .5, hit: -1, hp: 1, dull: 1 }, core: { n: 'Core rules', d: 'The rules as written.', hurt: 1, hit: 0, hp: 1 }, hard: { n: 'Hard', d: 'Enemies have half as many hit points again, hit more often and do a quarter more damage.', hurt: 1.25, hit: 2, hp: 1.5 }, brutal: { n: 'Brutal', d: 'Enemies have double hit points, hit far more often and do half as much damage again. Expect to lose people.', hurt: 1.5, hit: 4, hp: 2 } };
-G.setDiff = k => { G.opt.diff = k in DIFF ? k : 'core'; R.diff = DIFF[G.opt.diff]; for (const u of [...G.units, ...Object.values(G.world).flatMap(w => w.units || [])]) G.toughen(u); };
+G.setDiff = k => { G.opt.diff = k in DIFF ? k : 'core'; const D = DIFF[G.opt.diff], up = G.rise || 0; /* on a journey, enemies keep up with a party above the adventure's level */ R.diff = { ...D, hp: D.hp * (1 + .35 * up), hit: D.hit + up, hurt: D.hurt * (1 + .2 * up) }; for (const u of [...G.units, ...Object.values(G.world).flatMap(w => w.units || [])]) G.toughen(u); };
 G.toughen = u => { if (!u.mon || u.dead) return; const was = u.hpk || 1, now = R.diff?.hp || 1; if (was == now) return; u.hpk = now; u.hp = Math.max(1, Math.round(u.hp * now / was)); u.maxhp = Math.round(u.maxhp * now / was); };
 
 /* The encounter difficulty from the SRD-era budget: 0 trivial, 1 easy, 2 medium, 3 hard, 4 deadly */

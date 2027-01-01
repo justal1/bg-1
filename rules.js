@@ -9,7 +9,7 @@ R.roll = (s, o = {}) => { const [n, d, b] = R.parse(s); let t = b; for (let i = 
 R.avg = s => { const [n, d, b] = R.parse(s); return Math.floor(n * (d + 1) / 2 + b); };
 R.item = id => {
   if (!id) return null; const made = /^(worn|fine)_(.+)$/.exec(id); if (made && !R.custom.items?.[id]) { const b = R.item(made[2]); return made[1] == 'worn' ? { ...b, id, base: b.base || b.id, n: 'Worn ' + b.n.toLowerCase(), value: Math.max(2, Math.round(b.value / 5)) } : { ...b, id, base: b.base || b.id, n: b.n + ' +1', bonus: (b.bonus || 0) + 1, value: b.value + 400 }; }
-  const c = R.custom.items?.[id]; if (!c) return SRD.ITEMS[id] ? { id, ...SRD.ITEMS[id] } : { id, n: id, type: 'misc', value: 0 };
+  const c = R.custom.items?.[id] || R.carry?.[id]; if (!c) return SRD.ITEMS[id] ? { id, ...SRD.ITEMS[id] } : { id, n: id, type: 'misc', value: 0 };
   return { type: 'misc', value: 0, ...(SRD.ITEMS[c.base] || {}), ...c, n: c.name || c.n || SRD.ITEMS[c.base]?.n || id, id };
 };
 R.monster = id => { const c = R.custom.monsters?.[id]; return c ? { ...(SRD.MONSTERS[c.base] || SRD.MONSTERS.commoner), ...c, n: c.name || SRD.MONSTERS[c.base]?.n } : SRD.MONSTERS[id]; };
