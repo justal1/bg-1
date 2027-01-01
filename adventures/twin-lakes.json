@@ -4452,7 +4452,7 @@
      ]
     },
     "wife": {
-     "text": "\"*So did I,*\" says the ash. \"*You see? It does not* help.*\"",
+     "text": "\"*So did I,*\" says the ash. \"*You see? It does not help.*\"",
      "say": [
       {
        "text": "Step back from the glass.",
@@ -4512,7 +4512,7 @@
      "who": "vuk"
     },
     "miss": {
-     "text": "\"*That,*\" says the ash, pouring itself between you and the stone, \"*is* mine.*\"",
+     "text": "\"*That,*\" says the ash, pouring itself between you and the stone, \"*is mine.*\"",
      "say": [
       {
        "text": "Fight!",

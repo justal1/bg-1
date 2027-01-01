@@ -12,6 +12,7 @@ Three.js r147, plain scripts, no build step. Run `./play.sh`, then open http://l
 | `tactics.js` | Difficulty settings, companions' tactics, monsters' minds |
 | `loot.js` | What the fallen carry, and searching them |
 | `road.js` | The journey: the world map, travel, and what a party keeps between adventures |
+| `saga.js` | The story that runs through the journey: scenes on the road, what companions think, who waits at the inn |
 | `ui.js`, `main.js` | Panels and conversations; title screen, mouse, touch and keys |
 | `editor.html/.js/.css` | The adventure editor |
 | `adventures/` | `drowned-bell.json`, the starter adventure, and seven adapted from other people's (see the end). Format guide: `ADVENTURES.md` |
@@ -41,6 +42,8 @@ Core is comfortable, Hard knocks one person down in most fights, Brutal loses so
     python3 test/cdp.py test/glitch.py                    # share of pixels that flicker as the view slides
     python3 test/cdp.py test/glitch2.py things            # the same for every prop and creature (or: walk)
     python3 test/cdp.py test/crowd.py                     # parties of six must not jam
+    python3 test/cdp.py test/saga.py checks               # the main story: scenes, opinions, people leaving
+    python3 test/cdp.py test/saga.py home 1 core 4        # a bot plays the main story: home | burn | swap | keeper
     python3 test/cdp.py test/nights.py                    # the clock in Twin Lakes, and days spent away
     python3 test/cdp.py test/tactics.py                   # tactics, orders, pausing, difficulty
     python3 test/cdp.py test/road.py                      # the journey: travel, leaving halfway, gear, saving
@@ -50,6 +53,9 @@ Core is comfortable, Hard knocks one person down in most fights, Brutal loses so
     python3 test/cdp.py test/loot.py                      # searching bodies, and what enemies are worth
     python3 test/cdp.py test/arena.py hard 20             # win rates in set fights: story | core | hard | brutal
     python3 test/cdp.py test/play.py rest 1 own core      # a bot plays to an ending: rest | slain | warden
+
+## The story of the journey
+The inn on the map, the Crossways, is an adventure like any other: `adventures/crossways.json`, written by `tools/crossways.py`. Six companions live there, and remember everything you do everywhere else. They talk on the road and at long rests, judge how you finish each place, fall out with each other, and leave if you treat them badly. The main story opens up as places on the map are finished: the cellar after three. What `scenes`, `reacts`, `clues` and `more` mean is at the top of `saga.js`. A new built-in adventure should get a line for each ending in `RE`, a clue in `CLUES`, and an entry in `TELL`.
 
 ## Licence notice
 This work includes material taken from the System Reference Document 5.1 ("SRD 5.1") by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.

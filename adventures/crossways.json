@@ -1,0 +1,5369 @@
+{
+ "format": 1,
+ "id": "crossways",
+ "title": "The Crossways",
+ "author": "BG Minus 1",
+ "licence": "All rights reserved",
+ "level": 3,
+ "blurb": "An inn, a market and six roads.",
+ "intro": [
+  "It is raining, and it is late, and there is one light in the whole of the country. You go towards it.",
+  "Six roads meet here. There is an inn, called the Crossways, and it is full of people who have nowhere better to be."
+ ],
+ "start": {
+  "area": "inn",
+  "x": 11,
+  "y": 11
+ },
+ "areas": {
+  "inn": {
+   "name": "The Crossways",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWWWWWWWWWWWWW",
+    "W======W=W==============W",
+    "W========W==============W",
+    "W======WWW==============W",
+    "W=======================W",
+    "W=======================W",
+    "W=======================W",
+    "W=======================W",
+    "W=======================W",
+    "W=======================W",
+    "W=======================W",
+    "W=======================W",
+    "W=======================W",
+    "W=======================W",
+    "WWWWWWWWWWW==WWWWWWWWWWWW",
+    "          W==W           "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 11,
+     "y": 15,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "yard",
+      19,
+      15
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 4,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 11,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 6,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 6,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 7,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 7,
+     "p": "roundtable"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 7,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 8,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 3,
+     "p": "rug"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 12,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 11,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 11,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 1,
+     "p": "bookshelf",
+     "talk": "wallmap",
+     "look": "An old map of the country, painted on the wall."
+    },
+    {
+     "k": "chest",
+     "x": 21,
+     "y": 4,
+     "n": "Lost property",
+     "items": [
+      "potion",
+      "torchlight"
+     ],
+     "gold": 12
+    },
+    {
+     "k": "npc",
+     "x": 12,
+     "y": 3,
+     "id": "hanne",
+     "if": "!hannegone"
+    },
+    {
+     "k": "npc",
+     "x": 15,
+     "y": 5,
+     "id": "trader"
+    },
+    {
+     "k": "npc",
+     "x": 4,
+     "y": 4,
+     "id": "wat"
+    },
+    {
+     "k": "npc",
+     "x": 3,
+     "y": 8,
+     "id": "oda"
+    },
+    {
+     "k": "npc",
+     "x": 18,
+     "y": 6,
+     "id": "tansy"
+    },
+    {
+     "k": "npc",
+     "x": 21,
+     "y": 2,
+     "id": "aldous"
+    },
+    {
+     "k": "npc",
+     "x": 8,
+     "y": 10,
+     "id": "grusha",
+     "if": "finished>=1"
+    },
+    {
+     "k": "npc",
+     "x": 16,
+     "y": 10,
+     "id": "ilse",
+     "if": "finished>=1"
+    },
+    {
+     "k": "door",
+     "x": 7,
+     "y": 2,
+     "n": "Cellar door",
+     "lock": 13,
+     "key": "cellarkey",
+     "if": "finished>=3",
+     "say": "\"Mind that door, love,\" says Hanne, without looking up. \"The stairs are bad.\" She has never said anything before without looking up."
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 1,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 8,
+     "y": 1,
+     "n": "Cellar stairs",
+     "to": [
+      "cellar",
+      4,
+      6
+     ]
+    }
+   ]
+  },
+  "yard": {
+   "name": "The Crossways",
+   "mood": "day",
+   "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,T,,,,,,,T,,,T,,,,,,,,,,,TT",
+    "TT,,,,,T,,,,,,,,,,,,,,T,,,,,,::,,,,,,,,,,,,,,,,,,-,,,,,,,,TT",
+    "TT,,,,,,,T,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,---------,,,,TT",
+    "TT,,,,,T,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,-----------,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,-------------,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,-------------,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,T,,---------------,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,-------------::TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,-------------::TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,-----------:,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,---------,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,::-::,,,,,,TT",
+    "TT,,,T,,,,,,,,,,,,,,,,,,,,,,,::,,,,T,,,TT,,,,:::::,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,:::::,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,:::::,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,::,,,,,,,,:::::,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,:::::,,,:::::,,,,,,T,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,:::::::::::::::,,,,,,,,,,,,T,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,T:::::::::::::,,,,,T,,,,,,,,,,,,,,TT",
+    "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
+    "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,:::::::::::,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,:::::::::,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,::::,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,::::,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,##########,,,,,,::::,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,T,,#........#,,,,,::::,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,#........#,,,,::::,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,#.........,,,::::T,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,T,#.........,,::::,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,#.........,::::,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,#........#::::,,,,,,,,,::,T,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,#........#:::,,,,,,,,,,::T,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,####..####::,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,T,TT",
+    "TT,,,,,,T,,,,::::,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,::::,,,,,,,,,,,,,::T,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,::::,,,,,,,,,,,,,,::,,,,,,,,,,,,,T,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,::::,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,T,,,TT",
+    "TT,,,,,,,::::,,,,,T,,,,,,,,,T::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,T,,,,::::,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,::::,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TTTTTTT:::TTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 29,
+     "y": 0,
+     "w": 2,
+     "h": 1,
+     "n": "The open road",
+     "to": [
+      "road",
+      0,
+      0
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 59,
+     "y": 22,
+     "w": 1,
+     "h": 2,
+     "n": "The open road",
+     "to": [
+      "road",
+      0,
+      0
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 29,
+     "y": 45,
+     "w": 2,
+     "h": 1,
+     "n": "The open road",
+     "to": [
+      "road",
+      0,
+      0
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 0,
+     "y": 22,
+     "w": 1,
+     "h": 2,
+     "n": "The open road",
+     "to": [
+      "road",
+      0,
+      0
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 9,
+     "p": "house",
+     "w": 12,
+     "h": 5
+    },
+    {
+     "k": "prop",
+     "x": 44,
+     "y": 27,
+     "p": "house",
+     "w": 7,
+     "h": 4
+    },
+    {
+     "k": "exit",
+     "x": 19,
+     "y": 13,
+     "w": 2,
+     "h": 1,
+     "n": "The Crossways",
+     "to": [
+      "inn",
+      11,
+      12
+     ]
+    },
+    {
+     "k": "exit",
+     "x": 46,
+     "y": 30,
+     "w": 2,
+     "h": 1,
+     "n": "The stable",
+     "to": [
+      "stable",
+      6,
+      7
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 32,
+     "y": 24,
+     "p": "sign",
+     "talk": "sign"
+    },
+    {
+     "k": "prop",
+     "x": 35,
+     "y": 27,
+     "p": "well"
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 27,
+     "p": "campfire"
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 31,
+     "p": "cart"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 16,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 16,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 16,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 16,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 23,
+     "y": 16,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 24,
+     "y": 16,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 52,
+     "y": 32,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 52,
+     "y": 33,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 52,
+     "y": 34,
+     "p": "fence"
+    },
+    {
+     "k": "prop",
+     "x": 49,
+     "y": 7,
+     "p": "gallows",
+     "look": "A gallows, with nobody on it. Somebody has oiled the hinge, and put flowers at the foot. They are changed every week."
+    },
+    {
+     "k": "prop",
+     "x": 45,
+     "y": 10,
+     "p": "gravestone",
+     "look": "No names. The hanged do not get names. Somebody has scratched a small letter at the back of each, where it does not show."
+    },
+    {
+     "k": "prop",
+     "x": 47,
+     "y": 11,
+     "p": "gravestone",
+     "look": "No names. The hanged do not get names. Somebody has scratched a small letter at the back of each, where it does not show."
+    },
+    {
+     "k": "prop",
+     "x": 51,
+     "y": 11,
+     "p": "gravestone",
+     "look": "No names. The hanged do not get names. Somebody has scratched a small letter at the back of each, where it does not show."
+    },
+    {
+     "k": "prop",
+     "x": 53,
+     "y": 10,
+     "p": "gravestone",
+     "talk": "colgrave"
+    },
+    {
+     "k": "zone",
+     "x": 46,
+     "y": 7,
+     "w": 8,
+     "h": 6,
+     "once": true,
+     "if": "with:grusha,with:tansy,tansycol,!reck",
+     "talk": "reckoning"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 29,
+     "p": "altar",
+     "talk": "chapelbook"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 29,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 29,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 34,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 13,
+     "y": 34,
+     "n": "Down to the crypt",
+     "to": [
+      "crypt",
+      5,
+      5
+     ],
+     "if": "finished>=2",
+     "say": "The crypt stair is choked with leaves. The Lamp-Keepers have sent for somebody to clear it. It may be done when you come back."
+    },
+    {
+     "k": "npc",
+     "x": 34,
+     "y": 20,
+     "id": "hesketh",
+     "if": "finished>=2,metwat,!watdone"
+    },
+    {
+     "k": "npc",
+     "x": 36,
+     "y": 21,
+     "id": "g1",
+     "if": "finished>=2,metwat,!watdone"
+    },
+    {
+     "k": "npc",
+     "x": 36,
+     "y": 19,
+     "id": "g2",
+     "if": "finished>=2,metwat,!watdone"
+    },
+    {
+     "k": "exit",
+     "x": 2,
+     "y": 7,
+     "w": 1,
+     "h": 2,
+     "n": "A gap in the hedge",
+     "to": [
+      "seventh",
+      46,
+      30
+     ],
+     "if": "roadopen",
+     "say": "There is a gap in the hedge here, just as wide as a road. You cannot think why you noticed it."
+    }
+   ]
+  },
+  "stable": {
+   "name": "The stable",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWW",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "W============W",
+    "WWWWWW==WWWWWW",
+    "     W==W     "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 6,
+     "y": 10,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "yard",
+      46,
+      32
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 2,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 3,
+     "p": "cart",
+     "look": "A light cart, with a hidden floor. The floor has recently been full of something that somebody would like back."
+    },
+    {
+     "k": "prop",
+     "x": 3,
+     "y": 3,
+     "p": "reeds",
+     "look": "A stall. It has been kept for one grey mule. There is a little book of roads hanging from a nail: every place on your map, and a date beside each. All the dates are last year.",
+     "do": "set:muleknown"
+    },
+    {
+     "k": "chest",
+     "x": 1,
+     "y": 4,
+     "n": "The mule's nosebag",
+     "items": [
+      "cellarkey"
+     ]
+    },
+    {
+     "k": "zone",
+     "x": 4,
+     "y": 4,
+     "w": 7,
+     "h": 4,
+     "once": true,
+     "if": "with:tansy,finished>=2,!crewdone",
+     "talk": "crew"
+    },
+    {
+     "k": "mon",
+     "x": 3,
+     "y": 5,
+     "m": "bandit",
+     "group": "crew",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 11,
+     "y": 5,
+     "m": "bandit",
+     "group": "crew",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 10,
+     "y": 7,
+     "m": "thug",
+     "n": "Nell's big man",
+     "group": "crew",
+     "hidden": true
+    },
+    {
+     "k": "npc",
+     "x": 7,
+     "y": 2,
+     "id": "nell",
+     "if": "finished>=2,!crewdone"
+    }
+   ]
+  },
+  "cellar": {
+   "name": "Under the inn",
+   "mood": "crypt",
+   "rows": [
+    "######################",
+    "#..........#.........#",
+    "#..........#.........#",
+    "#..........#.........#",
+    "#..........#.........#",
+    "#....................#",
+    "#....................#",
+    "#..........#.........#",
+    "#..........#.........#",
+    "#..........#.........#",
+    "#....................#",
+    "#....................#",
+    "#....................#",
+    "#....................#",
+    "#....................#",
+    "######################"
+   ],
+   "things": [
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 3,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 4,
+     "y": 3,
+     "n": "Up to the inn",
+     "to": [
+      "inn",
+      8,
+      5
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 2,
+     "y": 1,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 2,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 12,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 13,
+     "p": "barrel"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 1,
+     "p": "crate"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 12,
+     "y": 12,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 17,
+     "y": 3,
+     "p": "altar",
+     "talk": "ledger"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 1,
+     "p": "bookshelf",
+     "look": "A shelf of things, each with a label in a neat hand. A tin bell. A scrap of red bandanna. A page of a prayer-book. A pipe. Each of them is dated last autumn. Every one of them is a place on your map."
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 1,
+     "p": "bookshelf",
+     "look": "A shelf of things, each with a label in a neat hand. A tin bell. A scrap of red bandanna. A page of a prayer-book. A pipe. Each of them is dated last autumn. Every one of them is a place on your map."
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 11,
+     "p": "roundtable",
+     "look": "A child's dolls' house. No: it is a town. Every roof, every chimney, and two hundred and twelve little people, whittled from firewood. She has done the faces."
+    },
+    {
+     "k": "mon",
+     "x": 13,
+     "y": 12,
+     "m": "echo",
+     "group": "cellar",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 19,
+     "y": 13,
+     "m": "echo",
+     "group": "cellar",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 13,
+     "y": 7,
+     "m": "echo",
+     "group": "cellar",
+     "hidden": true
+    }
+   ]
+  },
+  "crypt": {
+   "name": "Under the chapel",
+   "mood": "crypt",
+   "rows": [
+    "##################################",
+    "##################################",
+    "#############...................##",
+    "###......####...................##",
+    "###......####...................##",
+    "###.............................##",
+    "###.............................##",
+    "###......####...................##",
+    "###......####...................##",
+    "###......####...................##",
+    "#############...................##",
+    "#############...................##",
+    "#############...................##",
+    "#####################..###########",
+    "#####################..###########",
+    "#####################..###########",
+    "##############.................###",
+    "##############.................###",
+    "##############.................###",
+    "##############.................###",
+    "##############.................###",
+    "##############.................###",
+    "##############.................###",
+    "##############.................###",
+    "##################################",
+    "##################################"
+   ],
+   "things": [
+    {
+     "k": "prop",
+     "x": 5,
+     "y": 3,
+     "p": "stairs"
+    },
+    {
+     "k": "exit",
+     "x": 5,
+     "y": 3,
+     "n": "Up to the chapel",
+     "to": [
+      "yard",
+      11,
+      33
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 3,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 19,
+     "y": 3,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 3,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 28,
+     "y": 3,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 16,
+     "y": 11,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 28,
+     "y": 11,
+     "p": "tomb"
+    },
+    {
+     "k": "prop",
+     "x": 13,
+     "y": 2,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 2,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 3,
+     "p": "altar",
+     "talk": "niches"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 8,
+     "p": "bones"
+    },
+    {
+     "k": "prop",
+     "x": 26,
+     "y": 7,
+     "p": "bones"
+    },
+    {
+     "k": "door",
+     "x": 21,
+     "y": 13,
+     "w": 2,
+     "n": "Lead door"
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 21,
+     "p": "tomb",
+     "talk": "master"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 16,
+     "p": "bookshelf",
+     "look": "Slates, primers, and a cane. Somebody was buried with his whole schoolroom."
+    },
+    {
+     "k": "prop",
+     "x": 15,
+     "y": 16,
+     "p": "bookshelf",
+     "look": "Slates, primers, and a cane. Somebody was buried with his whole schoolroom."
+    },
+    {
+     "k": "prop",
+     "x": 30,
+     "y": 16,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 14,
+     "y": 23,
+     "p": "candles"
+    },
+    {
+     "k": "mon",
+     "x": 18,
+     "y": 6,
+     "m": "skeleton",
+     "group": "crypt"
+    },
+    {
+     "k": "mon",
+     "x": 26,
+     "y": 5,
+     "m": "skeleton",
+     "group": "crypt"
+    },
+    {
+     "k": "mon",
+     "x": 23,
+     "y": 9,
+     "m": "skeleton",
+     "group": "crypt"
+    },
+    {
+     "k": "mon",
+     "x": 29,
+     "y": 9,
+     "m": "skeletonarcher",
+     "group": "crypt"
+    },
+    {
+     "k": "mon",
+     "x": 22,
+     "y": 18,
+     "m": "usher",
+     "group": "usher"
+    }
+   ]
+  },
+  "seventh": {
+   "name": "The seventh road",
+   "mood": "dusk",
+   "rows": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,T,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,T,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,T,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,T,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,T,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,T,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,T,,,,,,,TT",
+    "TT,,,,,,,,,,,,T,,,::::::::::,,,,,,,,,,,,,,T,,,,,,,,,,,,,TT",
+    "TT,T,,,,,,,,,,,,::::::::::::::,,,,,,,,,,,,,,,,T,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,::::::::::::::::,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,T,,,,::::::::::::::::,,,,,,,,T,,,,,,,,,,,,T,,,TT",
+    "TT,,,,,,:::::::::::::::::::::::::::,T,,,,,T,,,,,,,,,,,,,TT",
+    "TT,,,,,,:::::::::::::::::::::::::::,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,::::::::::::::::::,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,::::::::::::::::,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,::::::::::::::::,,,,,,,,,,,,,,,T,,,,,,,,,TT",
+    "TT,,,,,,,,,,T,,,::::::::::::::,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,::::::::::,,,,,,,,,,,,,,,,,,,,,,T,,,,,TT",
+    "TT,,T,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,T,,,,,TT",
+    "TT,,,,,,,,,,,,T,,,T,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,::,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,::::::::::::::::::::::::::::::::::::::::::::::::",
+    "TT,,,,,,,,::::::::::::::::::::::::::::::::::::::::::::::::",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,T,,,TT",
+    "TT,,,,,,,,,,,,T,,,,,,,,,,,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,T,,TT",
+    "TT,,,,,,,,,,,,,T,,,,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,T,,,,,,,,,,,,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TT,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,TT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 57,
+     "y": 29,
+     "w": 1,
+     "h": 2,
+     "n": "Back to the Crossways",
+     "to": [
+      "yard",
+      8,
+      7
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 12,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 30,
+     "y": 12,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 6,
+     "y": 22,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 31,
+     "y": 22,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 8,
+     "y": 32,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 30,
+     "y": 33,
+     "p": "house"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 4,
+     "p": "house",
+     "w": 10,
+     "h": 5
+    },
+    {
+     "k": "exit",
+     "x": 22,
+     "y": 8,
+     "w": 2,
+     "h": 1,
+     "n": "The toll house",
+     "to": [
+      "tollhouse",
+      10,
+      11
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 22,
+     "y": 20,
+     "p": "well",
+     "look": "The bucket is halfway up. It has been halfway up for sixty years."
+    },
+    {
+     "k": "prop",
+     "x": 25,
+     "y": 28,
+     "p": "sign",
+     "look": "SEVENWAYS. Market on Thursday. It is Thursday."
+    },
+    {
+     "k": "prop",
+     "x": 28,
+     "y": 22,
+     "p": "cart"
+    },
+    {
+     "k": "prop",
+     "x": 38,
+     "y": 27,
+     "p": "campfire",
+     "look": "The flames are quite still. They are warm."
+    },
+    {
+     "k": "npc",
+     "x": 20,
+     "y": 23,
+     "id": "baker"
+    },
+    {
+     "k": "npc",
+     "x": 25,
+     "y": 18,
+     "id": "child"
+    },
+    {
+     "k": "npc",
+     "x": 28,
+     "y": 18,
+     "id": "smith"
+    },
+    {
+     "k": "npc",
+     "x": 18,
+     "y": 17,
+     "id": "widow"
+    },
+    {
+     "k": "zone",
+     "x": 34,
+     "y": 27,
+     "w": 4,
+     "h": 6,
+     "once": true,
+     "talk": "company"
+    },
+    {
+     "k": "mon",
+     "x": 32,
+     "y": 26,
+     "m": "lostman",
+     "group": "company",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 31,
+     "y": 29,
+     "m": "lostman",
+     "group": "company",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 32,
+     "y": 31,
+     "m": "lostman",
+     "group": "company",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 35,
+     "y": 31,
+     "m": "lostman",
+     "group": "company",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 21,
+     "y": 12,
+     "m": "echo",
+     "group": "square"
+    },
+    {
+     "k": "mon",
+     "x": 25,
+     "y": 12,
+     "m": "echo",
+     "group": "square"
+    }
+   ]
+  },
+  "tollhouse": {
+   "name": "The toll house",
+   "mood": "indoors",
+   "rows": [
+    "WWWWWWWWWWWWWWWWWWWWWW",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "W====================W",
+    "WWWWWWWWWW==WWWWWWWWWW",
+    "         W==W         "
+   ],
+   "things": [
+    {
+     "k": "exit",
+     "x": 10,
+     "y": 14,
+     "w": 2,
+     "h": 1,
+     "n": "Outside",
+     "to": [
+      "seventh",
+      22,
+      10
+     ]
+    },
+    {
+     "k": "prop",
+     "x": 9,
+     "y": 1,
+     "p": "hearth"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 2,
+     "p": "table"
+    },
+    {
+     "k": "prop",
+     "x": 4,
+     "y": 3,
+     "p": "stool"
+    },
+    {
+     "k": "prop",
+     "x": 18,
+     "y": 1,
+     "p": "bed"
+    },
+    {
+     "k": "prop",
+     "x": 10,
+     "y": 4,
+     "p": "bell",
+     "talk": "tollbell",
+     "look": "The bell that she rang."
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 1,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 1,
+     "y": 11,
+     "p": "candles"
+    },
+    {
+     "k": "prop",
+     "x": 20,
+     "y": 11,
+     "p": "candles"
+    },
+    {
+     "k": "npc",
+     "x": 12,
+     "y": 6,
+     "id": "hannetoll",
+     "if": "!storydone"
+    },
+    {
+     "k": "zone",
+     "x": 4,
+     "y": 5,
+     "w": 14,
+     "h": 6,
+     "once": true,
+     "if": "!storydone",
+     "talk": "finale"
+    },
+    {
+     "k": "zone",
+     "x": 1,
+     "y": 4,
+     "w": 20,
+     "h": 9,
+     "once": true,
+     "if": "listdead,!storydone",
+     "talk": "finale"
+    },
+    {
+     "k": "npc",
+     "x": 10,
+     "y": 6,
+     "id": "listener",
+     "hidden": true,
+     "group": "strong"
+    },
+    {
+     "k": "npc",
+     "x": 10,
+     "y": 6,
+     "id": "listenerw",
+     "hidden": true,
+     "group": "weak"
+    },
+    {
+     "k": "mon",
+     "x": 5,
+     "y": 8,
+     "m": "echo",
+     "group": "strong",
+     "hidden": true
+    },
+    {
+     "k": "mon",
+     "x": 16,
+     "y": 8,
+     "m": "echo",
+     "group": "strong",
+     "hidden": true
+    }
+   ]
+  }
+ },
+ "people": {
+  "hanne": {
+   "name": "Hanne Toll",
+   "look": {
+    "female": 1,
+    "stout": 1,
+    "ears": 1,
+    "hair": "#9a9088",
+    "hairstyle": "bun",
+    "cloth": "#7a3038",
+    "cloth2": "#3a2a20"
+   },
+   "talk": "hanne"
+  },
+  "hannetoll": {
+   "name": "Hanne Toll",
+   "look": {
+    "female": 1,
+    "stout": 1,
+    "ears": 1,
+    "hair": "#9a9088",
+    "hairstyle": "long",
+    "cloth": "#35566b",
+    "cloak": "#2b3a30"
+   },
+   "talk": "finale"
+  },
+  "trader": {
+   "name": "The pedlar",
+   "shop": [
+    "potion"
+   ],
+   "look": {
+    "hair": "#3a2a20",
+    "beard": 1,
+    "cloth": "#5d6b35",
+    "cloak": "#3f4a2c"
+   },
+   "talk": "trader"
+  },
+  "wat": {
+   "name": "Wat Dunmore",
+   "companion": true,
+   "cls": "fighter",
+   "race": "hilldwarf",
+   "level": 1,
+   "skills": [
+    "athletics",
+    "perception"
+   ],
+   "bio": "A cheerful soldier with a goose. Likes: courage, kindness, lunch. Dislikes: leaving people behind.",
+   "look": {
+    "hair": "#c98a3a",
+    "beard": 1,
+    "cloth": "#7a2a2a",
+    "cloth2": "#3a2a20",
+    "skin": "#d99f7c",
+    "goose": 1
+   },
+   "talk": "wat"
+  },
+  "oda": {
+   "name": "Sister Oda",
+   "companion": true,
+   "cls": "cleric",
+   "race": "human",
+   "level": 1,
+   "skills": [
+    "medicine",
+    "religion",
+    "insight"
+   ],
+   "bio": "A priest who has stopped believing, and is annoyed that it still works. Likes: truth, burying people properly. Dislikes: bargains with the dead.",
+   "look": {
+    "female": 1,
+    "hair": "#2c211c",
+    "hairstyle": "short",
+    "cloth": "#c9bd97",
+    "cloth2": "#4a3a2a",
+    "skin": "#b9835f"
+   },
+   "talk": "oda"
+  },
+  "tansy": {
+   "name": "Tansy Quick",
+   "companion": true,
+   "cls": "rogue",
+   "race": "halfling",
+   "level": 1,
+   "skills": [
+    "stealth",
+    "sleight of hand",
+    "perception",
+    "deception"
+   ],
+   "bio": "She has told you four different stories about her mother. Likes: cleverness, mercy, getting paid. Dislikes: the law.",
+   "look": {
+    "female": 1,
+    "hair": "#a5522a",
+    "hairstyle": "curly",
+    "cloth": "#3f5a3a",
+    "cloak": "#2b2f38"
+   },
+   "talk": "tansy"
+  },
+  "aldous": {
+   "name": "Aldous Fenn",
+   "companion": true,
+   "cls": "wizard",
+   "race": "highelf",
+   "level": 1,
+   "skills": [
+    "arcana",
+    "history"
+   ],
+   "bio": "Six hundred years old, and mislaying some of them. Likes: kindness, old things. Dislikes: waste.",
+   "look": {
+    "hair": "#e6e4da",
+    "hairstyle": "long",
+    "beard": 1,
+    "cloth": "#35566b",
+    "cloth2": "#1f3340"
+   },
+   "talk": "aldous"
+  },
+  "grusha": {
+   "name": "Grusha Pell",
+   "companion": true,
+   "cls": "fighter",
+   "race": "halforc",
+   "level": 1,
+   "skills": [
+    "insight",
+    "intimidation",
+    "athletics"
+   ],
+   "bio": "She was the hangman at the Crossways. She has stopped. Likes: fairness, mercy. Dislikes: cruelty, and killing anybody who has given up.",
+   "look": {
+    "female": 1,
+    "hair": "#1d1a18",
+    "hairstyle": "braids",
+    "cloth": "#4a4a46",
+    "cloak": "#23262a",
+    "skin": "#8a9a6a"
+   },
+   "talk": "grusha"
+  },
+  "ilse": {
+   "name": "Ilse Thorn",
+   "companion": true,
+   "cls": "wizard",
+   "race": "human",
+   "level": 1,
+   "skills": [
+    "arcana",
+    "investigation",
+    "history"
+   ],
+   "bio": "A robber of graves, who calls it scholarship, and talks to a skull. Likes: answers, nerve. Dislikes: burying anything.",
+   "look": {
+    "female": 1,
+    "hair": "#d3a653",
+    "hairstyle": "bun",
+    "cloth": "#4a2f5e",
+    "cloak": "#2f2530"
+   },
+   "talk": "ilse"
+  },
+  "hesketh": {
+   "name": "Captain Hesketh",
+   "mon": "captain",
+   "look": {
+    "hair": "#9a9088",
+    "cloth": "#7a2a2a",
+    "wear": "breastplate"
+   },
+   "dies": "set:watdone,set:watfree,set:killedhes,like:wat-1,like:grusha-1",
+   "talk": "hesketh"
+  },
+  "g1": {
+   "name": "A soldier",
+   "mon": "guard",
+   "look": {
+    "hair": "#3a2a20",
+    "cloth": "#7a2a2a"
+   },
+   "talk": "guards"
+  },
+  "g2": {
+   "name": "A soldier",
+   "mon": "guard",
+   "look": {
+    "hair": "#a5522a",
+    "cloth": "#7a2a2a"
+   },
+   "talk": "guards"
+  },
+  "nell": {
+   "name": "Sweet Nell",
+   "mon": "nellm",
+   "look": {
+    "female": 1,
+    "hair": "#d9dcd8",
+    "hairstyle": "curly",
+    "cloth": "#c98d9a"
+   },
+   "dies": "set:crewdone,xp:100",
+   "talk": "nell"
+  },
+  "baker": {
+   "name": "A baker, in the middle of a word",
+   "talk": "still1",
+   "look": {
+    "stout": 1,
+    "hair": "#6b4023",
+    "cloth": "#dfe5e0"
+   }
+  },
+  "child": {
+   "name": "A child, in the middle of a skip",
+   "talk": "still2",
+   "look": {
+    "female": 1,
+    "hair": "#d3a653",
+    "hairstyle": "braids",
+    "cloth": "#7a3d4a"
+   }
+  },
+  "smith": {
+   "name": "A smith, in the middle of a swing",
+   "talk": "still3",
+   "look": {
+    "hair": "#1d1a18",
+    "beard": 1,
+    "cloth": "#4a3a2a"
+   }
+  },
+  "widow": {
+   "name": "A woman at a window",
+   "talk": "still4",
+   "look": {
+    "female": 1,
+    "hair": "#9a9088",
+    "hairstyle": "bun",
+    "cloth": "#2f2530"
+   }
+  },
+  "listener": {
+   "name": "The Listener",
+   "mon": "listener",
+   "dies": "set:listdead,xp:400"
+  },
+  "listenerw": {
+   "name": "The Listener, losing its place",
+   "mon": "listenerw",
+   "dies": "set:listdead,xp:400"
+  }
+ },
+ "talks": {
+  "hanne": {
+   "open": [
+    {
+     "if": "book",
+     "to": "caught"
+    },
+    {
+     "if": "methanne",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"In you come, love, and shut the weather out.\" The landlady has a face like a good loaf, and a big book open on the bar. \"Hanne Toll. Soup is hot. Beds are clean. Nobody here asks where you have been.\" She considers you. \"*I* ask. I am nosy. I pay fifty in gold for a story with a proper ending to it.\"",
+     "say": [
+      {
+       "text": "\"What sort of story?\"",
+       "to": "sort"
+      },
+      {
+       "text": "\"Who are all these people?\"",
+       "to": "who"
+      },
+      {
+       "text": "\"We will find you one.\"",
+       "do": "set:methanne,quest:toll=stories"
+      }
+     ],
+     "who": "hanne"
+    },
+    "sort": {
+     "text": "\"Somewhere that had something wrong with it, until you went. Six roads out of that door, and trouble at the end of each of them. You go and finish it, and then you come back here and tell me *how*. That is all. I write it down so that somebody will have.\"",
+     "say": [
+      {
+       "text": "\"Who are all these people?\"",
+       "to": "who"
+      },
+      {
+       "text": "\"We will find you one.\"",
+       "do": "set:methanne,quest:toll=stories"
+      }
+     ],
+     "who": "hanne"
+    },
+    "who": {
+     "text": "\"The dwarf with the goose is Wat. Do not ask about his company. The priest is off her religion. The little one will have your purse, and the old gentleman will lose his own. They are all waiting for something.\" She goes back to her glass. \"It is that sort of inn. Take as many as will go. They are eating me out of house and home.\"",
+     "say": [
+      {
+       "text": "\"What sort of story do you want?\"",
+       "to": "sort"
+      },
+      {
+       "text": "\"We will find you one.\"",
+       "do": "set:methanne,quest:toll=stories"
+      }
+     ],
+     "who": "hanne"
+    },
+    "again": {
+     "text": "\"Back again, and all your arms and legs,\" says Hanne. The book is already open. \"Sit. Eat. Tell me.\"",
+     "say": [
+      {
+       "text": "Tell her about Saltmere, and the bell under the water.",
+       "to": "t-drowned-bell",
+       "do": "set:told-drowned-bell,gold:50,xp:50",
+       "if": "done:drowned-bell,!told-drowned-bell,!storydone"
+      },
+      {
+       "text": "Tell her about the hollow tree, and what the Burfoots kept in it.",
+       "to": "t-vermin-hollow",
+       "do": "set:told-vermin-hollow,gold:50,xp:50",
+       "if": "done:vermin-hollow,!told-vermin-hollow,!storydone"
+      },
+      {
+       "text": "Tell her about Alder Cross, and its ghost.",
+       "to": "t-haunted-shrine",
+       "do": "set:told-haunted-shrine,gold:50,xp:50",
+       "if": "done:haunted-shrine,!told-haunted-shrine,!storydone"
+      },
+      {
+       "text": "Tell her about the choir under the ruined temple.",
+       "to": "t-lost-catacombs",
+       "do": "set:told-lost-catacombs,gold:50,xp:50",
+       "if": "done:lost-catacombs,!told-lost-catacombs,!storydone"
+      },
+      {
+       "text": "Tell her about the priest, and the dead inside the fort.",
+       "to": "t-swamp-chaos",
+       "do": "set:told-swamp-chaos,gold:50,xp:50",
+       "if": "done:swamp-chaos,!told-swamp-chaos,!storydone"
+      },
+      {
+       "text": "Tell her about the door under Lone Hill.",
+       "to": "t-goblin-hall",
+       "do": "set:told-goblin-hall,gold:50,xp:50",
+       "if": "done:goblin-hall,!told-goblin-hall,!storydone"
+      },
+      {
+       "text": "Tell her about the nineteen, and what was under the Chantry.",
+       "to": "t-smugglers-chantry",
+       "do": "set:told-smugglers-chantry,gold:50,xp:50",
+       "if": "done:smugglers-chantry,!told-smugglers-chantry,!storydone"
+      },
+      {
+       "text": "Tell her about Isthmus Town, and the queen in the bog.",
+       "to": "t-twin-lakes",
+       "do": "set:told-twin-lakes,gold:50,xp:50",
+       "if": "done:twin-lakes,!told-twin-lakes,!storydone"
+      },
+      {
+       "text": "\"Somebody with a grey mule was there before us. Every time.\"",
+       "to": "mule",
+       "if": "finished>=2,!askedmule"
+      },
+      {
+       "text": "\"How many roads are there here, Hanne?\"",
+       "to": "roads",
+       "if": "knowseven,!askedroads"
+      },
+      {
+       "text": "\"Could we sleep here?\"",
+       "to": "sleep"
+      },
+      {
+       "text": "\"Nothing tonight.\""
+      }
+     ],
+     "who": "hanne"
+    },
+    "t-drowned-bell": {
+     "text": "\"And did he say what he was *owed*?\" She has stopped polishing. \"They never think to ask, do they. They just hit it with a shovel.\" She writes for a long time.",
+     "say": [
+      {
+       "text": "\"There is more.\"",
+       "to": "again"
+      },
+      {
+       "text": "Leave her writing."
+      }
+     ],
+     "who": "hanne"
+    },
+    "t-vermin-hollow": {
+     "text": "\"Poor Toby,\" says Hanne. You are almost sure that you had not told her his name. She turns the page, and blots it very neatly.",
+     "say": [
+      {
+       "text": "\"There is more.\"",
+       "to": "again"
+      },
+      {
+       "text": "Leave her writing."
+      }
+     ],
+     "who": "hanne"
+    },
+    "t-haunted-shrine": {
+     "text": "\"He used to stop here. He had the soup.\" She writes that down as well. \"It is the *ending* that I like. Anybody can have a middle.\"",
+     "say": [
+      {
+       "text": "\"There is more.\"",
+       "to": "again"
+      },
+      {
+       "text": "Leave her writing."
+      }
+     ],
+     "who": "hanne"
+    },
+    "t-lost-catacombs": {
+     "text": "\"Still singing? After all that time?\" Something goes across her face. \"With nobody up here to hear it. Well. *That* is over, then.\"",
+     "say": [
+      {
+       "text": "\"There is more.\"",
+       "to": "again"
+      },
+      {
+       "text": "Leave her writing."
+      }
+     ],
+     "who": "hanne"
+    },
+    "t-swamp-chaos": {
+     "text": "\"He prayed and something *answered*,\" says Hanne. \"People say that as if it was the good part.\" She writes that down, and underlines it.",
+     "say": [
+      {
+       "text": "\"There is more.\"",
+       "to": "again"
+      },
+      {
+       "text": "Leave her writing."
+      }
+     ],
+     "who": "hanne"
+    },
+    "t-goblin-hall": {
+     "text": "\"And what was it like, when it shut?\" she says. \"The sound of it.\" You tell her. She closes her eyes to listen.",
+     "say": [
+      {
+       "text": "\"There is more.\"",
+       "to": "again"
+      },
+      {
+       "text": "Leave her writing."
+      }
+     ],
+     "who": "hanne"
+    },
+    "t-smugglers-chantry": {
+     "text": "She asks for the names, and you tell her, all nineteen. Her pen stops. \"No,\" she says, \"I did not think there would be a *girl*.\" Then she writes it down.",
+     "say": [
+      {
+       "text": "\"There is more.\"",
+       "to": "again"
+      },
+      {
+       "text": "Leave her writing."
+      }
+     ],
+     "who": "hanne"
+    },
+    "t-twin-lakes": {
+     "text": "\"All that, for a room with a window in it,\" says Hanne. \"She only wanted somebody to come back.\" The pen has gone through the paper.",
+     "say": [
+      {
+       "text": "\"There is more.\"",
+       "to": "again"
+      },
+      {
+       "text": "Leave her writing."
+      }
+     ],
+     "who": "hanne"
+    },
+    "mule": {
+     "text": "\"There are a lot of mules,\" says Hanne. She wipes the bar where it is clean. \"Pedlars. Somebody has to sell people things.\" It is a good answer. She does not write it down.",
+     "say": [
+      {
+       "text": "She is lying. (Insight)",
+       "skill": "insight",
+       "dc": 13,
+       "fail": "notlying",
+       "to": "lying",
+       "do": "set:askedmule"
+      },
+      {
+       "text": "\"I suppose so.\"",
+       "do": "set:askedmule"
+      }
+     ],
+     "who": "hanne"
+    },
+    "lying": {
+     "text": "She is not good at it. She has had a great deal of practice at leaving things *out*, and hardly any at lying. And she is not afraid of you. She is sorry for you.",
+     "say": [
+      {
+       "text": "Let it go, for now.",
+       "do": "set:suspect,quest:toll=seven"
+      }
+     ],
+     "who": "hanne"
+    },
+    "notlying": {
+     "text": "She has a very kind face.",
+     "say": [
+      {
+       "text": "\"I suppose so.\"",
+       "do": "set:askedmule"
+      }
+     ],
+     "who": "hanne"
+    },
+    "roads": {
+     "text": "\"Six,\" she says at once. Behind you, every conversation in the room has stopped. \"It has always been six.\" She looks at the old elf by the map, for a moment, in a way that you do not understand. Then somebody laughs, and the room goes on.",
+     "say": [
+      {
+       "text": "\"Of course. Six.\"",
+       "do": "set:askedroads,set:suspect,quest:toll=seven"
+      }
+     ],
+     "who": "hanne"
+    },
+    "sleep": {
+     "text": "\"Top of the stairs. Mind the third one.\"",
+     "say": [
+      {
+       "text": "Sleep.",
+       "do": "rest"
+      }
+     ],
+     "who": "hanne"
+    },
+    "caught": {
+     "text": "She is sitting at the bar with both hands flat on it, as if it might get away. \"You have been in my cellar,\" says Hanne. \"Well. Sit down. You have told me so many. I had better tell you *one*.\"",
+     "say": [
+      {
+       "text": "\"Tell it.\"",
+       "to": "one"
+      },
+      {
+       "text": "\"People *died*, Hanne.\"",
+       "to": "died"
+      }
+     ],
+     "who": "hanne"
+    },
+    "one": {
+     "text": "\"There was a seventh road, and a town on it, and I was the toll-keeper's girl. Sixty years ago an army was coming, and they were not taking prisoners. I was nineteen. I rang the toll bell, at a crossroads, at midnight, and I said: *let nobody ever find us*. And something was listening.\"",
+     "say": [
+      {
+       "text": "\"And nobody ever did.\"",
+       "to": "two"
+      }
+     ],
+     "who": "hanne"
+    },
+    "two": {
+     "text": "\"Nobody *ever* did. I was on this side of the gate. I turned round, and there was a hedge.\" She tries to smile. \"Two hundred and twelve people. My own father walked in here, the year after, and asked me for the soup, and called me *miss*. He is over there. He likes that map. He does not know why.\"",
+     "say": [
+      {
+       "text": "\"And the stories?\"",
+       "to": "three"
+      }
+     ],
+     "who": "hanne"
+    },
+    "three": {
+     "text": "\"It wants endings. That is what it eats. Bring it enough, it told me, and you can have yours back. So I went round with the mule, last year, and I found where old things were sleeping. And I asked questions, and left doors open. I knew that somebody like you would come along, and *finish* it.\" She shuts the book. \"It is nearly full.\"",
+     "say": [
+      {
+       "text": "\"What happens to the places in the book?\"",
+       "to": "four"
+      }
+     ],
+     "who": "hanne"
+    },
+    "four": {
+     "text": "\"You know how many roads there are,\" says Hanne. \"Something has to go where we were. Nobody in them would know. It does not *hurt*. I have watched him over there, for sixty years, not hurting.\" She puts a key on the bar, and her hand shakes. \"I am going home tonight. You had better come. I think I would like somebody to stop me. I just do not know if I will let you.\"",
+     "say": [
+      {
+       "text": "Take the key.",
+       "do": "set:roadopen,set:hannegone,remove:hanne,quest:toll=road,xp:200"
+      }
+     ],
+     "who": "hanne"
+    },
+    "died": {
+     "text": "\"Yes,\" she says. \"I have all their names. I have them *right*. It is more than anybody did for mine.\"",
+     "say": [
+      {
+       "text": "\"Then tell us yours.\"",
+       "to": "one"
+      }
+     ],
+     "who": "hanne"
+    }
+   }
+  },
+  "trader": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"The Crossways market,\" says the pedlar. \"It is me. I am the market.\"",
+     "say": [
+      {
+       "text": "\"What have you got?\"",
+       "do": "shop"
+      },
+      {
+       "text": "\"Nothing today.\""
+      }
+     ],
+     "who": "trader"
+    }
+   }
+  },
+  "wallmap": {
+   "open": [
+    {
+     "if": "knowseven",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The whole country, painted on plaster a long time ago: the Salt Fen, the Backwoods, the Teeth. Six roads run out from the middle.",
+     "say": [
+      {
+       "text": "Count them again.",
+       "to": "count",
+       "if": "finished>=1,!knowseven"
+      },
+      {
+       "text": "\"Aldous? What are you looking at?\"",
+       "to": "ald",
+       "if": "with:aldous,finished>=1,!knowseven"
+      },
+      {
+       "text": "Leave it."
+      }
+     ]
+    },
+    "count": {
+     "text": "One, two, three, four, five, six. Your finger has gone to a seventh place, in the north-west, and stopped there. There is nothing painted on it. The plaster is a slightly different *white*.",
+     "say": [
+      {
+       "text": "Scratch at it.",
+       "to": "scratch"
+      }
+     ]
+    },
+    "ald": {
+     "text": "\"I paint a little,\" says the old elf. \"And whoever did this had a proper hand. They would never have left a *gap* like that. Look at the spacing. It is like a mouth with a tooth out.\" He puts his finger on it. He takes it away as if it was hot. \"I painted this,\" says Aldous.",
+     "who": "aldous",
+     "say": [
+      {
+       "text": "Scratch at the white place.",
+       "to": "scratch",
+       "do": "like:aldous+1,set:aldpaint"
+      }
+     ]
+    },
+    "scratch": {
+     "text": "The white comes off under your thumbnail. Under it is a seventh road, and at the end of it a ring of small careful roofs, and a name. You read the name aloud. By the time you have got to the end of it you cannot remember how it began.",
+     "say": [
+      {
+       "text": "Write it on your hand.",
+       "do": "set:knowseven,quest:toll=seven,xp:100"
+      }
+     ]
+    },
+    "done": {
+     "text": "Seven roads. It is written on your hand: SEVENWAYS. You look away, and look back, and have to count them again.",
+     "say": [
+      {
+       "text": "Leave it."
+      }
+     ]
+    }
+   }
+  },
+  "sign": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "A signpost with six arms, and every one of them points at trouble. The post is an odd shape.",
+     "say": [
+      {
+       "text": "Walk all the way round it.",
+       "to": "round"
+      },
+      {
+       "text": "Leave it."
+      }
+     ]
+    },
+    "round": {
+     "text": "Six arms. And on the north-west side a socket, packed with moss, where a seventh would go. It was not broken off. The end of it is quite smooth, like a healed bone.",
+     "say": [
+      {
+       "text": "Look where it would point.",
+       "do": "set:knowseven,quest:toll=seven"
+      },
+      {
+       "text": "Leave it."
+      }
+     ]
+    }
+   }
+  },
+  "ledger": {
+   "open": [
+    {
+     "if": "book",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "Her big book. Not the one on the bar: this is its elder brother. Every page is a place, and every page is an ending, in the same round hand. Saltmere. The hollow tree. They go back for sixty years. And where you have told her a story, the ink is still *wet*.",
+     "say": [
+      {
+       "text": "Turn to the front.",
+       "to": "front"
+      },
+      {
+       "text": "Leave it alone."
+      }
+     ]
+    },
+    "front": {
+     "text": "*SEVENWAYS*, it says, on the first page. *Being a list of who was in it.* And then there is nothing. Two hundred and twelve lines, ruled and numbered, and she has pressed so hard on each of them that it has come through the page. She could not remember the *names*.",
+     "say": [
+      {
+       "text": "Turn to the back.",
+       "to": "back"
+      }
+     ]
+    },
+    "back": {
+     "text": "*What it has asked for: endings, to the weight of a town. What will be taken for it: the places that they happened in. I have told it that they are only small.* The candles lean over. All three of your shadows are writing.",
+     "say": [
+      {
+       "text": "Shut the book!",
+       "do": "set:book,quest:toll=book,xp:150,spawn:cellar"
+      }
+     ]
+    },
+    "done": {
+     "text": "The ink has dried. You have a feeling of somebody, a long way down, turning a page back to see what they have missed.",
+     "say": [
+      {
+       "text": "Leave it."
+      }
+     ]
+    }
+   }
+  },
+  "chapelbook": {
+   "open": [
+    {
+     "if": "odaasked",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "What is left of the Lamp-Keepers' chapel. The book of the dead is still on its stand: everybody who ever died within a day's walk, in order, in good black ink.",
+     "say": [
+      {
+       "text": "\"Oda? You have gone very quiet.\"",
+       "to": "oda",
+       "if": "with:oda"
+      },
+      {
+       "text": "Turn the pages.",
+       "to": "pages"
+      }
+     ]
+    },
+    "pages": {
+     "text": "Names, and names, and then two hundred and twelve lines with nothing on them. Then names again.",
+     "say": [
+      {
+       "text": "Close it.",
+       "do": "set:sawlines"
+      }
+     ]
+    },
+    "oda": {
+     "text": "\"Two hundred and twelve,\" says Oda. \"I was twenty. I asked the Mother of the house who they were. She looked at the page and said, *who were who?* I showed her again. She sent me to scrub the steps. Every time I asked, I scrubbed the steps.\" She closes the book gently. \"You can lose your faith in quite small pieces.\"",
+     "who": "oda",
+     "say": [
+      {
+       "text": "\"We will find out who they were.\"",
+       "do": "like:oda+2,set:sawlines,set:odaasked,quest:oda=lines"
+      },
+      {
+       "text": "\"Perhaps it was only a mistake.\"",
+       "do": "like:oda-1,set:sawlines,quest:oda=lines"
+      }
+     ]
+    },
+    "done": {
+     "text": "Two hundred and twelve lines, waiting.",
+     "say": [
+      {
+       "text": "Close it."
+      }
+     ]
+    }
+   }
+  },
+  "colgrave": {
+   "open": [
+    {
+     "if": "coltoken",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The last one in the row, and the newest. There is a *C* scratched on the back. Grusha's flowers are fresh.",
+     "say": [
+      {
+       "text": "Look more closely.",
+       "to": "token"
+      },
+      {
+       "text": "Leave it in peace."
+      }
+     ]
+    },
+    "token": {
+     "text": "Something has been pushed into the earth, for safe keeping: a brass token, with a crossroads on it. You count the roads. There are seven.",
+     "say": [
+      {
+       "text": "Take it.",
+       "do": "give:token,set:coltoken,xp:50"
+      },
+      {
+       "text": "Put it back."
+      }
+     ]
+    },
+    "done": {
+     "text": "C.",
+     "say": [
+      {
+       "text": "Leave it in peace."
+      }
+     ]
+    }
+   }
+  },
+  "niches": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "The wall is all niches, cut and swept and ready, row upon row. Two hundred and twelve of them. None of them has ever been used. There is a strip for a name over each. Somebody has written in them, and somebody else, in the same hand, has forgotten how the word *ended*.",
+     "say": [
+      {
+       "text": "\"Oda?\"",
+       "to": "oda",
+       "if": "with:oda"
+      },
+      {
+       "text": "Go on.",
+       "do": "set:sawniches"
+      }
+     ]
+    },
+    "oda": {
+     "text": "\"We *knew*,\" says Oda. \"We cut them a place. Every one. And then we stood here with the chisels in our hands, and wondered what we had come down for.\" She lights a stub of candle and puts it in the first niche, and then, because that looks wrong, she does all the rest. It takes an hour. Nobody says anything. All of the candles stay lit.",
+     "who": "oda",
+     "say": [
+      {
+       "text": "Help her.",
+       "do": "like:oda+2,set:sawniches,set:odafaith,xp:100,quest:oda=faith"
+      },
+      {
+       "text": "\"We should keep moving.\"",
+       "do": "like:oda-1,set:sawniches"
+      }
+     ]
+    }
+   }
+  },
+  "master": {
+   "open": [
+    {
+     "if": "gotreg",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "A tomb with a slate on it, and on the slate, in chalk: *SCHOOLMASTER. He was out on the road that night. He kept the register.* It is open, and somebody has been here before you. There is everything in it except the head.",
+     "say": [
+      {
+       "text": "\"Ilse. Where did you get that skull?\"",
+       "to": "ilse",
+       "if": "with:ilse"
+      },
+      {
+       "text": "Search the tomb. (Investigation)",
+       "skill": "investigation",
+       "dc": 14,
+       "fail": "no",
+       "to": "find"
+      },
+      {
+       "text": "Leave him."
+      }
+     ]
+    },
+    "no": {
+     "text": "Bones, and chalk dust. You have the feeling that you are being *marked*.",
+     "say": [
+      {
+       "text": "Look again.",
+       "to": "find",
+       "do": "hurt:3"
+      },
+      {
+       "text": "Leave him."
+      }
+     ]
+    },
+    "find": {
+     "text": "Between his hands, wrapped in oilcloth, is a school register. Two hundred and twelve names, in a hand that does not permit argument. You can read them. You can *go on* reading them.",
+     "say": [
+      {
+       "text": "Take it.",
+       "do": "give:register,set:gotreg,xp:200"
+      }
+     ]
+    },
+    "ilse": {
+     "text": "Ilse takes the skull out of its bag. She does not look at anybody. \"He was the first one I ever took. I was seventeen. He *talked* to me. Nobody else did.\" She holds it over the tomb, and cannot put it down. \"He says that there is a register. He says that he has been trying to tell me for nine years, but I would keep asking him about *treasure*.\"",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "\"Ask him to read it to us. Then let him rest.\"",
+       "to": "rest",
+       "do": "like:ilse+1,like:oda+1"
+      },
+      {
+       "text": "\"Keep him. We may need him.\"",
+       "to": "keep",
+       "do": "like:ilse+2,like:oda-2"
+      },
+      {
+       "text": "\"Put it back, Ilse. Now.\"",
+       "to": "now",
+       "do": "like:ilse-2,like:oda+1"
+      }
+     ]
+    },
+    "rest": {
+     "text": "It takes until the candles are down. She says every name after him, and she gets them right. Then she puts him back, and straightens him. \"He says, *good girl*,\" says Ilse. She blows her nose. \"He says, *eight out of ten.*\"",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "Take the register.",
+       "do": "give:register,set:gotreg,set:profrest,xp:250,quest:ilse=rest"
+      }
+     ]
+    },
+    "keep": {
+     "text": "\"You hear that?\" she tells the skull. \"You are *staying*.\" There is a pause. \"He says thank you,\" says Ilse. It is the first time that you have seen her tell a lie.",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "Take the register.",
+       "do": "give:register,set:gotreg,set:profkept,xp:200,quest:ilse=kept"
+      }
+     ]
+    },
+    "now": {
+     "text": "She does it. She does it very neatly. \"There,\" she says, in a voice with nothing in it. \"Now there is nobody for me to talk to. I hope that is *proper* enough.\"",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "Take the register.",
+       "do": "give:register,set:gotreg,set:profrest,xp:200,quest:ilse=rest"
+      }
+     ]
+    },
+    "done": {
+     "text": "SCHOOLMASTER.",
+     "say": [
+      {
+       "text": "Leave him."
+      }
+     ]
+    }
+   }
+  },
+  "company": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "Men are standing across the road in the fog, in red coats sixty years out of date. They have no faces. They have the *places* where faces were. All together, they lower their pikes.",
+     "say": [
+      {
+       "text": "\"Wat. Are those yours?\"",
+       "to": "wat",
+       "if": "with:wat"
+      },
+      {
+       "text": "Draw.",
+       "do": "spawn:company"
+      },
+      {
+       "text": "\"Stand down!\" (Intimidation)",
+       "skill": "intimidation",
+       "dc": 15,
+       "fail": "no",
+       "to": "down"
+      }
+     ]
+    },
+    "no": {
+     "text": "They have been given one order, and it was a long time ago.",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "spawn:company"
+      }
+     ]
+    },
+    "down": {
+     "text": "It is what a sergeant sounds like. They have missed it. One by one the pikes go up, and the fog comes down, and when it has gone the road is empty.",
+     "say": [
+      {
+       "text": "Go on.",
+       "do": "xp:200"
+      }
+     ]
+    },
+    "wat": {
+     "text": "Wat puts down the goose. He walks out in front of them by himself. \"*Third Foot!*\" he says. His voice has cracked in the middle. \"You told me to run back and say we had found a town! I *said*! I said it to everybody! Nobody had ever heard of you!\" He goes down the line, and says a name to each of them, and as he says it there is a face. \"Dunmore,\" says the sergeant, in the end. \"You took your *time*.\"",
+     "who": "wat",
+     "say": [
+      {
+       "text": "\"Are they coming with us, Wat?\"",
+       "to": "watc",
+       "do": "like:wat+2,set:company,xp:300,quest:wat=found"
+      }
+     ]
+    },
+    "watc": {
+     "text": "\"They are,\" says Wat. He is crying into his beard, and does not seem to have noticed. \"They want to know if anybody has got any *lunch*.\"",
+     "who": "wat",
+     "say": [
+      {
+       "text": "Go on."
+      }
+     ]
+    }
+   }
+  },
+  "still1": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "He is warm. His mouth is open on a word. You would guess that it was *Thursday*. The bread on his arm is still steaming.",
+     "say": [
+      {
+       "text": "Go on."
+      }
+     ]
+    }
+   }
+  },
+  "still2": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "Both of her feet are off the ground.",
+     "say": [
+      {
+       "text": "Go on."
+      },
+      {
+       "text": "Put your hand under them, in case.",
+       "do": "xp:10"
+      }
+     ]
+    }
+   }
+  },
+  "still3": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "The sparks are hanging in the air like a handful of thrown corn. One of them has burned your sleeve.",
+     "say": [
+      {
+       "text": "Go on."
+      }
+     ]
+    }
+   }
+  },
+  "still4": {
+   "open": [
+    {
+     "if": "aldknows",
+     "to": "done"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "She is looking up the road, with one hand on the curtain. She is waiting for somebody, and she has just that moment started to worry.",
+     "say": [
+      {
+       "text": "\"Aldous?\"",
+       "to": "ald",
+       "if": "with:aldous"
+      },
+      {
+       "text": "Go on."
+      }
+     ]
+    },
+    "ald": {
+     "text": "He has taken his hat off. \"Maud,\" says Aldous, to the woman at the window. \"I only went out for some *blue*.\" He stands there for a good while. \"I have a wife,\" he tells you, wonderingly. \"And there was a girl. There was a girl, who rang the...\" He turns round, and looks at the toll house.",
+     "who": "aldous",
+     "say": [
+      {
+       "text": "\"Yes. Go and see her.\"",
+       "do": "set:aldknows,like:aldous+2,xp:200,quest:aldous=knows"
+      }
+     ]
+    },
+    "done": {
+     "text": "Her name is Maud.",
+     "say": [
+      {
+       "text": "Go on."
+      }
+     ]
+    }
+   }
+  },
+  "tollbell": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "A small iron bell. There is a hair caught in the rope, and it is brown, not grey.",
+     "say": [
+      {
+       "text": "Do *not* ring it."
+      }
+     ]
+    }
+   }
+  },
+  "finale": {
+   "open": [
+    {
+     "if": "listdead,hownames",
+     "to": "wonnames"
+    },
+    {
+     "if": "listdead,howburn",
+     "to": "wonburn"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "Hanne is sitting on the edge of a child's bed, in her good blue dress, with the book on her knees. Something is standing behind her. When you look at it you cannot remember what it looks like. \"This is my room,\" she says. \"I was going to write you down last. I thought, I will let them see it, first.\" The thing leans over, to hear how this *ends*.",
+     "say": [
+      {
+       "text": "\"What does it want, Hanne?\"",
+       "to": "want"
+      },
+      {
+       "text": "\"Look who has come, Hanne.\"",
+       "to": "father",
+       "if": "with:aldous,aldknows"
+      }
+     ],
+     "who": "hannetoll"
+    },
+    "father": {
+     "text": "\"You have got your mother's dress on,\" says Aldous. Nobody in the room breathes. \"I have been sitting in your inn for sixty years, drinking your dreadful soup, and I thought, *what a nice woman, I wonder who she is sad about.*\" He sits down beside her on the small bed. \"I am so *sorry*, Hanne. I went out for some blue.\"",
+     "who": "aldous",
+     "say": [
+      {
+       "text": "Wait.",
+       "to": "father2",
+       "do": "set:reunited,xp:200"
+      }
+     ]
+    },
+    "father2": {
+     "text": "She cannot say anything. She leans on him, like somebody putting down a very heavy bag. Behind her the thing has straightened up. It looks *cross*. This was not in the book. \"I do not want it any more, Da,\" says Hanne. \"I do not know how to *stop*.\"",
+     "who": "hannetoll",
+     "say": [
+      {
+       "text": "\"We do.\"",
+       "to": "choose"
+      }
+     ]
+    },
+    "want": {
+     "text": "\"One more page. The weight of a town.\" She smooths it flat. \"Everywhere that you told me about goes quiet, and nobody is sad, and my mother lets go of the curtain. Or you can burn it, and then there never was a Sevenways. Or somebody can sit here in my place, and keep it fed, and not ask.\" She looks up. \"I am so tired of being the only one who *knows*.\"",
+     "who": "hannetoll",
+     "say": [
+      {
+       "text": "\"Then do not be the only one.\"",
+       "to": "choose"
+      }
+     ]
+    },
+    "choose": {
+     "text": "The pen is on the page. The Listener is listening.",
+     "say": [
+      {
+       "text": "Open the register. \"It took their names. We have brought them back.\"",
+       "to": "names",
+       "if": "item:register"
+      },
+      {
+       "text": "Throw the book on the fire.",
+       "to": "burn"
+      },
+      {
+       "text": "\"Finish it, Hanne. Bring them home.\"",
+       "to": "swap"
+      },
+      {
+       "text": "\"Give me the book. Go home. I will keep the inn.\"",
+       "to": "keep"
+      }
+     ]
+    },
+    "names": {
+     "text": "You read the first one aloud, and outside, in the square, somebody says: \"-*day*, and not before.\" A bucket comes up. A child lands. The thing behind Hanne puts its hands over its ears, if those are hands, and if it has any ears. It is *smaller*. It is between you and the register.",
+     "say": [
+      {
+       "text": "\"Keep reading!\" Draw.",
+       "do": "set:hownames,spawn:weak,fight:listenerw"
+      }
+     ]
+    },
+    "burn": {
+     "text": "The book goes up like a dry hedge. Hanne makes a noise that you will remember. The fog comes up to the window, and looks in, and it has the square in it, and then it does not. What is left behind is hungry, and it is looking at *you*.",
+     "say": [
+      {
+       "text": "Draw.",
+       "do": "set:howburn,spawn:strong,fight:listener"
+      }
+     ]
+    },
+    "swap": {
+     "text": "She picks up the pen. \"You do understand?\" says Hanne. \"All of them. All the ones you told me.\"",
+     "say": [
+      {
+       "text": "\"Write it.\"",
+       "to": "swapped"
+      },
+      {
+       "text": "\"No. Wait.\"",
+       "to": "choose"
+      }
+     ],
+     "who": "hannetoll"
+    },
+    "swapped": {
+     "text": "She writes one line. It is very quiet. And then, outside, a whole town breathes *in*.",
+     "say": [
+      {
+       "text": "Go to the window.",
+       "do": "set:storydone,quest:toll=after,xp:500,end:swap"
+      }
+     ]
+    },
+    "keep": {
+     "text": "\"You would have to stay,\" says Hanne. \"You would have to smile. You would have to ask everybody *how it ended*, and write it small, so that it never quite gets enough.\" The thing has turned to look at you. It seems interested.",
+     "say": [
+      {
+       "text": "Hold out your hand for the pen.",
+       "do": "set:storydone,quest:toll=after,xp:500,end:keeper"
+      },
+      {
+       "text": "\"No. Wait.\"",
+       "to": "choose"
+      }
+     ],
+     "who": "hannetoll"
+    },
+    "wonnames": {
+     "text": "There is nothing where it stood but a smell of wet ink. The reading has gone on without you: it is all of them now, out in the square, saying their *own*. Two hundred and twelve. Hanne is counting under her breath.",
+     "say": [
+      {
+       "text": "\"Was anybody missing?\"",
+       "do": "set:storydone,quest:toll=after,xp:500,end:home"
+      }
+     ]
+    },
+    "wonburn": {
+     "text": "It is over. You are standing in a field, in the rain. Hanne is looking at the place where the window was. She is trying to say a word that begins with an *S*.",
+     "say": [
+      {
+       "text": "Take her home to the inn.",
+       "do": "set:storydone,quest:toll=after,xp:500,end:burn"
+      }
+     ]
+    }
+   }
+  },
+  "wat": {
+   "open": [
+    {
+     "if": "with:wat",
+     "to": "party"
+    },
+    {
+     "if": "metwat",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"Mind the Sergeant,\" says the dwarf. The Sergeant is a goose. She is looking at your knees. \"Wat Dunmore, Third Foot. I am the only one left of it, and the army says that there was never any such thing. They say that I am a *deserter*.\" He moves up, to make room for you. \"Have a pickled egg.\"",
+     "say": [
+      {
+       "text": "\"What happened to the Third Foot?\"",
+       "to": "foot"
+      },
+      {
+       "text": "\"Come with us. Bring the Sergeant.\"",
+       "to": "join"
+      },
+      {
+       "text": "\"No, thank you.\"",
+       "do": "set:metwat"
+      }
+     ],
+     "who": "wat"
+    },
+    "foot": {
+     "text": "\"Ninety men. We found a little town, that was not on the map, and the Captain sent me back to say so. I was gone for an *hour*. I came back and there was a hedge.\" The goose puts her head in his lap. \"I do not know how long ago it was. People laugh when I tell them the year.\"",
+     "say": [
+      {
+       "text": "\"Come with us. We will look for them.\"",
+       "to": "join",
+       "do": "like:wat+1"
+      },
+      {
+       "text": "\"That does sound like desertion.\"",
+       "do": "like:wat-1,set:metwat"
+      }
+     ],
+     "who": "wat"
+    },
+    "join": {
+     "text": "\"*Company!*\" shouts Wat, and the whole inn jumps. The goose falls in beside him. \"We are attached to this unit, Sergeant. Look smart. She likes you,\" he tells you, as she bites you.",
+     "say": [
+      {
+       "text": "\"Ow.\"",
+       "do": "set:metwat,join:wat,quest:wat=company"
+      }
+     ],
+     "who": "wat"
+    },
+    "again": {
+     "text": "\"The Sergeant has been asking after you.\"",
+     "say": [
+      {
+       "text": "\"Fall in, both of you.\"",
+       "do": "join:wat"
+      },
+      {
+       "text": "\"As you were.\""
+      }
+     ],
+     "who": "wat"
+    },
+    "party": {
+     "text": "\"Sir! Ma'am! Whichever!\" He salutes. So does the goose.",
+     "say": [
+      {
+       "text": "\"How is the Sergeant?\"",
+       "to": "goose"
+      },
+      {
+       "text": "\"Tell me about your company.\"",
+       "to": "men",
+       "if": "liked:wat>=2,!watmen"
+      },
+      {
+       "text": "\"What do you think of the others?\"",
+       "to": "others"
+      },
+      {
+       "text": "\"Wait here for us, Wat.\"",
+       "do": "leave:wat",
+       "if": "in:home"
+      },
+      {
+       "text": "\"Carry on.\""
+      }
+     ],
+     "who": "wat"
+    },
+    "goose": {
+     "text": "\"Steady under fire. Bit one of them on the *ankle*, last time, did you see? I have put her in for a medal.\" He lowers his voice. \"I know she is a goose. I want you to know that I do know. It is only that somebody ought to be giving the orders.\"",
+     "say": [
+      {
+       "text": "\"She is doing very well.\"",
+       "do": "like:wat+1,set:askgoose",
+       "if": "!askgoose"
+      },
+      {
+       "text": "\"Carry on, both of you.\""
+      }
+     ],
+     "who": "wat"
+    },
+    "men": {
+     "text": "He has all of them in a little tin: ninety buttons. He tells you about every one. Pike, who sang. Long Tom and Short Tom. \"If I stop,\" says Wat, \"then that is all of them gone. So I do not stop.\" He shuts the tin. \"It makes me talk too much. I do know.\"",
+     "say": [
+      {
+       "text": "\"Tell me about Short Tom again.\"",
+       "do": "like:wat+2,set:watmen"
+      },
+      {
+       "text": "\"Get some sleep, Wat.\"",
+       "do": "set:watmen"
+      }
+     ],
+     "who": "wat"
+    },
+    "others": {
+     "text": "\"Good unit. Oda could do with a laugh. Tansy has had my spoon since Tuesday, and I am letting her think that I have not noticed.\" He thinks. \"Grusha does not sleep. I do second watch with her. We do not say anything. It is very nice.\"",
+     "say": [
+      {
+       "text": "\"Carry on.\""
+      }
+     ],
+     "who": "wat"
+    }
+   }
+  },
+  "hesketh": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Captain Hesketh, of the Provost's men.\" He has a warrant, and a headache. \"I am looking for a dwarf, with a goose. Deserter. He has been drawing pay for a regiment that does not *exist*.\"",
+     "say": [
+      {
+       "text": "\"He is not a deserter. Show him the buttons, Wat.\"",
+       "to": "buttons",
+       "if": "with:wat,watmen"
+      },
+      {
+       "text": "\"The regiment was real. Look at your own pay-book, Captain. Look at what is *missing*.\" (History)",
+       "skill": "history",
+       "dc": 13,
+       "fail": "unmoved",
+       "to": "missing"
+      },
+      {
+       "text": "\"He is inside. By the fire.\"",
+       "to": "sold"
+      },
+      {
+       "text": "\"You are not taking him.\"",
+       "to": "fight"
+      },
+      {
+       "text": "\"We have not seen him.\""
+      }
+     ],
+     "who": "hesketh"
+    },
+    "buttons": {
+     "text": "Wat tips them out on to the saddle, ninety of them, and begins at the beginning. The Captain lets him. At the fourteenth he takes off his glove and picks one up. It says THIRD FOOT, and it is army brass, and it has been sewn on by somebody's mother. \"I do not understand this,\" says Hesketh. \"I have *counted* these men. I remember being puzzled.\"",
+     "who": "wat",
+     "say": [
+      {
+       "text": "\"So do a lot of people, Captain.\"",
+       "to": "free"
+      }
+     ]
+    },
+    "missing": {
+     "text": "He gets it out, to prove you wrong. Second Foot. Fourth Foot. Between them there are ninety blank lines, and the sum at the bottom of the page has never come out. He looks at it for a long time. \"I have *had* this headache,\" says the Captain, \"since I was *commissioned*.\"",
+     "say": [
+      {
+       "text": "\"Tear up the warrant.\"",
+       "to": "free"
+      }
+     ],
+     "who": "hesketh"
+    },
+    "unmoved": {
+     "text": "\"Everybody tells me a story,\" says Hesketh. \"Stand aside.\"",
+     "say": [
+      {
+       "text": "\"You are not taking him.\"",
+       "to": "fight"
+      },
+      {
+       "text": "\"He is inside. By the fire.\"",
+       "to": "sold"
+      }
+     ],
+     "who": "hesketh"
+    },
+    "free": {
+     "text": "He tears it in half, and then in half again. Then he comes to attention, and salutes a dwarf and a goose. \"Carry on, *Corporal*,\" he says.",
+     "say": [
+      {
+       "text": "\"Good day, Captain.\"",
+       "do": "set:watdone,set:watfree,like:wat+3,like:grusha+1,xp:200,remove:hesketh,remove:g1,remove:g2,quest:wat=free"
+      }
+     ],
+     "who": "hesketh"
+    },
+    "sold": {
+     "text": "They bring him out with his hands tied. He is not angry. That is the worst of it. \"Somebody will have to feed the Sergeant,\" Wat says to you. \"She likes lettuce.\"",
+     "say": [
+      {
+       "text": "Watch them go.",
+       "do": "set:watdone,set:watsold,gold:100,part:wat,remove:wat,like:oda-3,like:tansy-3,like:grusha-3,like:aldous-2,like:ilse-1,remove:hesketh,remove:g1,remove:g2,quest:wat=sold"
+      }
+     ],
+     "who": "hesketh"
+    },
+    "fight": {
+     "text": "\"I did hope that somebody would be sensible,\" says the Captain.",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "fight:hesketh,fight:g1,fight:g2"
+      }
+     ],
+     "who": "hesketh"
+    }
+   }
+  },
+  "guards": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Talk to the Captain,\" says the soldier. He leans closer. \"Is it true that she *bites*?\"",
+     "say": [
+      {
+       "text": "\"Yes.\""
+      }
+     ]
+    }
+   }
+  },
+  "oda": {
+   "open": [
+    {
+     "if": "with:oda",
+     "to": "party"
+    },
+    {
+     "if": "metoda",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "The priest is playing patience, and cheating. \"Sister Oda. Lamp-Keeper. We light the way for the dead. I do not believe a word of it any longer.\" A drunk at the next table groans, and she puts a hand on his head without looking round, and he sits up, cured. \"You see?\" says Oda bitterly. \"It *still works*. It is like being haunted by a good mood.\"",
+     "say": [
+      {
+       "text": "\"Why did you stop?\"",
+       "to": "why"
+      },
+      {
+       "text": "\"We could use somebody it still works for.\"",
+       "to": "join"
+      },
+      {
+       "text": "\"I will leave you to your cards.\"",
+       "do": "set:metoda"
+      }
+     ],
+     "who": "oda"
+    },
+    "why": {
+     "text": "\"I asked a question, and every one of them forgot that I had asked it. Forty times. You begin to think that it is you.\" She turns up a queen. \"It is *not* me.\"",
+     "say": [
+      {
+       "text": "\"Come with us, and ask it again.\"",
+       "to": "join",
+       "do": "like:oda+1"
+      },
+      {
+       "text": "\"Perhaps it was you.\"",
+       "do": "like:oda-1,set:metoda"
+      }
+     ],
+     "who": "oda"
+    },
+    "join": {
+     "text": "She sweeps up the cards. \"I bury people properly. That is not religion. That is manners. If you leave anybody lying about, we shall fall out.\"",
+     "say": [
+      {
+       "text": "\"Agreed.\"",
+       "do": "set:metoda,join:oda,like:oda+1"
+      },
+      {
+       "text": "\"We will see.\"",
+       "do": "set:metoda,join:oda"
+      }
+     ],
+     "who": "oda"
+    },
+    "again": {
+     "text": "\"The queen has gone missing again. I am sitting on it.\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "do": "join:oda"
+      },
+      {
+       "text": "\"Good luck.\""
+      }
+     ],
+     "who": "oda"
+    },
+    "party": {
+     "text": "\"If it is a blister, I will want an apology from it,\" says Oda.",
+     "say": [
+      {
+       "text": "\"Has it come back? Believing?\"",
+       "to": "faith"
+      },
+      {
+       "text": "\"What was the question you asked?\"",
+       "to": "q",
+       "if": "liked:oda>=2,!odaasked"
+      },
+      {
+       "text": "\"What do you think of the others?\"",
+       "to": "others"
+      },
+      {
+       "text": "\"Wait here for us, Oda.\"",
+       "do": "leave:oda",
+       "if": "in:home"
+      },
+      {
+       "text": "\"Never mind.\""
+      }
+     ],
+     "who": "oda"
+    },
+    "faith": {
+     "text": "\"Do not ask me that while I am holding a needle.\"",
+     "say": [
+      {
+       "text": "\"You lit two hundred candles, and none of them went out.\"",
+       "to": "draught",
+       "if": "odafaith"
+      },
+      {
+       "text": "\"Sorry.\""
+      }
+     ],
+     "who": "oda"
+    },
+    "draught": {
+     "text": "\"There was a *draught*,\" says Oda. She glares at you. \"I am not saying anything. I am only telling you that there was a draught.\" She goes back to her sewing. She is humming.",
+     "say": [
+      {
+       "text": "Say nothing.",
+       "do": "like:oda+1"
+      }
+     ],
+     "who": "oda"
+    },
+    "q": {
+     "text": "\"There is a chapel across the yard from the inn. I trained there. Go and turn the pages of the book, with me standing next to you, and then tell me whether I am *mad*.\"",
+     "say": [
+      {
+       "text": "\"We will.\"",
+       "do": "quest:oda=book"
+      }
+     ],
+     "who": "oda"
+    },
+    "others": {
+     "text": "\"Ilse keeps somebody's head in a bag. I have mentioned it. Aldous asked me my name again today. I told him a different one, and he said *no, it is Oda*, and we were both so pleased.\" She bites off the thread. \"Wat is the sanest person here. I would like you to think about that.\"",
+     "say": [
+      {
+       "text": "\"I am.\""
+      }
+     ],
+     "who": "oda"
+    }
+   }
+  },
+  "tansy": {
+   "open": [
+    {
+     "if": "with:tansy",
+     "to": "party"
+    },
+    {
+     "if": "mettansy",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"My mother was a duchess,\" says the halfling, \"and my father was the man who came to value the spoons. Tansy Quick. I open things.\" She gives you your purse back. \"I have taken out a silver piece, for the lesson.\"",
+     "say": [
+      {
+       "text": "\"What was the lesson?\"",
+       "to": "lesson"
+      },
+      {
+       "text": "\"Come and open things for us.\"",
+       "to": "join"
+      },
+      {
+       "text": "\"Is any of that true?\"",
+       "do": "set:mettansy"
+      }
+     ],
+     "who": "tansy"
+    },
+    "lesson": {
+     "text": "\"Do not sit with your coat open. I do a longer one for five.\"",
+     "say": [
+      {
+       "text": "\"Come and open things for us.\"",
+       "to": "join",
+       "do": "like:tansy+1"
+      },
+      {
+       "text": "\"Goodbye, Tansy.\"",
+       "do": "set:mettansy"
+      }
+     ],
+     "who": "tansy"
+    },
+    "join": {
+     "text": "\"Equal shares. No hitting people who have stopped hitting you. And if anybody asks, then I am your niece.\" She has already got her hat on.",
+     "say": [
+      {
+       "text": "\"Equal shares.\"",
+       "do": "set:mettansy,join:tansy,like:tansy+1"
+      },
+      {
+       "text": "\"We will talk about shares.\"",
+       "do": "set:mettansy,join:tansy"
+      }
+     ],
+     "who": "tansy"
+    },
+    "again": {
+     "text": "\"My mother was a *sailor*,\" says Tansy. \"Are we off?\"",
+     "say": [
+      {
+       "text": "\"Come on.\"",
+       "do": "join:tansy"
+      },
+      {
+       "text": "\"Not yet.\""
+      }
+     ],
+     "who": "tansy"
+    },
+    "party": {
+     "text": "\"Is this about the spoon? He *knows* about the spoon.\"",
+     "say": [
+      {
+       "text": "\"What was your mother, really?\"",
+       "to": "mother"
+      },
+      {
+       "text": "\"What are you doing at the Crossways, Tansy? Really?\"",
+       "to": "col",
+       "if": "liked:tansy>=2,!tansycol"
+      },
+      {
+       "text": "\"Have you any friends in the stable?\"",
+       "to": "nell",
+       "if": "finished>=2,!crewdone"
+      },
+      {
+       "text": "\"What do you think of the others?\"",
+       "to": "others"
+      },
+      {
+       "text": "\"Wait here for us, Tansy.\"",
+       "do": "leave:tansy",
+       "if": "in:home"
+      },
+      {
+       "text": "\"It is not about the spoon.\""
+      }
+     ],
+     "who": "tansy"
+    },
+    "mother": {
+     "text": "\"A lighthouse,\" says Tansy at once. \"It was a very lonely childhood.\"",
+     "say": [
+      {
+       "text": "Laugh.",
+       "do": "like:tansy+1,set:laughed",
+       "if": "!laughed"
+      },
+      {
+       "text": "\"One day you will tell me.\""
+      }
+     ],
+     "who": "tansy"
+    },
+    "col": {
+     "text": "She looks over both her shoulders, which is a habit, and then she looks at her hands, which is not. \"I had a brother. Col. He was the *honest* one. He came back from a job with his pockets full of brass, and said that he had been to a town up the north-west road. They asked him what town. There is no such road. So it had to be *stolen*, did it not.\" She is not smiling. \"They hanged him here. I have come to find out who did it.\"",
+     "say": [
+      {
+       "text": "\"And when you find them?\"",
+       "to": "then"
+      }
+     ],
+     "who": "tansy"
+    },
+    "then": {
+     "text": "\"I do not know. I have got a knife.\" She gives you your purse back. You had not noticed. \"I have never told that one before. It does not get a laugh.\"",
+     "say": [
+      {
+       "text": "\"Thank you for telling me.\"",
+       "do": "set:tansycol,like:tansy+1,quest:tansy=col"
+      }
+     ],
+     "who": "tansy"
+    },
+    "nell": {
+     "text": "\"What? No. Who said *Nell*? I did not say Nell.\" She goes rather pale. \"I may have left a job without handing in my notice. And I may still have the cash box.\"",
+     "say": [
+      {
+       "text": "\"Then let us go and give her your notice.\"",
+       "do": "quest:tansy=nell"
+      }
+     ],
+     "who": "tansy"
+    },
+    "others": {
+     "text": "\"Aldous gave me a sweet today. He had forgotten that he gave me one yesterday. I have got *nine*.\" She chews. \"I like Wat. Everybody likes Wat. It is disgusting. Grusha watches my hands. I do not mind. It is *how* she watches them. As if she was sorry about something.\"",
+     "say": [
+      {
+       "text": "\"Mm.\""
+      }
+     ],
+     "who": "tansy"
+    }
+   }
+  },
+  "nell": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Well, aren't you a *love*,\" says the old lady who is sitting on a crate in the stable, knitting. There is a blackjack in her wool basket. \"I am only waiting for my niece.\"",
+     "say": [
+      {
+       "text": "\"Good day.\""
+      },
+      {
+       "text": "\"We will let you get on.\""
+      }
+     ],
+     "who": "nell"
+    }
+   }
+  },
+  "crew": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"*There* she is,\" says Sweet Nell, and puts down her knitting. Three very large men come out of the stalls. \"Four hundred gold, Tansy, and a *cash box that I was fond of*. Now, I am not cross. I am only going to have to break something.\"",
+     "who": "nell",
+     "say": [
+      {
+       "text": "Pay the debt. Two hundred in gold, and the box.",
+       "to": "paid",
+       "do": "gold:-200",
+       "if": "gold>=200"
+      },
+      {
+       "text": "\"She is with us now. Count us.\" (Intimidation)",
+       "skill": "intimidation",
+       "dc": 14,
+       "fail": "no",
+       "to": "count"
+      },
+      {
+       "text": "\"Take her. It is nothing to do with us.\"",
+       "to": "sold"
+      },
+      {
+       "text": "Draw.",
+       "to": "no"
+      }
+     ]
+    },
+    "paid": {
+     "text": "Nell counts it twice, and kisses Tansy on the forehead, and goes. Tansy does not say anything until the cart is out of sight. \"You just *paid* that,\" she says. \"For me. You did not even make a speech.\" She is holding your purse. She puts it back with both hands.",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "\"Equal shares.\"",
+       "do": "set:crewdone,like:tansy+3,xp:150,remove:nell,quest:tansy=clear"
+      }
+     ]
+    },
+    "count": {
+     "text": "Nell counts you. She has run a gang for forty years by being able to add up. \"I am too *old* for this,\" she says, and picks up her wool. \"Keep her, then. She snores.\"",
+     "who": "nell",
+     "say": [
+      {
+       "text": "\"She does.\"",
+       "do": "set:crewdone,like:tansy+2,xp:200,remove:nell,quest:tansy=clear"
+      }
+     ]
+    },
+    "no": {
+     "text": "\"Oh, *dear*,\" says Nell, and takes out the blackjack.",
+     "who": "nell",
+     "say": [
+      {
+       "text": "Fight!",
+       "do": "like:tansy+1,spawn:crew,fight:nell,quest:tansy=clear"
+      }
+     ]
+    },
+    "sold": {
+     "text": "She looks at you, and then she laughs, and it is a real one. \"No, that is *fair*,\" says Tansy. \"I would have done it, too. I just thought that you were better than me.\" They take her out by the back.",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "Let her go.",
+       "do": "set:crewdone,set:tansysold,part:tansy,remove:nell,remove:tansy,like:wat-3,like:grusha-3,like:oda-3,like:aldous-2,quest:tansy=sold"
+      }
+     ]
+    }
+   }
+  },
+  "aldous": {
+   "open": [
+    {
+     "if": "with:aldous",
+     "to": "party"
+    },
+    {
+     "if": "metald",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"I beg your pardon,\" says the old elf. \"Have we met?\" You have not. \"Oh, *good*. Aldous Fenn. I paint a little, and I set fire to things, when I am asked. I am six hundred, and I have begun to mislay some of it.\" He is standing in front of the map on the wall, as if it was a window.",
+     "say": [
+      {
+       "text": "\"What are you looking for?\"",
+       "to": "look"
+      },
+      {
+       "text": "\"Would you like to come with us?\"",
+       "to": "join"
+      },
+      {
+       "text": "\"We will leave you to it.\"",
+       "do": "set:metald"
+      }
+     ],
+     "who": "aldous"
+    },
+    "look": {
+     "text": "\"That is the trouble. I come here every evening. I have the soup, which is not very good, and I look at this, and I have the strongest feeling that I am *late*.\"",
+     "say": [
+      {
+       "text": "\"Come with us. We will help you to look.\"",
+       "to": "join",
+       "do": "like:aldous+1"
+      },
+      {
+       "text": "\"We will leave you to it.\"",
+       "do": "set:metald"
+      }
+     ],
+     "who": "aldous"
+    },
+    "join": {
+     "text": "\"How very kind. I shall write it on my cuff.\" His cuff already says: *KETTLE*, and *be nice to the landlady*, and *BLUE??*",
+     "say": [
+      {
+       "text": "\"What is the blue?\"",
+       "do": "set:metald,join:aldous,set:askblue,like:aldous+1,quest:aldous=late"
+      },
+      {
+       "text": "\"Come along, then.\"",
+       "do": "set:metald,join:aldous,quest:aldous=late"
+      }
+     ],
+     "who": "aldous"
+    },
+    "again": {
+     "text": "\"Ah! It is...\" He looks at his cuff. \"*You!*\" he says, delighted.",
+     "say": [
+      {
+       "text": "\"Come along, Aldous.\"",
+       "do": "join:aldous"
+      },
+      {
+       "text": "\"Good evening.\""
+      }
+     ],
+     "who": "aldous"
+    },
+    "party": {
+     "text": "\"Is it time for something?\"",
+     "say": [
+      {
+       "text": "\"Who was the blue for, Aldous?\"",
+       "to": "blue",
+       "if": "liked:aldous>=2,!aldgirl"
+      },
+      {
+       "text": "\"Hanne is your daughter, Aldous.\"",
+       "to": "tell",
+       "if": "book,!aldtold,!aldknows,in:home"
+      },
+      {
+       "text": "\"What do you think of the others?\"",
+       "to": "others"
+      },
+      {
+       "text": "\"Wait here for us, Aldous.\"",
+       "do": "leave:aldous",
+       "if": "in:home"
+      },
+      {
+       "text": "\"Not yet.\""
+      }
+     ],
+     "who": "aldous"
+    },
+    "blue": {
+     "text": "He takes a folded paper out of his hat. It has been folded so many times that it has gone soft. It is a child's drawing: a stick man with pointed ears and a beard, and a small girl, and seven roads like the legs of a spider. All of it is coloured in, except the sky. \"I have carried this for sixty years,\" says Aldous. \"I do not know who *did* it. Is that not dreadful? I am afraid to ask anybody, in case I ought to know.\"",
+     "say": [
+      {
+       "text": "\"We will find out who did it.\"",
+       "do": "set:aldgirl,like:aldous+2,quest:aldous=girl"
+      }
+     ],
+     "who": "aldous"
+    },
+    "tell": {
+     "text": "He is very polite about it. He looks at the bar, where there is nobody now. \"I should think that I would *remember*,\" says Aldous. And then, in quite a different voice: \"She always gives me the chair by the fire. I have never once asked for it. She brings me the soup herself.\" His hand has gone to his hat, where the drawing is. \"You had better take me to her, I think. Quickly. Before I lose it.\"",
+     "say": [
+      {
+       "text": "\"Come on.\"",
+       "do": "set:aldtold,like:aldous+2,xp:100,quest:aldous=told"
+      }
+     ],
+     "who": "aldous"
+    },
+    "others": {
+     "text": "\"They are all so *young*. Tansy is pretending to steal sweets from me. I leave them out for her.\" He smiles. \"The tall one, with the sad hands. I asked her what she used to do, and she told me. I thought that it was brave. I have written it on my cuff, so as not to ask her twice.\"",
+     "say": [
+      {
+       "text": "\"That is kind.\""
+      }
+     ],
+     "who": "aldous"
+    }
+   }
+  },
+  "grusha": {
+   "open": [
+    {
+     "if": "with:grusha",
+     "to": "party"
+    },
+    {
+     "if": "metgru",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "She is sitting by herself. Nobody has told her to. There is a ring of empty stools. \"You will want to know before you sit down,\" says the half-orc. \"I was the hangman here. Eleven years. I have stopped.\" She has a little book, and is not reading it.",
+     "say": [
+      {
+       "text": "Sit down.",
+       "to": "sit",
+       "do": "like:grusha+1"
+      },
+      {
+       "text": "\"Why did you stop?\"",
+       "to": "why"
+      },
+      {
+       "text": "Sit somewhere else.",
+       "do": "set:metgru,like:grusha-1"
+      }
+     ],
+     "who": "grusha"
+    },
+    "sit": {
+     "text": "It takes her a moment to think of anything to say. \"Grusha Pell,\" she says. \"I am good with a big sword. I am *quick*. It was the only kindness there was in it.\"",
+     "say": [
+      {
+       "text": "\"Why did you stop?\"",
+       "to": "why"
+      },
+      {
+       "text": "\"Come with us.\"",
+       "to": "join"
+      }
+     ],
+     "who": "grusha"
+    },
+    "why": {
+     "text": "\"There was a man who did not do it. I knew it, and I did it. It was on the paper.\" She closes the little book. \"You learn not to look. Then one day you have *looked*.\"",
+     "say": [
+      {
+       "text": "\"Come with us. We can use somebody who looks.\"",
+       "to": "join",
+       "do": "like:grusha+1"
+      },
+      {
+       "text": "\"You should have stopped sooner.\"",
+       "do": "set:metgru,like:grusha-1"
+      }
+     ],
+     "who": "grusha"
+    },
+    "join": {
+     "text": "\"I will not kill anybody who has given up,\" says Grusha. \"I want to say that first. Ask me for anything else.\"",
+     "say": [
+      {
+       "text": "\"I would not ask it.\"",
+       "do": "set:metgru,join:grusha,like:grusha+1,quest:grusha=list"
+      },
+      {
+       "text": "\"Fair enough.\"",
+       "do": "set:metgru,join:grusha,quest:grusha=list"
+      }
+     ],
+     "who": "grusha"
+    },
+    "again": {
+     "text": "There is still a ring of empty stools.",
+     "say": [
+      {
+       "text": "\"Come with us, Grusha.\"",
+       "do": "join:grusha"
+      },
+      {
+       "text": "\"Good evening.\""
+      }
+     ],
+     "who": "grusha"
+    },
+    "party": {
+     "text": "\"Yes,\" says Grusha.",
+     "say": [
+      {
+       "text": "\"What is in the little book?\"",
+       "to": "book",
+       "if": "liked:grusha>=2,!grulist"
+      },
+      {
+       "text": "\"Do you sleep at all?\"",
+       "to": "sleep"
+      },
+      {
+       "text": "\"What do you think of the others?\"",
+       "to": "others"
+      },
+      {
+       "text": "\"Wait here for us, Grusha.\"",
+       "do": "leave:grusha",
+       "if": "in:home"
+      },
+      {
+       "text": "\"Nothing.\""
+      }
+     ],
+     "who": "grusha"
+    },
+    "book": {
+     "text": "\"Names. They do not put them on the stones, so I did. Forty-one.\" She turns to the end. \"The last was a halfling. Colm. He said that he had been to a town, and there was no town. He was not frightened of me. He was worried about *who would tell his sister*. I have looked for her for two years. I do not know what I will say.\"",
+     "say": [
+      {
+       "text": "\"You will think of something.\"",
+       "do": "set:grulist,like:grusha+1,quest:grusha=sister"
+      },
+      {
+       "text": "\"Grusha. Tansy had a brother called Col.\"",
+       "to": "knows",
+       "if": "tansycol"
+      }
+     ],
+     "who": "grusha"
+    },
+    "knows": {
+     "text": "She goes quite still. She looks across at the small one in the big hat, who is showing Wat how to lose at cards. \"I thought it might be,\" says Grusha. \"She has his *hands*.\" She shuts the book. \"I will tell her. Not you. It has to be me. Be there.\"",
+     "say": [
+      {
+       "text": "\"I will be there.\"",
+       "do": "set:grulist,set:gruknows,like:grusha+1,quest:grusha=sister"
+      }
+     ],
+     "who": "grusha"
+    },
+    "sleep": {
+     "text": "\"Second watch. Wat comes and sits. He thinks that I do not know it is not his turn.\"",
+     "say": [
+      {
+       "text": "\"Goodnight, Grusha.\""
+      }
+     ],
+     "who": "grusha"
+    },
+    "others": {
+     "text": "\"Tansy is never still. I knew somebody like that.\" She does not go on. \"Oda says that I should be forgiven. I asked her who by. She said that it was a *good question*, and dealt me in.\"",
+     "say": [
+      {
+       "text": "\"Goodnight, Grusha.\""
+      }
+     ],
+     "who": "grusha"
+    }
+   }
+  },
+  "ilse": {
+   "open": [
+    {
+     "if": "with:ilse",
+     "to": "party"
+    },
+    {
+     "if": "metilse",
+     "to": "again"
+    }
+   ],
+   "nodes": {
+    "hello": {
+     "text": "\"The Professor thinks that you look expensive,\" says the young woman in purple. There is a skull on the table, in front of a small glass of sherry. \"I do *not* rob graves. I make enquiries of people who have a lot of time. Ilse Thorn. Did you bring anything back with you? Anything with *writing* on it?\"",
+     "say": [
+      {
+       "text": "\"Does it really talk?\"",
+       "to": "talks"
+      },
+      {
+       "text": "\"Come and make enquiries with us.\"",
+       "to": "join"
+      },
+      {
+       "text": "Move along.",
+       "do": "set:metilse"
+      }
+     ],
+     "who": "ilse"
+    },
+    "talks": {
+     "text": "She tips her head. \"He says, *sit up straight*.\" You find that you have. \"He is a dreadful snob. He will not say where he comes from. I have asked him for nine years. He only says, *you would not know it.*\"",
+     "say": [
+      {
+       "text": "\"Come and make enquiries with us.\"",
+       "to": "join",
+       "do": "like:ilse+1"
+      },
+      {
+       "text": "Move along.",
+       "do": "set:metilse"
+      }
+     ],
+     "who": "ilse"
+    },
+    "join": {
+     "text": "\"First look at anything older than I am,\" says Ilse, and puts a stopper in the sherry. \"And nobody *buries* anything until I have asked it some questions.\"",
+     "say": [
+      {
+       "text": "\"Done.\"",
+       "do": "set:metilse,join:ilse,like:ilse+1,quest:ilse=prof"
+      },
+      {
+       "text": "\"We will take it case by case.\"",
+       "do": "set:metilse,join:ilse,quest:ilse=prof"
+      }
+     ],
+     "who": "ilse"
+    },
+    "again": {
+     "text": "\"The Professor says, *late again.*\"",
+     "say": [
+      {
+       "text": "\"Come with us.\"",
+       "do": "join:ilse"
+      },
+      {
+       "text": "\"Sorry, Professor.\""
+      }
+     ],
+     "who": "ilse"
+    },
+    "party": {
+     "text": "\"Hush. He is *thinking*.\"",
+     "say": [
+      {
+       "text": "\"How did you meet him?\"",
+       "to": "met",
+       "if": "liked:ilse>=2,!ilsemet"
+      },
+      {
+       "text": "\"What does the Professor say about seven roads?\"",
+       "to": "seven",
+       "if": "knowseven,!profseven,!profrest"
+      },
+      {
+       "text": "\"How are you managing without him?\"",
+       "to": "without",
+       "if": "profrest"
+      },
+      {
+       "text": "\"What do you think of the others?\"",
+       "to": "others"
+      },
+      {
+       "text": "\"Wait here for us, Ilse.\"",
+       "do": "leave:ilse",
+       "if": "in:home"
+      },
+      {
+       "text": "\"Never mind.\""
+      }
+     ],
+     "who": "ilse"
+    },
+    "met": {
+     "text": "\"I was the clever one, in a house with eleven children. Nobody had the *time*. So I used to go and read in the crypt, by the chapel here, because it was quiet. And somebody said, *that is pronounced with a soft C.*\" She is very busy with the strap of the bag. \"I am perfectly aware of how it sounds.\"",
+     "say": [
+      {
+       "text": "\"It sounds as if he was kind to you.\"",
+       "do": "set:ilsemet,like:ilse+2,quest:ilse=crypt"
+      },
+      {
+       "text": "\"It sounds like stealing.\"",
+       "do": "set:ilsemet,like:ilse-1,quest:ilse=crypt"
+      }
+     ],
+     "who": "ilse"
+    },
+    "seven": {
+     "text": "She asks him. She asks him again. She has gone white. \"He has never done that before,\" says Ilse. \"He is *crying*. He says, *you can see it? You can see my road?* He says that we have to go down to the crypt. He says that he left the register.\"",
+     "say": [
+      {
+       "text": "\"Then we will go.\"",
+       "do": "set:profseven,like:ilse+1,quest:ilse=crypt"
+      }
+     ],
+     "who": "ilse"
+    },
+    "without": {
+     "text": "\"It is very quiet,\" says Ilse. \"Oda came and sat with me. She asked me how you say *ossuary*. She knows perfectly well how you say it.\" She nearly smiles. \"I told her, *with a soft C.*\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "ilse"
+    },
+    "others": {
+     "text": "\"Oda would like to bury him. I would like to *dissect* her deck of cards. There are five queens in it. Aldous is the only other person here who has read a book, and he cannot remember which.\" She holds the skull up to her ear. \"The Professor likes the goose. He says that she *applies* herself.\"",
+     "say": [
+      {
+       "text": "\"Good.\""
+      }
+     ],
+     "who": "ilse"
+    }
+   }
+  },
+  "sc-cards": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Gin,\" says Oda, by the light of the fire.",
+     "who": "oda",
+     "say": [
+      {
+       "text": "Watch.",
+       "to": "b"
+      }
+     ]
+    },
+    "b": {
+     "text": "\"You have got *five queens*,\" says Tansy. \"I have got two of them up my own sleeve. How many queens are *in* this pack?\"",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "\"Let me see that pack.\"",
+       "to": "c",
+       "do": "like:tansy+1"
+      },
+      {
+       "text": "\"Oda. You are a priest.\"",
+       "to": "d",
+       "do": "like:oda+1"
+      }
+     ]
+    },
+    "c": {
+     "text": "There are eleven. Oda takes the pack back with great dignity. \"It is a *theological* deck,\" she says.",
+     "who": "oda",
+     "say": [
+      {
+       "text": "Go to sleep."
+      }
+     ]
+    },
+    "d": {
+     "text": "\"I am a priest who is four gold up,\" says Oda.",
+     "who": "oda",
+     "say": [
+      {
+       "text": "Go to sleep."
+      }
+     ]
+    }
+   }
+  },
+  "sc-goose": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"The Professor would like to ask the Sergeant a question,\" says Ilse, \"about the migration of geese.\" She puts the skull down in front of the goose.",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "Wait.",
+       "to": "b"
+      }
+     ]
+    },
+    "b": {
+     "text": "The goose looks at the skull. The skull looks at the goose. Then she climbs on top of it, and sits down, and goes to sleep. \"She has never done that for *anybody*,\" breathes Wat.",
+     "who": "wat",
+     "say": [
+      {
+       "text": "\"What does the Professor say?\"",
+       "to": "c"
+      }
+     ]
+    },
+    "c": {
+     "text": "\"He says that it is the warmest he has been since he died,\" says Ilse. Nobody moves the goose until morning.",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "Go to sleep.",
+       "do": "like:ilse+1,like:wat+1"
+      }
+     ]
+    }
+   }
+  },
+  "sc-bury": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"There is a person in that bag,\" says Oda. She has been saving it up for two days. \"He had a name. He ought to be in the ground, with the name on top. Not taken out at parties.\"",
+     "who": "oda",
+     "say": [
+      {
+       "text": "Listen.",
+       "to": "b"
+      }
+     ]
+    },
+    "b": {
+     "text": "\"He *likes* parties,\" says Ilse. \"You want to put him in a hole because it makes you feel tidy. Have you asked him? Has *anybody* in your whole religion ever once asked them?\"",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "\"Oda is right. He should be at rest.\"",
+       "to": "o",
+       "do": "like:oda+2,like:ilse-2"
+      },
+      {
+       "text": "\"Ilse is right. It is his head.\"",
+       "to": "i",
+       "do": "like:ilse+2,like:oda-2"
+      },
+      {
+       "text": "\"Ask him, then. Now. Both of you.\" (Persuasion)",
+       "skill": "persuasion",
+       "dc": 12,
+       "fail": "none",
+       "to": "both"
+      }
+     ]
+    },
+    "o": {
+     "text": "\"Of course *you* think so,\" says Ilse. She moves her blanket to the far side of the fire, and the bag with it.",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "Go to sleep."
+      }
+     ]
+    },
+    "i": {
+     "text": "\"I see,\" says Oda. She says her prayers that night out loud, pointedly, to a bag.",
+     "who": "oda",
+     "say": [
+      {
+       "text": "Go to sleep."
+      }
+     ]
+    },
+    "both": {
+     "text": "They sit on each side of him. It takes a long time. \"He says that he would like to go home,\" says Ilse, in the end. \"He will not say where. But he says, *not yet*. He says that there is something I have got to find out *first*.\" Oda nods slowly. \"Not yet I can do,\" she says.",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "Go to sleep.",
+       "do": "like:oda+1,like:ilse+1,xp:50"
+      }
+     ]
+    },
+    "none": {
+     "text": "\"I am not going to talk to a *head*,\" says Oda, and that is the end of that.",
+     "who": "oda",
+     "say": [
+      {
+       "text": "Go to sleep."
+      }
+     ]
+    }
+   }
+  },
+  "sc-sweets": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Aldous,\" says Tansy. \"You gave me another one.\" She is holding a great many sweets. She has lined them up on a log. \"You do not have to keep doing it. I have been *taking the mickey*.\"",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "Listen.",
+       "to": "b"
+      }
+     ]
+    },
+    "b": {
+     "text": "\"I know, my dear,\" says Aldous. \"I do remember *some* things. I seem to have had somebody of about your size to buy them for, once. My hand goes to the jar by itself.\" He looks at the fire. \"I thought that it would be a shame to waste it.\"",
+     "who": "aldous",
+     "say": [
+      {
+       "text": "Say nothing.",
+       "to": "c"
+      }
+     ]
+    },
+    "c": {
+     "text": "Tansy eats one of them. After a while she moves up, and leans on him. \"My mother was a *baker*,\" she says. It is quite possibly true.",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "Go to sleep.",
+       "do": "like:tansy+1,like:aldous+1"
+      }
+     ]
+    }
+   }
+  },
+  "sc-watch": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "You wake in the middle of the night. It is second watch. Grusha is sitting with her back to the fire, and Wat is beside her. The goose is asleep across both of their boots.",
+     "say": [
+      {
+       "text": "Listen.",
+       "to": "b"
+      }
+     ]
+    },
+    "b": {
+     "text": "\"-and that one is Pike,\" Wat is saying, very quietly, and puts a button into her hand. \"He sang.\"",
+     "who": "wat",
+     "say": [
+      {
+       "text": "Listen.",
+       "to": "c"
+      }
+     ]
+    },
+    "c": {
+     "text": "She holds it up to the light, and then she gives it back, and opens her own little book. \"This one was called Annet,\" says Grusha. \"She liked plums.\" They go on like that until it gets light.",
+     "who": "grusha",
+     "say": [
+      {
+       "text": "Go back to sleep.",
+       "do": "like:wat+1,like:grusha+1"
+      }
+     ]
+    }
+   }
+  },
+  "sc-late": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "Aldous has stopped in the middle of the road. \"I have got to go back,\" he says. \"I have left somebody waiting. I said that I would only be an hour.\" He has no idea who you are.",
+     "who": "aldous",
+     "say": [
+      {
+       "text": "\"Who is waiting, Aldous?\"",
+       "to": "b",
+       "do": "like:aldous+1"
+      },
+      {
+       "text": "\"You are with us. Look at your cuff.\"",
+       "to": "c"
+      },
+      {
+       "text": "\"We have not got time for this.\"",
+       "to": "d",
+       "do": "like:aldous-2,like:wat-1"
+      }
+     ]
+    },
+    "b": {
+     "text": "\"My...\" He can nearly reach it. You can see it, like a word on the far side of a window. Then it has gone, and he is only an old man, in the road, in the wind. \"Nobody, I expect,\" says Aldous. \"How *silly*. Thank you for asking me.\"",
+     "who": "aldous",
+     "say": [
+      {
+       "text": "Take his arm.",
+       "do": "like:aldous+1"
+      }
+     ]
+    },
+    "c": {
+     "text": "The cuff says: *these are your friends*. He reads it several times. \"So you are,\" says Aldous.",
+     "who": "aldous",
+     "say": [
+      {
+       "text": "Walk on."
+      }
+     ]
+    },
+    "d": {
+     "text": "\"No,\" he says. \"No, of course. I am so sorry.\" He walks at the back for the rest of the day.",
+     "who": "aldous",
+     "say": [
+      {
+       "text": "Walk on."
+      }
+     ]
+    }
+   }
+  },
+  "sc-lies": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"What does your brother do, Tansy?\" says Wat. \"You said that you had a brother.\"",
+     "who": "wat",
+     "say": [
+      {
+       "text": "Listen.",
+       "to": "b"
+      }
+     ]
+    },
+    "b": {
+     "text": "\"He is a pirate.\" She has said it before he has finished asking. \"He is a *bishop*. He keeps bees.\" She walks on ahead for a bit. When she comes back, her hat is pulled down. \"He is a bit dead, actually,\" says Tansy. \"Does anybody want to play cards?\"",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "\"Yes. Deal me in.\"",
+       "do": "like:tansy+2"
+      },
+      {
+       "text": "\"I am sorry, Tansy.\"",
+       "do": "like:tansy+1"
+      },
+      {
+       "text": "\"Is that another story?\"",
+       "do": "like:tansy-1"
+      }
+     ]
+    }
+   }
+  },
+  "sc-mule": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "You have all been thinking the same thing for some miles. It is an odd sort of bad luck that gets to every single place a year before you do, and buys it a drink.",
+     "say": [
+      {
+       "text": "\"Somebody is doing this on purpose.\"",
+       "to": "b"
+      },
+      {
+       "text": "\"It is only a pedlar.\"",
+       "to": "c"
+      }
+     ]
+    },
+    "b": {
+     "text": "\"With a grey mule,\" says somebody. Nobody says anything else. You are all thinking about a warm room, and a big book, and a kind voice saying: *and how did it end?*",
+     "say": [
+      {
+       "text": "Walk on.",
+       "do": "set:suspect,quest:toll=coin"
+      }
+     ]
+    },
+    "c": {
+     "text": "\"It is *eight* pedlars,\" somebody says, \"or it is one.\" Nobody laughs.",
+     "say": [
+      {
+       "text": "Walk on.",
+       "do": "quest:toll=coin"
+      }
+     ]
+    }
+   }
+  },
+  "sc-told": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "You stop at the top of a hill to look back. You have been telling somebody about one of the places that you have finished. You can remember what you did there. But just now, for a moment, you could not remember what it was *called*.",
+     "say": [
+      {
+       "text": "\"Did that happen to anybody else?\"",
+       "to": "b"
+      }
+     ]
+    },
+    "b": {
+     "text": "It did. All of them. It only lasted for a moment. But everyone goes quiet, counting up, and it is only the places that you have told Hanne about.",
+     "say": [
+      {
+       "text": "\"Perhaps we should stop telling her things.\"",
+       "do": "set:suspect,quest:toll=coin"
+      },
+      {
+       "text": "\"We are tired. That is all.\""
+      }
+     ]
+    }
+   }
+  },
+  "reckoning": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Tansy,\" says Grusha. She has taken off her sword, and put it on the ground. She has the little book in both hands. \"I have got something to tell you. I am going to say it straight, because he would have.\" She opens it at the last page. \"*Colm Quick.* It was me. I did it. I knew that he had not stolen anything, and I did it.\"",
+     "who": "grusha",
+     "say": [
+      {
+       "text": "Look at Tansy.",
+       "to": "b"
+      }
+     ]
+    },
+    "b": {
+     "text": "For once she does not have a story. The knife is in her hand. It looks very small. \"You *changed the flowers*,\" says Tansy. \"I saw you, and I thought, *well, there is one nice person here.*\" Her voice is going up. \"You have been doing my *watch* for me!\"",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "\"Put the knife down, Tansy. Hear the rest of it.\"",
+       "to": "hear",
+       "if": "liked:tansy>=3"
+      },
+      {
+       "text": "\"He asked who would tell his sister. She has been looking for you for two years.\"",
+       "skill": "persuasion",
+       "dc": 14,
+       "fail": "choose",
+       "to": "two"
+      },
+      {
+       "text": "\"Do it, if you have to. Nobody will stop you.\"",
+       "to": "do"
+      },
+      {
+       "text": "Say nothing.",
+       "to": "choose"
+      }
+     ]
+    },
+    "hear": {
+     "text": "\"He said to tell you that he was sorry about the *kite*,\" says Grusha. \"I have said it every night, so as to have it right. He said that you would know.\"",
+     "who": "grusha",
+     "say": [
+      {
+       "text": "Wait.",
+       "to": "kite"
+      }
+     ]
+    },
+    "two": {
+     "text": "\"He gave me a message,\" says Grusha. \"He said to tell you that he was sorry about the *kite*. I have said it every night, so that I would have it right.\"",
+     "who": "grusha",
+     "say": [
+      {
+       "text": "Wait.",
+       "to": "kite"
+      }
+     ]
+    },
+    "kite": {
+     "text": "The knife goes into the grass. Tansy sits down next to it, as though somebody had cut a string. \"He broke my kite,\" she says. \"I was *six*. I told him that I would never forgive him.\" Nobody moves. It is a long time before she says: \"What did he eat? That morning? Did somebody give him something *nice*?\" \"Plum cake,\" says Grusha. \"I made it.\" And Tansy puts her hat over her face, and holds out a hand, and Grusha takes it.",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "Leave them alone together.",
+       "do": "set:reck,set:peace,like:grusha+3,like:tansy+3,xp:300,quest:tansy=peace,quest:grusha=peace"
+      }
+     ]
+    },
+    "choose": {
+     "text": "\"I cannot walk about with her,\" says Tansy. \"I *cannot*. I cannot eat my dinner with her, and have her be *nice* to me. You will have to pick.\"",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "\"Grusha, you had better go.\"",
+       "to": "gg"
+      },
+      {
+       "text": "\"She stays, Tansy.\"",
+       "to": "tt"
+      }
+     ]
+    },
+    "do": {
+     "text": "Grusha kneels down, to make it easier to reach. That is what does it. \"*Get up*,\" says Tansy. \"Get up, get up, I do not *want*-\" She throws the knife as far as she can. Then she walks away down the road, and she does not stop.",
+     "who": "grusha",
+     "say": [
+      {
+       "text": "Let her go.",
+       "do": "set:reck,part:tansy,remove:tansy,like:grusha-1,like:oda-2,like:wat-1,quest:tansy=left,quest:grusha=told"
+      }
+     ]
+    },
+    "gg": {
+     "text": "\"Yes,\" says Grusha. It is what she expected. She gives Tansy the little book. \"He is on the last page. You should have it.\" She leaves the sword where it is.",
+     "who": "grusha",
+     "say": [
+      {
+       "text": "Let her go.",
+       "do": "set:reck,part:grusha,remove:grusha,like:tansy+2,like:wat-2,quest:tansy=book,quest:grusha=left"
+      }
+     ]
+    },
+    "tt": {
+     "text": "\"Right,\" says Tansy. \"No, right. That is *fair*.\" She gives you your purse back. She has put something in it: nine sweets. \"Give those to Aldous,\" she says.",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "Let her go.",
+       "do": "set:reck,part:tansy,remove:tansy,like:grusha+1,like:wat-2,like:aldous-1,quest:tansy=left,quest:grusha=told"
+      }
+     ]
+    }
+   }
+  },
+  "go-wat": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"Permission to speak,\" says Wat. He is not smiling, and it makes him look like a different person. \"We leave people *behind*, in this unit. The Sergeant does not like it. I have done it once, and I did not even mean to. I do not think that I can do it on purpose.\"",
+     "who": "wat",
+     "say": [
+      {
+       "text": "\"You are right. It will not happen again.\"",
+       "skill": "persuasion",
+       "dc": 13,
+       "fail": "go",
+       "to": "stay",
+       "do": "like:wat+2"
+      },
+      {
+       "text": "\"Then go.\"",
+       "do": "set:goodbye-wat,part:wat,remove:wat"
+      }
+     ]
+    },
+    "stay": {
+     "text": "He looks at you for some time. So does the goose. \"One more chance,\" says Wat. \"That is from *her*.\"",
+     "who": "wat",
+     "say": [
+      {
+       "text": "\"Thank you.\""
+      }
+     ]
+    },
+    "go": {
+     "text": "\"No,\" says Wat. \"I do not think you can help it.\" He salutes you, properly, which is worse. The goose does not look back.",
+     "who": "wat",
+     "say": [
+      {
+       "text": "Watch them go.",
+       "do": "set:goodbye-wat,part:wat,remove:wat"
+      }
+     ]
+    }
+   }
+  },
+  "go-oda": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "Oda has packed. \"I came along to find out if there was anything worth believing in,\" she says. \"I did not expect it to be *you*. But I thought that you would be a bit better than this.\"",
+     "who": "oda",
+     "say": [
+      {
+       "text": "\"So did I. Stay, and keep me to it.\"",
+       "skill": "persuasion",
+       "dc": 13,
+       "fail": "go",
+       "to": "stay",
+       "do": "like:oda+2"
+      },
+      {
+       "text": "\"Nobody asked you to believe in me.\"",
+       "do": "set:goodbye-oda,part:oda,remove:oda"
+      }
+     ]
+    },
+    "stay": {
+     "text": "\"That,\" says Oda, after a while, \"is the first honest thing that anybody has said to me in a *year*.\" She unpacks.",
+     "who": "oda",
+     "say": [
+      {
+       "text": "\"Thank you.\""
+      }
+     ]
+    },
+    "go": {
+     "text": "\"I have heard better confessions from drunks,\" says Oda. She blesses you, angrily, and it works.",
+     "who": "oda",
+     "say": [
+      {
+       "text": "Watch them go.",
+       "do": "set:goodbye-oda,part:oda,remove:oda"
+      }
+     ]
+    }
+   }
+  },
+  "go-tansy": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"My mother,\" says Tansy, \"always said, *leave before they stop laughing*.\" She has got her hat on. \"It has not been very funny lately.\"",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "\"Do not go. We need you.\"",
+       "skill": "persuasion",
+       "dc": 13,
+       "fail": "go",
+       "to": "stay",
+       "do": "like:tansy+2"
+      },
+      {
+       "text": "\"Mind how you go.\"",
+       "do": "set:goodbye-tansy,part:tansy,remove:tansy"
+      }
+     ]
+    },
+    "stay": {
+     "text": "\"*Need*,\" says Tansy. \"Nobody has ever tried that one.\" She takes off her hat.",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "\"Thank you.\""
+      }
+     ]
+    },
+    "go": {
+     "text": "\"Everybody needs a lock opened,\" says Tansy. \"That is not the same.\" In the morning she has gone. She has left all of your purses in a row.",
+     "who": "tansy",
+     "say": [
+      {
+       "text": "Watch them go.",
+       "do": "set:goodbye-tansy,part:tansy,remove:tansy"
+      }
+     ]
+    }
+   }
+  },
+  "go-aldous": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"I have written something on my cuff,\" says Aldous, \"and I am afraid that it is about you.\" It says: *these people are not kind*. \"I thought that I had better go while I can still read it.\"",
+     "who": "aldous",
+     "say": [
+      {
+       "text": "\"Let us earn a better cuff.\"",
+       "skill": "persuasion",
+       "dc": 13,
+       "fail": "go",
+       "to": "stay",
+       "do": "like:aldous+2"
+      },
+      {
+       "text": "\"Perhaps that is best.\"",
+       "do": "set:goodbye-aldous,part:aldous,remove:aldous"
+      }
+     ]
+    },
+    "stay": {
+     "text": "He thinks about it. Then he licks his thumb, and rubs out the *not*. \"I do that sort of thing,\" says Aldous. \"I hope that I was right.\"",
+     "who": "aldous",
+     "say": [
+      {
+       "text": "\"Thank you.\""
+      }
+     ]
+    },
+    "go": {
+     "text": "\"I expect that I will forget,\" says Aldous. \"That will be nice.\" He goes off down the wrong road.",
+     "who": "aldous",
+     "say": [
+      {
+       "text": "Watch them go.",
+       "do": "set:goodbye-aldous,part:aldous,remove:aldous"
+      }
+     ]
+    }
+   }
+  },
+  "go-grusha": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"I have worked for people like you,\" says Grusha. \"They were quite polite.\" She has put her share of the gold down on the ground. \"It was always somebody else's hand.\"",
+     "who": "grusha",
+     "say": [
+      {
+       "text": "\"Then tell me, next time. Stop my hand.\"",
+       "skill": "persuasion",
+       "dc": 13,
+       "fail": "go",
+       "to": "stay",
+       "do": "like:grusha+2"
+      },
+      {
+       "text": "\"Nobody is making you stay.\"",
+       "do": "set:goodbye-grusha,part:grusha,remove:grusha"
+      }
+     ]
+    },
+    "stay": {
+     "text": "\"I will,\" says Grusha. \"You will not enjoy it.\" She picks up her pack again.",
+     "who": "grusha",
+     "say": [
+      {
+       "text": "\"Thank you.\""
+      }
+     ]
+    },
+    "go": {
+     "text": "\"You would not notice,\" says Grusha. \"That was the whole trouble with them.\" She walks off into the dark, and the dark looks small.",
+     "who": "grusha",
+     "say": [
+      {
+       "text": "Watch them go.",
+       "do": "set:goodbye-grusha,part:grusha,remove:grusha"
+      }
+     ]
+    }
+   }
+  },
+  "go-ilse": {
+   "open": [],
+   "nodes": {
+    "hello": {
+     "text": "\"The Professor and I have been discussing you,\" says Ilse. \"He gives you two out of ten. He says that it is mostly for *spelling*.\"",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "\"What would we have to do for a six?\"",
+       "skill": "persuasion",
+       "dc": 13,
+       "fail": "go",
+       "to": "stay",
+       "do": "like:ilse+2"
+      },
+      {
+       "text": "\"Goodbye, Professor.\"",
+       "do": "set:goodbye-ilse,part:ilse,remove:ilse"
+      }
+     ]
+    },
+    "stay": {
+     "text": "There is a long consultation. \"*Show your working*,\" Ilse reports. \"He says that we may stay until the end of term.\"",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "\"Thank you.\""
+      }
+     ]
+    },
+    "go": {
+     "text": "\"He says that you do not listen,\" says Ilse. \"He is *dead*, and he says it.\"",
+     "who": "ilse",
+     "say": [
+      {
+       "text": "Watch them go.",
+       "do": "set:goodbye-ilse,part:ilse,remove:ilse"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "quests": {
+  "toll": {
+   "name": "How it ended",
+   "stages": {
+    "stories": "Hanne Toll, at the Crossways, pays fifty gold for a story with a proper ending. Finish one of the places on the map, and then come back and tell her.",
+    "coin": "Somebody with a grey mule was at every one of these places a year before you, asking questions and leaving doors open.",
+    "seven": "There are six roads at the Crossways. There used to be seven. Hanne knows something about it, and she keeps the cellar locked. She may be less careful of it when you have finished three places. People who keep a mule often keep a spare key in the stable.",
+    "book": "Hanne has been feeding endings to something, to buy back a town that everybody has forgotten: Sevenways. The places in her book will be forgotten instead. Talk to her.",
+    "road": "The seventh road is open. It goes through a gap in the hedge, in the north-west corner of the yard. If anybody knew the names of the people of Sevenways, it would help. There is a crypt under the old chapel.",
+    "after": "It is over. People will tell it in different ways."
+   }
+  },
+  "wat": {
+   "name": "Wat's company",
+   "stages": {
+    "company": "The army says that the Third Foot never existed, and that Wat is a deserter. They will come for him in the end. Get him to talk about his men.",
+    "free": "Captain Hesketh has torn up the warrant. Ninety men are still missing.",
+    "sold": "You gave Wat to the Provost's men.",
+    "found": "The Third Foot were on the seventh road all the time."
+   }
+  },
+  "oda": {
+   "name": "Oda's question",
+   "stages": {
+    "book": "Go with Oda to the ruined chapel, across the yard from the inn, and look at the book of the dead.",
+    "lines": "Two hundred and twelve people are missing from the book of the dead. The crypt is under the chapel.",
+    "faith": "Oda lit two hundred and twelve candles, and none of them went out. She would rather not discuss it."
+   }
+  },
+  "tansy": {
+   "name": "Tansy's brother",
+   "stages": {
+    "col": "Her brother Col was hanged at the Crossways, for stealing from a town that did not exist. She wants to find the hangman.",
+    "nell": "Sweet Nell wants her cash box back. She is in the stable at the Crossways.",
+    "clear": "Nell will not be back.",
+    "sold": "You let Nell have her.",
+    "peace": "Tansy knows who hanged Col, and about the kite.",
+    "left": "Tansy has gone.",
+    "book": "Tansy has the hangman's book."
+   }
+  },
+  "grusha": {
+   "name": "The last name in the book",
+   "stages": {
+    "list": "Grusha hanged a man who had done nothing. She carries a little book. She may show it to somebody she trusts.",
+    "sister": "The last name is Colm, a halfling. He asked who would tell his sister.",
+    "peace": "She has told his sister.",
+    "told": "She has told his sister. It did not help.",
+    "left": "Grusha has gone."
+   }
+  },
+  "aldous": {
+   "name": "Late for something",
+   "stages": {
+    "late": "Aldous is sure that somebody is waiting for him. He stares at the map on the wall of the inn.",
+    "girl": "He has a child's drawing, sixty years old, with seven roads on it and no blue in the sky.",
+    "told": "You have told him that Hanne is his daughter. Take him to her before he forgets.",
+    "knows": "He remembers his wife, and he remembers Hanne."
+   }
+  },
+  "ilse": {
+   "name": "The Professor",
+   "stages": {
+    "prof": "Ilse's skull will not say where it came from. *You would not know it*, it says.",
+    "crypt": "She found him in the crypt under the chapel at the Crossways.",
+    "rest": "The Professor is back in his tomb, with a mark of eight out of ten for Ilse.",
+    "kept": "Ilse has kept the Professor."
+   }
+  }
+ },
+ "items": {
+  "register": {
+   "name": "The school register of Sevenways",
+   "type": "misc",
+   "value": 0,
+   "desc": "Two hundred and twelve names, in a hand that does not permit argument."
+  },
+  "token": {
+   "name": "A brass toll token",
+   "type": "misc",
+   "value": 0,
+   "desc": "A crossroads. It has seven roads."
+  },
+  "cellarkey": {
+   "name": "Cellar key",
+   "type": "misc",
+   "value": 0,
+   "desc": "It smells of soup."
+  },
+  "torchlight": {
+   "name": "Somebody's good gloves",
+   "type": "misc",
+   "value": 5,
+   "desc": "Nobody has come back for them."
+  }
+ },
+ "monsters": {
+  "echo": {
+   "base": "shadow",
+   "name": "Something forgotten",
+   "hp": "3d8",
+   "cr": "1"
+  },
+  "usher": {
+   "base": "wight",
+   "name": "The usher",
+   "hp": "5d8+10",
+   "cr": "2",
+   "multi": 1
+  },
+  "lostman": {
+   "base": "skeleton",
+   "name": "A man with no face",
+   "hp": "4d8+8",
+   "cr": "1"
+  },
+  "captain": {
+   "base": "guard",
+   "name": "Captain Hesketh",
+   "ac": 16,
+   "hp": "6d8+12",
+   "cr": "2",
+   "multi": 2
+  },
+  "nellm": {
+   "base": "bandit",
+   "name": "Sweet Nell",
+   "hp": "5d8+5",
+   "cr": "1",
+   "multi": 2
+  },
+  "listener": {
+   "base": "specter",
+   "name": "The Listener",
+   "look": "shadow",
+   "size": 1.7,
+   "ac": 14,
+   "hp": "11d10+33",
+   "cr": "5",
+   "multi": 2,
+   "atks": [
+    {
+     "n": "What was your name?",
+     "hit": 6,
+     "dmg": "2d6+3",
+     "dt": "psychic"
+    },
+    {
+     "n": "And then what happened?",
+     "hit": 5,
+     "dmg": "2d8",
+     "dt": "psychic",
+     "range": 60
+    }
+   ]
+  },
+  "listenerw": {
+   "base": "specter",
+   "name": "The Listener",
+   "look": "shadow",
+   "size": 1.3,
+   "ac": 12,
+   "hp": "8d10+16",
+   "cr": "4",
+   "multi": 1,
+   "atks": [
+    {
+     "n": "What was your name?",
+     "hit": 5,
+     "dmg": "2d6+2",
+     "dt": "psychic"
+    }
+   ]
+  }
+ },
+ "endings": {
+  "home": {
+   "title": "Seven roads",
+   "text": "They come out into the square, in clothes sixty years old, and squint at the sun. A baker finishes saying *Thursday*. There are people at the Crossways who have woken up with a grandmother they had never heard of. Nothing that you finished is undone, and nobody else is forgotten. Hanne stands trial for it, for all of it, the bell and the shrine and the nineteen. She asked for that herself, and she has the names ready. They give her a broom, and a very long road to sweep.",
+   "more": [
+    {
+     "if": "reunited",
+     "text": "Her father carries the bucket. He forgets a good deal, still: where he has put his hat, and what year it is. He has not once forgotten her name. In the front room of the toll house there is a child's drawing in a frame. The sky has been coloured in."
+    },
+    {
+     "if": "!reunited",
+     "text": "An old elf comes every evening to watch her sweep. He cannot think why. She has never told him. It is the only thing she still writes down."
+    },
+    {
+     "if": "goodbye-wat",
+     "text": "Somewhere on the coast there is a dwarf who tells people about a company of ninety men. He does not mention you."
+    },
+    {
+     "if": "watsold",
+     "text": "They hanged Wat Dunmore in the spring, as a deserter from a regiment that the army has since had to admit to. The goose was seen at the gate for some weeks."
+    },
+    {
+     "if": "company",
+     "text": "The Third Foot marched home sixty years late, and very hungry. The army has paid up, after a long correspondence. Wat was made a sergeant. He said that the post was already taken."
+    },
+    {
+     "if": "odafaith",
+     "text": "Sister Oda went back to the chapel, and put in a new roof. She tells everybody who comes that she does not believe a word of it. There is always a queue."
+    },
+    {
+     "if": "peace",
+     "text": "There are forty-one stones on gallows hill, and all of them have names on the front. Grusha cuts them, and Tansy does the lettering, and spells things wrong on purpose. On one day in the year there is plum cake, and somebody flies a kite."
+    },
+    {
+     "if": "tansysold",
+     "text": "You never did find out what her mother was."
+    },
+    {
+     "if": "profrest",
+     "text": "Ilse Thorn opened a school. She is dreadful with the little ones, and they adore her. If any of them gets eight out of ten, she has to leave the room for a minute."
+    },
+    {
+     "if": "profkept",
+     "text": "Ilse kept the Professor. He talks less than he used to. Sometimes she catches him looking at the road."
+    }
+   ]
+  },
+  "burn": {
+   "title": "Six roads",
+   "text": "There was never any such place. You have to keep telling yourselves that there was. You write it on your hands, and after a week you cannot think what the word is for. Hanne Toll still keeps the Crossways. She is a little vague, and very cheerful, and the soup has got better. Everywhere that you saved is safe. But there is a hedge in the corner of the yard, and every one of you, when you pass it, takes off your hat.",
+   "more": [
+    {
+     "if": "goodbye-wat",
+     "text": "Somewhere on the coast there is a dwarf who tells people about a company of ninety men. He does not mention you."
+    },
+    {
+     "if": "watsold",
+     "text": "They hanged Wat Dunmore in the spring, as a deserter from a regiment that the army has since had to admit to. The goose was seen at the gate for some weeks."
+    },
+    {
+     "if": "company",
+     "text": "The Third Foot marched home sixty years late, and very hungry. The army has paid up, after a long correspondence. Wat was made a sergeant. He said that the post was already taken."
+    },
+    {
+     "if": "odafaith",
+     "text": "Sister Oda went back to the chapel, and put in a new roof. She tells everybody who comes that she does not believe a word of it. There is always a queue."
+    },
+    {
+     "if": "peace",
+     "text": "There are forty-one stones on gallows hill, and all of them have names on the front. Grusha cuts them, and Tansy does the lettering, and spells things wrong on purpose. On one day in the year there is plum cake, and somebody flies a kite."
+    },
+    {
+     "if": "tansysold",
+     "text": "You never did find out what her mother was."
+    },
+    {
+     "if": "profrest",
+     "text": "Ilse Thorn opened a school. She is dreadful with the little ones, and they adore her. If any of them gets eight out of ten, she has to leave the room for a minute."
+    },
+    {
+     "if": "profkept",
+     "text": "Ilse kept the Professor. He talks less than he used to. Sometimes she catches him looking at the road."
+    }
+   ]
+  },
+  "swap": {
+   "title": "The weight of a town",
+   "text": "There is dancing in Sevenways that night, and a woman lets go of a curtain, and runs. You have never seen anybody so happy. You are all given supper. It is only on the way home that somebody stops, and looks at the map, and says: \"Was there not something *there*?\" You all look for a long time. It is only bare paper. You must be tired. You cannot think why any of you should be crying.",
+   "more": [
+    {
+     "if": "goodbye-wat",
+     "text": "Somewhere on the coast there is a dwarf who tells people about a company of ninety men. He does not mention you."
+    },
+    {
+     "if": "watsold",
+     "text": "They hanged Wat Dunmore in the spring, as a deserter from a regiment that the army has since had to admit to. The goose was seen at the gate for some weeks."
+    },
+    {
+     "if": "company",
+     "text": "The Third Foot marched home sixty years late, and very hungry. The army has paid up, after a long correspondence. Wat was made a sergeant. He said that the post was already taken."
+    },
+    {
+     "if": "odafaith",
+     "text": "Sister Oda went back to the chapel, and put in a new roof. She tells everybody who comes that she does not believe a word of it. There is always a queue."
+    },
+    {
+     "if": "peace",
+     "text": "There are forty-one stones on gallows hill, and all of them have names on the front. Grusha cuts them, and Tansy does the lettering, and spells things wrong on purpose. On one day in the year there is plum cake, and somebody flies a kite."
+    },
+    {
+     "if": "tansysold",
+     "text": "You never did find out what her mother was."
+    },
+    {
+     "if": "profrest",
+     "text": "Ilse Thorn opened a school. She is dreadful with the little ones, and they adore her. If any of them gets eight out of ten, she has to leave the room for a minute."
+    },
+    {
+     "if": "profkept",
+     "text": "Ilse kept the Professor. He talks less than he used to. Sometimes she catches him looking at the road."
+    }
+   ]
+  },
+  "keeper": {
+   "title": "Nobody asks where you have been",
+   "text": "You get used to the apron. You have a kind face, and people tell you things. You pay fifty in gold for a story with a proper ending, and you write it small, and you feed it just enough. Hanne walks up the road, every Thursday, as far as the hedge. One night, late, four people come in out of the rain, with swords. They look young. \"In you come,\" you hear yourself say, \"and shut the weather out.\"",
+   "more": [
+    {
+     "if": "goodbye-wat",
+     "text": "Somewhere on the coast there is a dwarf who tells people about a company of ninety men. He does not mention you."
+    },
+    {
+     "if": "watsold",
+     "text": "They hanged Wat Dunmore in the spring, as a deserter from a regiment that the army has since had to admit to. The goose was seen at the gate for some weeks."
+    },
+    {
+     "if": "company",
+     "text": "The Third Foot marched home sixty years late, and very hungry. The army has paid up, after a long correspondence. Wat was made a sergeant. He said that the post was already taken."
+    },
+    {
+     "if": "odafaith",
+     "text": "Sister Oda went back to the chapel, and put in a new roof. She tells everybody who comes that she does not believe a word of it. There is always a queue."
+    },
+    {
+     "if": "peace",
+     "text": "There are forty-one stones on gallows hill, and all of them have names on the front. Grusha cuts them, and Tansy does the lettering, and spells things wrong on purpose. On one day in the year there is plum cake, and somebody flies a kite."
+    },
+    {
+     "if": "tansysold",
+     "text": "You never did find out what her mother was."
+    },
+    {
+     "if": "profrest",
+     "text": "Ilse Thorn opened a school. She is dreadful with the little ones, and they adore her. If any of them gets eight out of ten, she has to leave the room for a minute."
+    },
+    {
+     "if": "profkept",
+     "text": "Ilse kept the Professor. He talks less than he used to. Sometimes she catches him looking at the road."
+    }
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "when": "road camp",
+   "if": "with:wat,liked:wat<=-4",
+   "talk": "go-wat"
+  },
+  {
+   "when": "road camp",
+   "if": "with:oda,liked:oda<=-4",
+   "talk": "go-oda"
+  },
+  {
+   "when": "road camp",
+   "if": "with:tansy,liked:tansy<=-4",
+   "talk": "go-tansy"
+  },
+  {
+   "when": "road camp",
+   "if": "with:aldous,liked:aldous<=-4",
+   "talk": "go-aldous"
+  },
+  {
+   "when": "road camp",
+   "if": "with:grusha,liked:grusha<=-4",
+   "talk": "go-grusha"
+  },
+  {
+   "when": "road camp",
+   "if": "with:ilse,liked:ilse<=-4",
+   "talk": "go-ilse"
+  },
+  {
+   "when": "road camp",
+   "if": "with:grusha,with:tansy,tansycol,grulist,!reck",
+   "talk": "reckoning"
+  },
+  {
+   "when": "road",
+   "if": "finished>=2,!book,!suspect",
+   "talk": "sc-mule"
+  },
+  {
+   "when": "road",
+   "if": "count:told->=2,!book,!storydone",
+   "talk": "sc-told"
+  },
+  {
+   "when": "road camp",
+   "if": "with:oda,with:ilse,!gotreg",
+   "talk": "sc-bury"
+  },
+  {
+   "when": "camp",
+   "if": "with:oda,with:tansy",
+   "talk": "sc-cards"
+  },
+  {
+   "when": "camp",
+   "if": "with:wat,with:ilse,!gotreg",
+   "talk": "sc-goose"
+  },
+  {
+   "when": "road",
+   "if": "with:aldous,finished>=1,!aldknows",
+   "talk": "sc-late"
+  },
+  {
+   "when": "road",
+   "if": "with:tansy,with:wat,!reck",
+   "talk": "sc-lies"
+  },
+  {
+   "when": "camp",
+   "if": "with:aldous,with:tansy",
+   "talk": "sc-sweets"
+  },
+  {
+   "when": "camp",
+   "if": "with:wat,with:grusha",
+   "talk": "sc-watch"
+  }
+ ],
+ "reacts": {
+  "drowned-bell": {
+   "rest": {
+    "oda": [
+     2,
+     "\"We paid what was *owed*. Do you know how long I have waited to see somebody simply do that?\""
+    ],
+    "aldous": [
+     1,
+     "\"A whole village, under the water, and somebody remembered them. I found that very cheering.\""
+    ],
+    "ilse": [
+     1,
+     "\"The Professor says it was *neatly argued*.\""
+    ]
+   },
+   "slain": {
+    "oda": [
+     -2,
+     "\"He asked us for one thing. One. And we hit him with a sword.\""
+    ],
+    "ilse": [
+     -1,
+     "\"A hundred years of first-hand evidence! In *pieces*!\""
+    ],
+    "wat": [
+     1,
+     "\"Nobody got left behind, and it is quiet. I will take that.\""
+    ]
+   },
+   "warden": {
+    "oda": [
+     -3,
+     "\"You put the crown *on*. I will be over here. Do not talk to me.\""
+    ],
+    "wat": [
+     -2,
+     "\"The Sergeant would not let it near her.\""
+    ],
+    "ilse": [
+     1,
+     "\"What does it *feel* like? No, really. Use your own words.\""
+    ]
+   }
+  },
+  "vermin-hollow": {
+   "clean": {
+    "wat": [
+     2,
+     "\"Got them all out. Every one. Did you see? Every *one*.\""
+    ],
+    "grusha": [
+     1,
+     "\"You could have been crueller to the boy. I noticed.\""
+    ],
+    "aldous": [
+     1,
+     "\"I like it when a thing gets to grow back.\""
+    ]
+   },
+   "freed": {
+    "wat": [
+     1,
+     "\"They went home. That is the main thing. But that hole is still *there*.\""
+    ],
+    "oda": [
+     -1,
+     "\"We left the statue. You do not leave a thing like that with its mouth open.\""
+    ]
+   }
+  },
+  "haunted-shrine": {
+   "laid": {
+    "oda": [
+     2,
+     "\"An honest box, and his right name. That is all that anybody wants.\""
+    ],
+    "grusha": [
+     2,
+     "\"They gave the hanged their *names*.\" She says it twice."
+    ]
+   },
+   "square": {
+    "grusha": [
+     1,
+     "\"In front of everybody. Good. It should always have been in front of everybody.\""
+    ],
+    "tansy": [
+     1,
+     "\"The best bit was all their *faces*.\""
+    ]
+   },
+   "spared": {
+    "grusha": [
+     2,
+     "\"It had stopped. So you stopped. I have waited eleven years to work for somebody who does that.\""
+    ],
+    "tansy": [
+     1,
+     "\"Somebody who is good at pretending to be people? I hope that they get a nice house.\""
+    ],
+    "oda": [
+     -1,
+     "\"I would like to have asked the ones who did *not* come home.\""
+    ]
+   }
+  },
+  "lost-catacombs": {
+   "quiet": {
+    "oda": [
+     2,
+     "\"They only wanted to finish the service. I know how that is.\""
+    ],
+    "tansy": [
+     1,
+     "\"Bandits let off, dead people tucked in, and we got *paid*. Ten out of ten.\""
+    ],
+    "grusha": [
+     1,
+     "\"Nobody hanged.\""
+    ]
+   },
+   "broken": {
+    "oda": [
+     -2,
+     "\"They were *singing*.\""
+    ],
+    "aldous": [
+     -1,
+     "\"I think I knew the tune. I had hoped to hear how it went on.\""
+    ]
+   },
+   "share": {
+    "tansy": [
+     2,
+     "\"Now *that* is what I call equal shares.\""
+    ],
+    "oda": [
+     -2,
+     "\"We lied to an old nun, for money. I am only saying it out loud because nobody else has.\""
+    ],
+    "grusha": [
+     -1,
+     "\"Ansel asked us for one thing. We told her half of it.\""
+    ]
+   }
+  },
+  "swamp-chaos": {
+   "saved": {
+    "oda": [
+     2,
+     "\"A priest who prayed for the wrong thing, and was let come back from it.\" She clears her throat. \"It is *smoky* out here.\""
+    ],
+    "grusha": [
+     2,
+     "\"They tried him. They let the mothers speak. That is how it ought to go.\""
+    ]
+   },
+   "pact": {
+    "tansy": [
+     1,
+     "\"Peace, for eleven cows. I have paid more than that for *boots*.\""
+    ],
+    "aldous": [
+     1,
+     "\"It will not last. But then nothing does, and it is so nice while it is there.\""
+    ]
+   },
+   "clean": {
+    "grusha": [
+     -2,
+     "\"Some of them had put their hands up.\""
+    ],
+    "wat": [
+     -1,
+     "\"There were toys in there. Little wooden ones. I wish I had not seen that.\""
+    ],
+    "tansy": [
+     -1,
+     "\"Well. *That* was thorough.\""
+    ]
+   }
+  },
+  "goblin-hall": {
+   "banished": {
+    "wat": [
+     1,
+     "\"Door shut, girl home, everybody in one piece! *Company!*\""
+    ],
+    "aldous": [
+     1,
+     "\"That was a very old door. I am glad that somebody has closed it.\""
+    ]
+   },
+   "bound": {
+    "oda": [
+     -3,
+     "\"You have got a *god* in your *pocket*. I want you to hear how that sounds.\""
+    ],
+    "ilse": [
+     2,
+     "\"Let me hold it. Just for a minute. I will wash my hands.\""
+    ],
+    "aldous": [
+     -1,
+     "\"I should throw that into the sea, if I were you. I have known several people who did not.\""
+    ]
+   },
+   "slain": {
+    "wat": [
+     2,
+     "\"You *hit* it! Until it *stopped*! I am going to tell everybody!\""
+    ],
+    "ilse": [
+     1,
+     "\"The Professor says that it is not possible. He is writing it down.\""
+    ]
+   },
+   "home": {
+    "wat": [
+     -1,
+     "\"We got the girl. But we heard it, down there, and we walked away. The Sergeant heard it too.\""
+    ],
+    "tansy": [
+     1,
+     "\"We did the job that we were paid for. I do not see why everybody has got a *face* on.\""
+    ]
+   }
+  },
+  "smugglers-chantry": {
+   "quiet": {
+    "oda": [
+     2,
+     "\"Nineteen. I knew all of them by the end. I will know them next year.\""
+    ],
+    "grusha": [
+     2,
+     "\"Edric the Red took off his hat. You gave him room to do it.\""
+    ]
+   },
+   "loud": {
+    "oda": [
+     1,
+     "\"I am not sorry that it burned. I ought to be. Ask me next week.\""
+    ],
+    "grusha": [
+     -1,
+     "\"Some of those men thought that they were landing *brandy*.\""
+    ]
+   },
+   "away": {
+    "wat": [
+     -2,
+     "\"There were other people in there. We had the door open.\""
+    ],
+    "tansy": [
+     1,
+     "\"We got her out. You cannot get everybody out.\" She does not sound like herself."
+    ]
+   }
+  },
+  "twin-lakes": {
+   "calm": {
+    "wat": [
+     2,
+     "\"*Two* mysteries! And the old lady got her Thursday!\""
+    ],
+    "aldous": [
+     2,
+     "\"He was only late. She had kept his glass. I do not know why that should have upset me so much.\""
+    ]
+   },
+   "gate": {
+    "aldous": [
+     -1,
+     "\"That man at the mill was on his way to see somebody.\""
+    ],
+    "wat": [
+     -1,
+     "\"We were too slow. He was still *walking*.\""
+    ]
+   },
+   "keepsake": {
+    "ilse": [
+     1,
+     "\"I can hear it too. It is ever so polite.\""
+    ],
+    "oda": [
+     -2,
+     "\"What is in the blanket?\" You say that it is nothing. \"I asked you what is in the *blanket*.\""
+    ]
+   },
+   "queen": {
+    "oda": [
+     -4,
+     "\"You *knelt*.\""
+    ],
+    "wat": [
+     -4,
+     "He says nothing at all. Neither does the goose."
+    ],
+    "grusha": [
+     -4,
+     "\"I have had my fill of people who say that it was only what they were told.\""
+    ],
+    "tansy": [
+     -2,
+     "\"I do it for money. What is *your* excuse?\""
+    ],
+    "aldous": [
+     -2,
+     "\"Oh dear,\" says Aldous. \"Oh, *dear*.\""
+    ],
+    "ilse": [
+     -2,
+     "\"The Professor has asked to be turned round, to face the other way.\""
+    ]
+   }
+  }
+ },
+ "clues": {
+  "drowned-bell": "One thing stays with you. Maud mentioned it while she was counting out the money. Last autumn a landlady with a grey mule stopped the night, and asked all about the old king, and how he lost his crown. It was the very next week that the bell began. She had paid for her bed with a brass token, with a crossroads on it.",
+  "vermin-hollow": "One thing stays with you. The Burfoots did not find those words in the dirt. Somebody had written the rite out for them, in a round, neat hand, on the back of a bill for soup. A nice woman, they said. She had a grey mule.",
+  "haunted-shrine": "One thing stays with you. In the week before Father Ludo died, a traveller sat with him for a whole evening, asking him what he was most ashamed of. He had told people how *kind* she was. There was a brass token in the poor-box afterwards, with seven roads on it.",
+  "lost-catacombs": "One thing stays with you. The bandits had been given a map. None of them could say why. An old girl at an inn had pressed it on them, and told them that there was a door down there that nobody had ever *finished* opening.",
+  "swamp-chaos": "One thing stays with you. The prayer that got an answer was not in any prayer-book. It had been tucked into the priest's own copy, in a round, neat hand, and there was a grey hair on it. From a mule, you think.",
+  "goblin-hall": "One thing stays with you. The goblins had been quite happy on the other side of the hill. Then a woman with a mule came by, and traded them a cheese for a night's shelter, and happened to mention that there was a fine dry temple standing empty.",
+  "smugglers-chantry": "One thing stays with you. The lease on the Chantry was paid ten years in advance, in brass tokens, by a Mrs Toll. In the margin somebody had written: *asks a lot of questions about the cellar.*",
+  "twin-lakes": "One thing stays with you. Fasha used to be nobody. Then a lady with a grey mule stopped to water it at his farm, and told him that there was somebody down in the bog who would *listen*."
+ }
+}

@@ -108,6 +108,7 @@ const PROP3 = {
   cage: () => group(box(.5, .05, .5, '#3c4442', 0, .03, 0), box(.5, .05, .5, '#3c4442', 0, .62, 0), ...[-.22, 0, .22].flatMap(a => [-.22, .22].flatMap(b => [cyl(.015, .015, .6, '#3c4442', a, .32, b), cyl(.015, .015, .6, '#3c4442', b, .32, a)])), sph(.17, mat('#bff4ff', { emissive: '#6fd6ea' }), 0, .32, 0)),
   sac: () => group(sph(.52, '#8a6f86', 0, .42, 0), sph(.3, '#a78a9c', .36, .25, .2), sph(.24, '#71586f', -.36, .2, .22), sph(.2, mat('#d8a0a8', { emissive: '#5a2030' }), 0, .6, .36)),
   prism: () => group(box(.7, .35, .7, '#39413e', 0, .17, 0), cyl(0, .2, .5, mat('#7fc8ff', { emissive: '#2f7fd0' }), 0, .6, 0, 0, 0, 0, 4)),
+  gallows: () => group(box(1.1, .22, 1.1, WD2, 0, .11, 0), box(.13, 2.3, .13, WD, -.42, 1.25, 0), box(1, .12, .12, WD, 0, 2.38, 0), box(.5, .09, .09, WD, -.25, 2.15, 0, 0, 0, .8), sph(.05, '#d8a0a8', -.2, .27, .42), sph(.05, '#e2b93c', -.08, .27, .46), sph(.05, '#dcdcf0', -.32, .27, .44)),
   loom: () => group(box(.08, 1.3, .08, WD2, -.45, .65, 0), box(.08, 1.3, .08, WD2, .45, .65, 0), box(1, .08, .1, WD, 0, 1.28, 0), box(1, .08, .1, WD, 0, .4, 0), box(.78, .84, .03, '#7a3d4a', 0, .84, 0), box(.78, .1, .035, '#d8b25a', 0, .7, 0)),
   stairs: () => group(...[0, 1, 2, 3].map(i => box(.9, .12 * (i + 1), .24, i % 2 ? ST : ST2, 0, .06 * (i + 1), .36 - i * .24))),
   chest: () => group(box(.62, .3, .42, WD, 0, .15, 0), at(group(box(.64, .16, .44, WD2, 0, .08, .22)), 0, .3, -.22), box(.1, .14, .03, GOLD, 0, .28, .22), box(.06, .32, .44, '#3c4442', -.22, .15, 0), box(.06, .32, .44, '#3c4442', .22, .15, 0)),
@@ -163,8 +164,12 @@ V.figure = (L = {}) => {
   f.arm = (w, off) => { for (const h of [P.armR.hand, P.armL.hand]) h.clear(); const q = held(w, w); if (q) P.armR.hand.add(q); if (off == 'shield') P.armL.hand.add(at(group(cyl(.24, .24, .05, WD, 0, 0, 0, 0, 0, 0, 12), cyl(.26, .26, .03, '#59625f', 0, -.01, 0, 0, 0, 0, 12), sph(.07, '#8f9a97', 0, .04, 0)), .06, .05, 0, 0, 0, -Math.PI / 2)); else if (off) { const o = held(off, off); if (o) P.armL.hand.add(o); } };
   f.arm(L.gear, L.shield ? 'shield' : null); g.add(P.body, ...P.legs); let s = (L.scale || 1) * (big ? 1.5 : 1); if (L.small || b == 'goblin') s *= .8; if (L.stout) { g.scale.set(s * 1.12, s * .86, s * 1.12); } else g.scale.setScalar(s); f.h = 1.3 * s; return f;
 };
+/* a goose, who walks at heel whatever happens */
+V.goose = () => { const W = '#f1efe4', body = mesh(G3('goose', () => { const q = new THREE.SphereGeometry(.14, 9, 7); q.scale(.8, .8, 1.35); return q; }), W, 0, .24, 0), neck = cyl(.035, .05, .26, W, 0, .4, .14, .25), head = sph(.062, W, 0, .54, .18), g = group(body, neck, head, cyl(0, .03, .1, '#e08a2c', 0, .53, .27, 1.57), sph(.011, '#1d1612', .045, .56, .21), sph(.011, '#1d1612', -.045, .56, .21), cyl(0, .07, .16, W, 0, .3, -.22, -1.1), cyl(.015, .015, .12, '#e08a2c', .05, .06, .01), cyl(.015, .015, .12, '#e08a2c', -.05, .06, .01)); g.userData.a = 0; return g; };
+V.heel = (f, st, t) => { const g = f.goose, a = f.g.rotation.y; let d = a - g.userData.a; d = Math.atan2(Math.sin(d), Math.cos(d)); g.userData.a += d * .07; const b = g.userData.a; g.position.set(Math.sin(b + 2.2) * .55, Math.abs(Math.sin(t * 11)) * .04 * st.walk, Math.cos(b + 2.2) * .55); g.rotation.set(st.walk ? 0 : Math.max(0, Math.sin(t * .7 + 1) - .8) * 1.6, b + (st.walk ? 0 : Math.sin(t * .4) * .5), Math.sin(t * 11) * .12 * st.walk); };
 /* st: walk 0..1, act (seconds since an attack or cast began, or 9), pose: 'down' | 'dead' | null */
 V.pose = (f, st, t) => {
+  if (f.goose) V.heel(f, st, t);
   const P = f.parts, w = Math.sin(t * 9 + f.ph) * st.walk, k = st.act < .55 ? Math.sin(st.act / .55 * Math.PI) : 0, fall = f.fall = (f.fall || 0) + ((st.pose ? 1 : 0) - (f.fall || 0)) * .14;
   P.legs.forEach((l, i) => { const s = f.quad ? [1, -1, -1, 1, 1, -1, -1, 1][i % 8] : i ? -1 : 1; if (f.kind == 'spider') l.rotation.x = s * w * .35; else l.rotation.x = s * w * .75 * (1 - fall); });
   if (f.quad) { P.body.position.y = Math.abs(w) * .04; if (P.head) { P.head.rotation.x = -k * .6; P.head.position.z = .44 + k * .18; } if (P.tail) P.tail.rotation.y = Math.sin(t * 3 + f.ph) * .3; f.g.rotation.z = fall * 1.5; if (f.kind == 'spider') P.body.position.z = k * .2; return; }
@@ -218,7 +223,7 @@ const ringG = G3('sel', () => { const g = new THREE.RingGeometry(.36, .43, 36); 
 V.unit = u => { // the figure for a unit, rebuilt when its look changes
   const key = JSON.stringify([u.look, u.eq?.main, u.eq?.off, u.eq?.armour, u.eq?.ranged, u.use]); let f = V.figs.get(u.id); if (f && f.key == key) return f; const fall = f?.fall || 0; if (f) V.scene.remove(f.root);
   const L = { ...u.look }; if (u.pc) { L.wear = R.item(u.eq.armour)?.base || u.eq.armour; L.small = SRD.RACES[u.race].small; L.stout = u.race == 'hilldwarf'; L.ears = u.race == 'highelf' || u.race == 'halforc'; if (u.race == 'halforc') L.skin ||= '#8a9470'; } if (u.size > 1) L.scale = u.size; f = V.figure(L); if (u.pc) { const w = R.item(u.eq[u.use == 'spell' ? 'main' : u.use]) || R.item(u.eq.main), o = R.item(u.eq.off); f.arm(w, u.use == 'ranged' ? null : o?.type == 'shield' ? 'shield' : o); }
-  f.key = key; f.fall = fall; f.root = new THREE.Group(); f.ring = new THREE.Mesh(ringG, ringMat('#7fe08a')); f.ring.position.y = .04; f.ring.renderOrder = 4; f.root.add(f.g, f.ring); V.scene.add(f.root); V.figs.set(u.id, f); return f;
+  f.key = key; f.fall = fall; f.root = new THREE.Group(); f.ring = new THREE.Mesh(ringG, ringMat('#7fe08a')); f.ring.position.y = .04; f.ring.renderOrder = 4; f.root.add(f.g, f.ring); if (u.look.goose) { f.goose = V.goose(); f.root.add(f.goose); } V.scene.add(f.root); V.figs.set(u.id, f); return f;
 };
 V.ringOf = (f, c, s) => { f.ring.visible = !!c; if (c) { f.ring.material = ringMat(c); f.ring.scale.setScalar(s || 1); } };
 V.step = (dt, real) => {

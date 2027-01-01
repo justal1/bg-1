@@ -34,6 +34,8 @@ An adventure is one JSON file, so it can also be written by hand, by a script or
 
 **nights**: `[{ n, if, do, say }]`: what happens while the party sleeps through the nth long rest. `say` is shown in the morning. Days spent away on the Journey count as nights, and the game warns people about that when they leave. `remove:person` works even if they are in another area. Say early on that time matters: nobody likes a hidden deadline.
 
+On the Journey only: `finished>=3`, `done:drowned-bell=rest`, `in:home`, and `count:told>=2` (flags whose names start with `told`). Put a word between asterisks to stress it: `"It is *not* me."` An ending may have `more: [{ if, text }]`, paragraphs shown only if they are true.
+
 **items** and **monsters** may have a `base` from `srd.js`, and override any of its fields: `{ "base": "longsword", "name": "Heron", "bonus": 1, "extra": "1d4 cold" }`.
 
 Experience needed: level 2 at 300, 3 at 900, 4 at 2,700, 5 at 6,500. Monster experience is shared out; `xp:` goes to each character in full.
