@@ -37,6 +37,7 @@ Core is comfortable, Hard knocks one person down in most fights, Brutal loses so
     python3 test/cdp.py test/glitch2.py things            # the same for every prop and creature (or: walk)
     python3 test/cdp.py test/crowd.py                     # parties of six must not jam
     python3 test/cdp.py test/tactics.py                   # tactics, orders, pausing, difficulty
+    python3 test/cdp.py test/phone.py                     # the opening of an adventure, with taps alone
     python3 test/cdp.py test/loot.py                      # searching bodies, and what enemies are worth
     python3 test/cdp.py test/arena.py hard 20             # win rates in set fights: story | core | hard | brutal
     python3 test/cdp.py test/play.py rest 1 own core      # a bot plays to an ending: rest | slain | warden

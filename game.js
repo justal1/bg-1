@@ -9,7 +9,7 @@ G.killed = g => { const all = Object.entries(G.adv.areas).flatMap(([id, a]) => a
 /* ---- starting, areas ---- */
 G.begin = (adv, heroes) => {
   Object.assign(G, { adv, party: [], units: [], sel: [], flags: {}, quests: {}, bag: { potion: 2 }, gold: 50, likes: {}, world: {}, zones: [], log: [], areaId: null, rests: 0, over: false }); R.custom = adv; R.now = 0; R.seed = Date.now() & 0xffffff;
-  G.setDiff(G.opt.diff); G.party = heroes; for (const u of heroes) u.side = 'party'; G.sel = heroes.map(u => u.id); G.on = true; G.enter(adv.start.area, adv.start.x, adv.start.y, true); if (adv.intro?.length) UI.pages(adv.title, adv.intro);
+  G.setDiff(G.opt.diff); G.party = heroes; for (const u of heroes) u.side = 'party'; G.sel = heroes.map(u => u.id); V.frame(); G.on = true; G.enter(adv.start.area, adv.start.x, adv.start.y, true); if (adv.intro?.length) UI.pages(adv.title, adv.intro);
 };
 G.person = id => {
   const p = G.adv.people[id]; let u;
@@ -205,7 +205,7 @@ R.on = (e, u, d) => {
 /* ---- saving ---- */
 const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } }, del(k) { try { localStorage.removeItem(k); } catch { } } };
 G.save = slot => { if (!G.on || G.over || (G.combat && slot != 'force')) return false; G.st().units = G.units.filter(u => !G.party.includes(u)); const s = { v: 1, adv: G.adv, when: Date.now(), now: R.now, seed: R.seed, cam: [V.focus.x, V.focus.z] }; for (const k of ['party', 'flags', 'quests', 'bag', 'gold', 'likes', 'world', 'areaId', 'rests', 'opt', 'log']) s[k] = G[k]; return store.set('barrow-save-' + slot, s); };
-G.load = slot => { const s = typeof slot == 'string' ? store.get('barrow-save-' + slot) : slot; if (!s) return false; G.areaId = null; for (const k of ['adv', 'party', 'flags', 'quests', 'bag', 'gold', 'likes', 'world', 'rests', 'log']) G[k] = s[k]; Object.assign(G.opt, s.opt); G.units = []; G.setDiff(G.opt.diff); R.custom = G.adv; R.now = s.now; R.seed = s.seed; G.over = false; G.on = true; const pos = G.party.map(u => [u.x, u.y]); R.bumpUid([...G.party, ...Object.values(G.world).flatMap(w => w.units)]); G.sel = G.party.filter(u => !u.dead).map(u => u.id); G.enter(s.areaId, Math.floor(pos[0][0]), Math.floor(pos[0][1]), true); G.party.forEach((u, i) => { [u.x, u.y] = pos[i]; u.busy = 0; }); G.look(); V.fog(G.vis, 0, true); UI.refresh(); return true; };
+G.load = slot => { const s = typeof slot == 'string' ? store.get('barrow-save-' + slot) : slot; if (!s) return false; G.areaId = null; for (const k of ['adv', 'party', 'flags', 'quests', 'bag', 'gold', 'likes', 'world', 'rests', 'log']) G[k] = s[k]; Object.assign(G.opt, s.opt); G.units = []; G.setDiff(G.opt.diff); R.custom = G.adv; R.now = s.now; R.seed = s.seed; V.frame(); G.over = false; G.on = true; const pos = G.party.map(u => [u.x, u.y]); R.bumpUid([...G.party, ...Object.values(G.world).flatMap(w => w.units)]); G.sel = G.party.filter(u => !u.dead).map(u => u.id); G.enter(s.areaId, Math.floor(pos[0][0]), Math.floor(pos[0][1]), true); G.party.forEach((u, i) => { [u.x, u.y] = pos[i]; u.busy = 0; }); G.look(); V.fog(G.vis, 0, true); UI.refresh(); return true; };
 
 /* ---- drawing a frame ---- */
 G.draw = (dt, real) => {

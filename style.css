@@ -33,3 +33,4 @@ label.f{display:grid;gap:3px;font-size:15px;color:var(--dim)}input,select,textar
 .foot{position:sticky;bottom:-22px;margin:16px -24px 0;padding:12px 24px;background:#12201f;border-top:1px solid var(--line);z-index:1}@media(max-width:820px){.foot{margin:16px -16px 0;padding:10px 16px;bottom:-16px}}
 
 .it.rare{border-color:#e8c35a}.it.rare span:first-child{color:#f0d68a}
+@media(max-height:500px){#log{display:none}#acts{max-height:88px}#tools{top:8px;left:190px;right:70px}}

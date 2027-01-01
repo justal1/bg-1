@@ -29,6 +29,8 @@ V.init = canvas => {
   V.pool = Array.from({ length: 7 }, () => new THREE.PointLight('#ffa050', 0, 9, 1.6)); V.fxg = new THREE.Group(); V.scene.add(V.hemi, V.sun, V.sun.target, V.fxg, ...V.pool); V.resize();
 };
 V.resize = () => { const w = innerWidth, h = innerHeight, a = w / h; V.r.setSize(w, h, false); Object.assign(V.cam, { left: -V.zoom * a, right: V.zoom * a, top: V.zoom, bottom: -V.zoom }); V.cam.updateProjectionMatrix(); };
+/* how much to show to begin with: a phone held upright is narrow, so stand further back */
+V.frame = () => { V.tall = innerWidth < innerHeight; V.zoom = V.tall ? 11 : 6.5; V.resize(); };
 V.aim = () => { const f = V.focus; V.cam.position.set(f.x + 30, 36, f.z + 30); V.cam.lookAt(f.x, 0, f.z); V.cam.updateMatrixWorld(); const s = V.sun.shadow.camera, k = 12 * 1.25 ** Math.max(0, Math.ceil(Math.log(V.zoom * 1.9 / 12) / Math.log(1.25))), d = new THREE.Vector3(...V.sunDir), z = d.clone().normalize(), X = new THREE.Vector3(0, 1, 0).cross(z).normalize(), Y = z.clone().cross(X), px = 2 * k / 2048, snap = v => Math.round(f.dot(v) / px) * px, q = new THREE.Vector3().addScaledVector(X, snap(X)).addScaledVector(Y, snap(Y)).addScaledVector(z, f.dot(z)); V.sun.target.position.copy(q); V.sun.position.copy(q).add(d); if (s.right != k) { s.left = s.bottom = -k; s.right = s.top = k; s.far = 90; s.updateProjectionMatrix(); } };
 const ray = new THREE.Raycaster(), plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0);
 V.ground = (px, py) => { ray.setFromCamera({ x: px / innerWidth * 2 - 1, y: 1 - py / innerHeight * 2 }, V.cam); const p = new THREE.Vector3(); return ray.ray.intersectPlane(plane, p) ? { x: p.x, y: p.z } : null; };
